@@ -64,7 +64,7 @@ Kontrolní portfolio z předlohy dává 1 236 Kč za dům, 210 Kč za nádvoří
 
 ### Poznámka ke zveřejněné verzi
 
-Text je ponechán tak, jak model provázel při ověřování, jen byl vypuštěn odstavec o nesouvisejícím projektu. Známé nepřesnosti tohoto README jsou v [závěrečné zprávě](../zprava.html) pod N11: odkaz s popiskem 12/2025 vede na vyhlášku 11/2024.
+Text je ponechán tak, jak model provázel při ověřování, jen byl vypuštěn odstavec o nesouvisejícím projektu. Známé nepřesnosti tohoto README jsou v [závěrečné zprávě](../README.md) pod N11: odkaz s popiskem 12/2025 vede na vyhlášku 11/2024.
 
 ## Hypotézy / nejisté informace
 
