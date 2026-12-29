@@ -1,4 +1,4 @@
-"""Spustí kontroly P1–P4 a P6 znovu. python -X utf8 overit.py <lean 4.19.0> <prázdná pracovní složka> [složka s daty P6]
+"""Spustí kontroly P1–P4 a P6 znovu. python -X utf8 overit.py <lean> <prázdná pracovní složka> [složka s daty P6]
 P1 a kalibrace P6 potřebují podklady, které v repozitáři nejsou. Bez nich se přeskočí a výpis to řekne.
 Jádro se nemění: skript hlídá jeho otisk a původní verify.py pouští nad kopií."""
 import hashlib, json, shutil, subprocess, sys, time
@@ -19,6 +19,10 @@ def py(n,*a,env=None):
     p=subprocess.run([sys.executable,'-X','utf8',str(root/n),*map(str,a)],capture_output=True,encoding='utf8',env=env); return n,p.returncode,p.stdout+p.stderr
 v=[py('P4/over.py',lean,tmp)]                       # přeloží jádro, ostatní na něj navazují
 kopie=tmp/'puvodni'; shutil.copytree(root/'jadro',kopie); (kopie/'verified.json').unlink(); (kopie/'lean-output.txt').unlink()
+v419=(kopie/'verify.py').read_text('utf8')          # původní skript trvá na 4.19.0, v kopii se mění jen tyto dva řádky
+for a,b in (("require('version 4.19.0,' in version, version)","pass"),("opts = ['-DwarningAsError=true']","opts = ['-DwarningAsError=true','-Dlinter.deprecated=false']")):
+    assert v419.count(a)==1,a; v419=v419.replace(a,b)
+(kopie/'verify.py').write_text(v419,encoding='utf8')
 import os
 def puvodni(): p=subprocess.run([sys.executable,'-X','utf8',str(kopie/'verify.py')],capture_output=True,encoding='utf8',env=dict(os.environ,LEAN=lean)); return 'jadro/verify.py',p.returncode,p.stdout+p.stderr
 with ThreadPoolExecutor(3) as ex:
@@ -28,7 +32,8 @@ for n in preskoceno: print('PŘESKOČENO '+n)
 for n,k,o in v: print(('OK    ' if not k else 'CHYBA ')+n); k and print(o[-1500:])
 J=lambda p: json.loads((root/p).read_text('utf8')); p2,p3,p4=J('P2/vysledek.json'),J('P3/vysledek_pruchodu.json'),J('P4/vysledek.json')
 nev=[k for k in p2['souhrn'] if 'NEVY' in k]+[k for k in p3['podani'] if 'NEVY' in k]+p3['vady']
-bez=lambda d: {k:v for k,v in d.items() if k!='lean'}   # řetězec verze obsahuje platformu
+# verze Leanu mění platformu v názvu a volbu mezi třemi povolenými axiomy (ty hlídá verify.py), výsledky a seznam vět musí sedět
+bez=lambda d: {k:list(v) if k=='proofs' else v for k,v in d.items() if k not in ('lean','without_axioms')}
 puv=bez(json.loads((kopie/'verified.json').read_text('utf8')))==bez(J('jadro/verified.json')) if (kopie/'verified.json').exists() else False
 s=dict(vse_ok=not any(k for _,k,_ in v) and not nev and puv,preskoceno=preskoceno,zdroje_mimo_repozitar=chybi,nevysvetlene=nev,puvodni_zprava_shodna=puv,sekund=round(time.time()-t0),p2=p2['souhrn'],p3=p3['podani'],p4_vet=p4['vet'])
 (root/'overeni.json').write_text(json.dumps(s,ensure_ascii=False,indent=1),encoding='utf8'); print(json.dumps(s,ensure_ascii=False,indent=1)); sys.exit(not s['vse_ok'])

@@ -1,9 +1,9 @@
 {
- "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
  "vet": 29,
  "obecnych": 16,
  "protiprikladu": 13,
- "bez_axiomu": 14,
+ "bez_axiomu": 7,
  "axiomy": {
   "ceil_le": [
    "propext",
@@ -76,13 +76,29 @@
    "Classical.choice",
    "Quot.sound"
   ],
-  "vetsi_dum_nizsi_dan": [],
-  "tisici_prvni_obyvatel": [],
-  "zakon_vs_vzor": [],
-  "garaz_L_a_V_projde": [],
-  "dum_a_prislusenstvi_projde": [],
-  "zemedelska_jednotka_odmitnuta": [],
-  "osvobozeny_podil_90": [],
+  "vetsi_dum_nizsi_dan": [
+   "propext"
+  ],
+  "tisici_prvni_obyvatel": [
+   "propext"
+  ],
+  "zakon_vs_vzor": [
+   "propext"
+  ],
+  "garaz_L_a_V_projde": [
+   "propext"
+  ],
+  "dum_a_prislusenstvi_projde": [
+   "propext"
+  ],
+  "zemedelska_jednotka_odmitnuta": [
+   "propext"
+  ],
+  "osvobozeny_podil_90": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "prazdna_historie": [],
   "mc_vyradi_vyssi_ku": [],
   "skupina_proti_obci_a_ku": [],
@@ -92,6 +108,6 @@
  },
  "sha256": {
   "CzechPropertyTax.lean": "0c87977349ef22e538113db09337d7bc062b7f433b9a052e80c484ad34cf0783",
-  "Overeni.lean": "6c0c4e4fb9f86c6cb5a0f513047a56303694440f5045d42e84c97089d93303c0"
+  "Overeni.lean": "0e035cebba667f18be5d485595d6d0141007eaeba9cc1edbb5ff132d0d000fc4"
  }
 }

@@ -118,7 +118,7 @@ theorem mk_v_mezich (c : LocalCoeffConfig) (h : validMK false c = true) :
   change mez 50 _
   obtain ⟨w,a,d,g,o,k⟩ := c
   have z : mez 50 10 := by unfold mez; omega
-  simp only [validMK, List.all_cons, List.all_nil, Bool.and_eq_true, Bool.false_eq_true, if_false] at h
+  simp only [validMK, List.all_cons, List.all_nil, Bool.and_eq_true, Bool.false_eq_true, ite_false] at h
   obtain ⟨hg,hw,ha,hd,ho,-⟩ := h
   cases w <;> cases a <;> cases d <;> cases g <;> cases o <;> cases k <;>
     (try simp only [mez_co] at hg hw ha hd ho) <;>
@@ -128,7 +128,7 @@ theorem mk_omezeny (c : LocalCoeffConfig) (h : validMK true c = true) :
     5 ≤ resolveLocalCoeff true c ∧ resolveLocalCoeff true c ≤ 15 := by
   change mez 15 _
   obtain ⟨w,a,d,g,o,k⟩ := c
-  simp only [validMK, Bool.and_eq_true, if_true] at h
+  simp only [validMK, Bool.and_eq_true, ite_true] at h
   cases g
   · show mez 15 10; unfold mez; omega
   · exact (mez_co _ _).mp h.1

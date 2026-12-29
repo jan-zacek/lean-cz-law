@@ -48,7 +48,7 @@ env=dict(os.environ,LEAN_PATH=str(tmp)); jadro=here.parent/'jadro'
 def l(*x,cwd=jadro):
     r=subprocess.run([lean,'-DwarningAsError=true',*map(str,x)],cwd=cwd,env=env,capture_output=True,encoding='utf8')
     if r.returncode: raise SystemExit(r.stdout[:3000]+r.stderr[:2000])
-if not (tmp/'CzechPropertyTax.olean').exists(): l('-o',tmp/'CzechPropertyTax.olean','CzechPropertyTax.lean')
+if not (tmp/'CzechPropertyTax.olean').exists(): l('-Dlinter.deprecated=false','-o',tmp/'CzechPropertyTax.olean','CzechPropertyTax.lean')
 W=4; casti=[P[i::W] for i in range(W)]
 for i,c in enumerate(casti): (tmp/f'in{i}.txt').write_text('\n'.join(map(radek,c)),encoding='utf8',newline='\n')
 with ThreadPoolExecutor(W) as ex: list(ex.map(lambda i:l('--run','Davka.lean',tmp/f'in{i}.txt',tmp/f'out{i}.txt',cwd=here),range(W)))

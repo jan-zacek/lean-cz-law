@@ -2,9 +2,11 @@ name = "lean-cz-law"
 version = "0.1.0"
 defaultTargets = ["CzechPropertyTax", "Audit", "Overeni"]
 
-# Zákon č. 338/1992 Sb., o dani z nemovitých věcí
+# Každý zákon má modely a důkazy ve vlastní složce pod zakony/.
 [[lean_lib]]
 name = "CzechPropertyTax"
+# Jádro zůstává beze změny z verze 4.19, jedna použitá věta má v novější knihovně jiný název.
+leanOptions = { linter.deprecated = false }
 srcDir = "zakony/338-1992-dan-z-nemovitych-veci/jadro"
 
 [[lean_lib]]

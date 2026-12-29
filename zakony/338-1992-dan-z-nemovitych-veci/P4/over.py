@@ -9,7 +9,7 @@ def l(*a,cwd=here):
     return r.stdout
 src=(here/'Overeni.lean').read_text('utf8'); kod=re.sub(r'/-.*?-/|--[^\n]*','',src,flags=re.S)
 assert not re.search(r'\b(sorry|admit|axiom|native_decide|unsafe|partial)\b',kod)
-if not (tmp/'CzechPropertyTax.olean').exists(): l('-o',tmp/'CzechPropertyTax.olean','CzechPropertyTax.lean',cwd=j)
+if not (tmp/'CzechPropertyTax.olean').exists(): l('-Dlinter.deprecated=false','-o',tmp/'CzechPropertyTax.olean','CzechPropertyTax.lean',cwd=j)  # beze změny z 4.19
 l('-o',tmp/'Overeni.olean','Overeni.lean')
 n=re.findall(r'^theorem (\w+)',src,re.M)
 (tmp/'Aud.lean').write_text('import Overeni\n'+'\n'.join(f'#print axioms Overeni.{x}' for x in n),encoding='utf8')
