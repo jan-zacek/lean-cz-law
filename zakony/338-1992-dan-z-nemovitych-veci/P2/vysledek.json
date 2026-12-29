@@ -1,0 +1,31 @@
+{
+ "souhrn": {
+  "případů": 122304,
+  "shoda se zákonem, vzorem i EPO": 104192,
+  "obě strany odmítly: různé sazby na listu": 14323,
+  "(případů se zvýšením § 11a)": 7980,
+  "jen EPO a vzor, zákon jinak": 1207,
+  "jádro odmítlo: nárok na osvobození vyšší než daň": 2478,
+  "jen EPO a zákon, vzor jinak": 25,
+  "jen EPO, zákon i vzor jinak": 79
+ },
+ "nejvyssi_rozdil_Kc": 10,
+ "min_rozdil": -7,
+ "rozdily": {
+  "10": 13,
+  "7": 15,
+  "6": 6,
+  "5": 67,
+  "4": 48,
+  "3": 88,
+  "2": 153,
+  "1": 315,
+  "0": 556,
+  "-1": 12,
+  "-2": 5,
+  "-3": 4,
+  "-4": 2,
+  "-5": 1,
+  "-7": 1
+ }
+}

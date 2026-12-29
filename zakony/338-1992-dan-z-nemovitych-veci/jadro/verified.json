@@ -1,0 +1,148 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "theorems": 76,
+  "without_axioms": 60,
+  "vectors": {
+    "multiplications": 230000,
+    "collisions": 50421,
+    "land": 10000,
+    "building": 9000,
+    "unit": 5000
+  },
+  "total": 304421,
+  "mismatches": 0,
+  "float64_ceil_mismatches": 1389,
+  "proofs": {
+    "ceiling_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ceilDiv_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "coowner_superadditive_rounding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "scale_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "local_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "split_with_local": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "oop_overrides_all_ozv": [
+      "propext"
+    ],
+    "restricted_only_group": [],
+    "cadastral_max": [
+      "propext"
+    ],
+    "district_first": [
+      "propext"
+    ],
+    "agricultural_inflation_always_one": [],
+    "inflation_monotonic_and_capped": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_strict": [],
+    "floor_exact": [
+      "propext"
+    ],
+    "old_use_then_completion": [
+      "propext"
+    ],
+    "both_minima": [
+      "propext"
+    ],
+    "common_no_floor": [],
+    "payments_conserve": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tv1_prague2_and4": [],
+    "tv2_prague6": [],
+    "tv3_ricany_scenario": [],
+    "tv4_house": [],
+    "tv4_court": [],
+    "tv4_garden": [],
+    "tv4_assessed": [],
+    "tv5_city": [],
+    "tv6_no_local": [],
+    "threshold_low": [],
+    "threshold_high": [],
+    "business_threshold": [],
+    "inflation_step": [],
+    "no_float_error": [],
+    "agri_excludes_oop": [],
+    "reject_bad_mk": [],
+    "reject_missing_price": [],
+    "wrong_override_counterexample": [],
+    "district_override": [],
+    "district_below_group": [],
+    "relief_before_share": [],
+    "relief_before_ik": [],
+    "draft_order_refuted": [],
+    "building_relief": [],
+    "unit_surcharge": [],
+    "two_roundings": [],
+    "accessory_boundary": [],
+    "park_doubles": [],
+    "not_apartment_house": [],
+    "area_source_priority": [],
+    "aggregate_before_rounding": [],
+    "incompatible_rows": [],
+    "duplicated_sheet": [],
+    "forest_fixed": [],
+    "forest_round_base": [],
+    "unusable_inflated": [],
+    "gfr_old": [],
+    "gfr_new": [],
+    "gfr_case3": [],
+    "gfr_case4": [],
+    "extension_drop": [],
+    "deadline_ozv": [],
+    "deadline_oop": [],
+    "small_assessed": [],
+    "below_limit": [],
+    "below_retained": [],
+    "mixed_minima": [],
+    "all_exempt": [],
+    "split_four": [],
+    "deadlines": [],
+    "forest_counterexample": [],
+    "separate_only_when_filed": [],
+    "zero_shared_and_single_owner": [],
+    "normal_2027": [],
+    "overclaimed": [],
+    "share_den_positive": [],
+    "unit_nonnegative_difference": [
+      "propext"
+    ],
+    "split_excess_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "vector_sha256": "32ab8875d2803a6a2c4c106d57ad3beeeac65e5e7c9ea1aeae1a988a391249aa",
+  "source_sha256": {
+    "Audit.lean": "ad0ea98f694b8f72df6e55347ca08efff68be8d3ad955d593a1715e9d0429b0a",
+    "CzechPropertyTax.lean": "0c87977349ef22e538113db09337d7bc062b7f433b9a052e80c484ad34cf0783",
+    "Example.lean": "d7d30ffc16d25fd47af743c88a9c95815ebd97b08285bfa27b153e422d609b2d",
+    "Vectors.lean": "3132c22aa05d69354f485ca1cba24a1762fb26ab9419354785d9843618c13c46"
+  }
+}

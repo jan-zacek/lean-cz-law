@@ -1,0 +1,77 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+'CzechPropertyTax.ceiling_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CzechPropertyTax.ceilDiv_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CzechPropertyTax.coowner_superadditive_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CzechPropertyTax.scale_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CzechPropertyTax.local_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CzechPropertyTax.split_with_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CzechPropertyTax.oop_overrides_all_ozv' depends on axioms: [propext]
+'CzechPropertyTax.restricted_only_group' does not depend on any axioms
+'CzechPropertyTax.cadastral_max' depends on axioms: [propext]
+'CzechPropertyTax.district_first' depends on axioms: [propext]
+'CzechPropertyTax.agricultural_inflation_always_one' does not depend on any axioms
+'CzechPropertyTax.inflation_monotonic_and_capped' depends on axioms: [propext, Quot.sound]
+'CzechPropertyTax.size_strict' does not depend on any axioms
+'CzechPropertyTax.floor_exact' depends on axioms: [propext]
+'CzechPropertyTax.old_use_then_completion' depends on axioms: [propext]
+'CzechPropertyTax.both_minima' depends on axioms: [propext]
+'CzechPropertyTax.common_no_floor' does not depend on any axioms
+'CzechPropertyTax.payments_conserve' depends on axioms: [propext, Quot.sound]
+'CzechPropertyTax.tv1_prague2_and4' does not depend on any axioms
+'CzechPropertyTax.tv2_prague6' does not depend on any axioms
+'CzechPropertyTax.tv3_ricany_scenario' does not depend on any axioms
+'CzechPropertyTax.tv4_house' does not depend on any axioms
+'CzechPropertyTax.tv4_court' does not depend on any axioms
+'CzechPropertyTax.tv4_garden' does not depend on any axioms
+'CzechPropertyTax.tv4_assessed' does not depend on any axioms
+'CzechPropertyTax.tv5_city' does not depend on any axioms
+'CzechPropertyTax.tv6_no_local' does not depend on any axioms
+'CzechPropertyTax.threshold_low' does not depend on any axioms
+'CzechPropertyTax.threshold_high' does not depend on any axioms
+'CzechPropertyTax.business_threshold' does not depend on any axioms
+'CzechPropertyTax.inflation_step' does not depend on any axioms
+'CzechPropertyTax.no_float_error' does not depend on any axioms
+'CzechPropertyTax.agri_excludes_oop' does not depend on any axioms
+'CzechPropertyTax.reject_bad_mk' does not depend on any axioms
+'CzechPropertyTax.reject_missing_price' does not depend on any axioms
+'CzechPropertyTax.wrong_override_counterexample' does not depend on any axioms
+'CzechPropertyTax.district_override' does not depend on any axioms
+'CzechPropertyTax.district_below_group' does not depend on any axioms
+'CzechPropertyTax.relief_before_share' does not depend on any axioms
+'CzechPropertyTax.relief_before_ik' does not depend on any axioms
+'CzechPropertyTax.draft_order_refuted' does not depend on any axioms
+'CzechPropertyTax.building_relief' does not depend on any axioms
+'CzechPropertyTax.unit_surcharge' does not depend on any axioms
+'CzechPropertyTax.two_roundings' does not depend on any axioms
+'CzechPropertyTax.accessory_boundary' does not depend on any axioms
+'CzechPropertyTax.park_doubles' does not depend on any axioms
+'CzechPropertyTax.not_apartment_house' does not depend on any axioms
+'CzechPropertyTax.area_source_priority' does not depend on any axioms
+'CzechPropertyTax.aggregate_before_rounding' does not depend on any axioms
+'CzechPropertyTax.incompatible_rows' does not depend on any axioms
+'CzechPropertyTax.duplicated_sheet' does not depend on any axioms
+'CzechPropertyTax.forest_fixed' does not depend on any axioms
+'CzechPropertyTax.forest_round_base' does not depend on any axioms
+'CzechPropertyTax.unusable_inflated' does not depend on any axioms
+'CzechPropertyTax.gfr_old' does not depend on any axioms
+'CzechPropertyTax.gfr_new' does not depend on any axioms
+'CzechPropertyTax.gfr_case3' does not depend on any axioms
+'CzechPropertyTax.gfr_case4' does not depend on any axioms
+'CzechPropertyTax.extension_drop' does not depend on any axioms
+'CzechPropertyTax.deadline_ozv' does not depend on any axioms
+'CzechPropertyTax.deadline_oop' does not depend on any axioms
+'CzechPropertyTax.small_assessed' does not depend on any axioms
+'CzechPropertyTax.below_limit' does not depend on any axioms
+'CzechPropertyTax.below_retained' does not depend on any axioms
+'CzechPropertyTax.mixed_minima' does not depend on any axioms
+'CzechPropertyTax.all_exempt' does not depend on any axioms
+'CzechPropertyTax.split_four' does not depend on any axioms
+'CzechPropertyTax.deadlines' does not depend on any axioms
+'CzechPropertyTax.forest_counterexample' does not depend on any axioms
+'CzechPropertyTax.separate_only_when_filed' does not depend on any axioms
+'CzechPropertyTax.zero_shared_and_single_owner' does not depend on any axioms
+'CzechPropertyTax.normal_2027' does not depend on any axioms
+'CzechPropertyTax.overclaimed' does not depend on any axioms
+'CzechPropertyTax.share_den_positive' does not depend on any axioms
+'CzechPropertyTax.unit_nonnegative_difference' depends on axioms: [propext]
+'CzechPropertyTax.split_excess_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

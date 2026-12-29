@@ -1,0 +1,97 @@
+{
+ "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "vet": 29,
+ "obecnych": 16,
+ "protiprikladu": 13,
+ "bez_axiomu": 14,
+ "axiomy": {
+  "ceil_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "sazba_presna": [
+   "propext",
+   "Quot.sound"
+  ],
+  "zvyseni_rozdil": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "bez_zvyseni_shoda": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "bez_osvobozeni_shoda": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "settle_eq": [],
+  "settleG_dan": [
+   "propext"
+  ],
+  "portion_mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "dan_neklesa_s_vychozi": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "osvobozeni_nezvysuje": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "inflace_nesnizuje": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "mez_max": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "mez_co": [
+   "propext"
+  ],
+  "mk_v_mezich": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "mk_omezeny": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "samostatne_ne_levneji": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "vetsi_dum_nizsi_dan": [],
+  "tisici_prvni_obyvatel": [],
+  "zakon_vs_vzor": [],
+  "garaz_L_a_V_projde": [],
+  "dum_a_prislusenstvi_projde": [],
+  "zemedelska_jednotka_odmitnuta": [],
+  "osvobozeny_podil_90": [],
+  "prazdna_historie": [],
+  "mc_vyradi_vyssi_ku": [],
+  "skupina_proti_obci_a_ku": [],
+  "zemedelec_splatnost": [],
+  "ctyri_spoluvlastnici": [],
+  "den_dokonceni": []
+ },
+ "sha256": {
+  "CzechPropertyTax.lean": "0c87977349ef22e538113db09337d7bc062b7f433b9a052e80c484ad34cf0783",
+  "Overeni.lean": "6c0c4e4fb9f86c6cb5a0f513047a56303694440f5045d42e84c97089d93303c0"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "vse_ok": true,
+ "preskoceno": [
+  "P1/reference.py",
+  "P6/kalibrace.py"
+ ],
+ "zdroje_mimo_repozitar": [
+  "GFR_91154_26_zastavena_plocha.pdf",
+  "EPO_DNEDP6.html",
+  "MF_inflacni_koeficient_2027.html",
+  "zakonyprolidi_338_1992_2027-01-01.html",
+  "PAQ_Chytrejsi_dane.pdf"
+ ],
+ "nevysvetlene": [],
+ "puvodni_zprava_shodna": true,
+ "sekund": 83,
+ "p2": {
+  "případů": 122304,
+  "shoda se zákonem, vzorem i EPO": 104192,
+  "obě strany odmítly: různé sazby na listu": 14323,
+  "(případů se zvýšením § 11a)": 7980,
+  "jen EPO a vzor, zákon jinak": 1207,
+  "jádro odmítlo: nárok na osvobození vyšší než daň": 2478,
+  "jen EPO a zákon, vzor jinak": 25,
+  "jen EPO, zákon i vzor jinak": 79
+ },
+ "p3": {
+  "průchodů": 15876,
+  "shoda": 1764,
+  "obě strany odmítly nepřípustnou volbu": 13940,
+  "volba .separate u zcela osvobozeného podílu: jádro přidá 90 Kč": 172
+ },
+ "p4_vet": 29
+}

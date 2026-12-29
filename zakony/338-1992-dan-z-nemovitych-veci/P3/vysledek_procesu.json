@@ -1,0 +1,11 @@
+{
+ "stavu": 44,
+ "prechodu": 65,
+ "pruchodu": 94,
+ "podle_procesu": {
+  "A": 80,
+  "B": 9,
+  "C": 5
+ },
+ "chyby": []
+}

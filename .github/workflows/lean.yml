@@ -1,0 +1,30 @@
+name: lean
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  overeni:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalace Leanu podle lean-toolchain
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Překlad a kontrola důkazů
+        run: lake build --wfail
+      - name: Zákaz neúplných důkazů
+        run: "! grep -rnwE 'sorry|admit|native_decide' --include=*.lean zakony | grep -v 'Bez sorry'"
+      - name: Citáty k nálezům N1 až N3
+        run: |
+          pip install pymupdf
+          python -X utf8 zakony/338-1992-dan-z-nemovitych-veci/P1/nalezy.py
+      - name: Kontroly P2 až P4 a P6
+        run: python -X utf8 zakony/338-1992-dan-z-nemovitych-veci/overit.py "$(elan which lean)" "$RUNNER_TEMP/overeni"

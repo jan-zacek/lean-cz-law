@@ -1,0 +1,110 @@
+{
+ "vynos_1511_2025_mld": 23.625,
+ "praha_mestske_casti_mil": {
+  "Městská část Praha 6": 240.5,
+  "Městská část Praha 4": 212.6,
+  "Městská část Praha 10": 212.2,
+  "Městská část Praha 5": 205.1,
+  "Městská část Praha 8": 201.0,
+  "Městská část Praha 3": 148.2,
+  "Městská část Praha 9": 136.9,
+  "Městská část Praha 13": 110.0
+ },
+ "obci": 6254,
+ "rozpocet_po_zmenach_2025_mld": 22.434,
+ "skupiny": {
+  "1 001–6 000": {
+   "obci": 1313,
+   "obyvatel": 2778877,
+   "vynos_mld": 6.014,
+   "na_obyvatele_Kc": 2164
+  },
+  "do 1 000": {
+   "obci": 4718,
+   "obyvatel": 1813565,
+   "vynos_mld": 4.932,
+   "na_obyvatele_Kc": 2719
+  },
+  "nad 50 000 bez Prahy": {
+   "obci": 17,
+   "obyvatel": 1948323,
+   "vynos_mld": 3.813,
+   "na_obyvatele_Kc": 1957
+  },
+  "10 001–25 000": {
+   "obci": 94,
+   "obyvatel": 1516100,
+   "vynos_mld": 3.1,
+   "na_obyvatele_Kc": 2044
+  },
+  "Praha": {
+   "obci": 1,
+   "obyvatel": 1407084,
+   "vynos_mld": 2.722,
+   "na_obyvatele_Kc": 1934
+  },
+  "25 001–50 000": {
+   "obci": 20,
+   "obyvatel": 755238,
+   "vynos_mld": 1.609,
+   "na_obyvatele_Kc": 2130
+  },
+  "6 001–10 000": {
+   "obci": 91,
+   "obyvatel": 696652,
+   "vynos_mld": 1.437,
+   "na_obyvatele_Kc": 2063
+  }
+ },
+ "statistika_mld": {
+  "2015": 10.423,
+  "2016": 10.574,
+  "2017": 10.713,
+  "2018": 10.761,
+  "2019": 10.849,
+  "2020": 11.654,
+  "2021": 11.851,
+  "2022": 12.27,
+  "2023": 12.372
+ },
+ "mechanicky_z_2023_mld": 22.078,
+ "rust_sazeb": 1.784,
+ "skutecny_rust": 1.91,
+ "nevysvetleno_mld": 1.548,
+ "nevysvetleno_proc": 7.0,
+ "odhad_struktury_2025_mld": {
+  "A": 3.49,
+  "B": 0.2,
+  "C": 0.31,
+  "D": 0.0,
+  "E": 0.22,
+  "F": 0.2,
+  "G": 1.26,
+  "X": 0.08,
+  "Y": 2.06,
+  "H": 3.13,
+  "I": 0.41,
+  "J": 0.52,
+  "K": 0.03,
+  "L": 0.55,
+  "M-O": 7.84,
+  "P": 0.23,
+  "R": 2.57,
+  "S-U": 0.27,
+  "V": 0.21,
+  "Z": 0.03
+ },
+ "scenar_IK_1_1": {
+  "obce_mld": 1.994,
+  "z_toho_podnikatele_mld": 1.026,
+  "stat_primo_mld": 0,
+  "stat_neprimo_dan_z_prijmu_mld": -0.138,
+  "obce_kraje_neprimo_mld": -0.078
+ },
+ "vstupy": {
+  "Danova_statistika_DNV.csv": "1ef6d2c4a68bbc53197e3a9859f97bdc88a53c7e31669f29caf4b87d3aee74ec",
+  "2025_12_Data_CSUIS_FINM.zip": "3d48d2ea5e273273301b4c28888c03c4c3ae694c0620480d51ac8524a4f9b123",
+  "2025_12_Data_CSUIS_FINMMC.zip": "e0d2ef8debd29f2cd4f9b1a83e1c65ea8ebb16f994673ac2419d2dc47a338556",
+  "CIS_UCJED.CSV": "dce73b80a4e0435ae2a9ab1363150eaca14ba0c748265e71aabedc0930ac27aa"
+ }
+}

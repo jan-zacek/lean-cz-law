@@ -1,0 +1,16 @@
+{
+ "podani": {
+  "průchodů": 15876,
+  "shoda": 1764,
+  "obě strany odmítly nepřípustnou volbu": 13940,
+  "volba .separate u zcela osvobozeného podílu: jádro přidá 90 Kč": 172
+ },
+ "cas_a_prahy": {
+  "H ok": 120,
+  "§ 19c: prázdná historie, jádro nerozliší chybějící údaj od užívání zahájeného po 1. 1. 2027 (N8)": 11,
+  "V ok": 42,
+  "I ok": 40,
+  "K ok": 44
+ },
+ "vady": []
+}
