@@ -50,9 +50,37 @@ Jádro Leanu zaručuje, že věta plyne z definic modelu. Nezaručuje, že model
 
 Podrobněji: [Proč Lean 4 v legislativě](docs/proc-lean-v-legislative.md).
 
-## Další projekty
+## Další iniciativy
 
-Projekt navazuje na myšlenku [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law), kód z něj nepřebírá. České právo v Leanu zpracovávají i další: [darwin/lean-cz-taxes](https://github.com/darwin/lean-cz-taxes) (daně a pojistné), [thewulf7/lean-cz-law](https://github.com/thewulf7/lean-cz-law) (stejnojmenný, na tomto nezávislý projekt), [pavelkudrna83/lean-czech-law](https://github.com/pavelkudrna83/lean-czech-law) a [cepice/lawcheck-cz](https://github.com/cepice/lawcheck-cz) (odkazy a konzistence předpisů). Srovnání: [Přehled projektů](docs/prehled-projektu.md).
+Po zveřejnění projektu lean-us-law 5. 12. 2026 začaly podobné projekty vznikat po celém světě. Rejstřík [awesome-formal-law](https://github.com/lexifina/awesome-formal-law) jich k 18. 12. 2026 uvádí 405, z toho 312 formalizuje právo 67 zemí a Evropské unie. Ne všechny používají Lean.
+
+### Česko
+
+| Projekt | Rozsah | Přínos |
+|---|---|---|
+| [darwin/lean-cz-taxes](https://github.com/darwin/lean-cz-taxes) (Alenka) | Daně a pojistné v Leanu 4 | Porovnává scénáře zapsané v Markdownu a ukazuje, co rozdíl způsobilo |
+| [thewulf7/lean-cz-law](https://github.com/thewulf7/lean-cz-law) | 18 základních předpisů z e-Sbírky | 1 980 nálezů v odkazech, číslování, slovech a logice, z toho 1 099 dokázaných jádrem Leanu. Stejnojmenný, na tomto nezávislý projekt |
+| Patrick Zandl, [Když zákon přepíšete do jazyka Lean](https://www.marigold.cz/item/prepsani-zakona-do-lean/) | Zákon o dávce státní sociální pomoci (č. 151/2025 Sb.) a data ČSÚ a EU-SILC | Podle autora kalkulačka MPSV vynechává podmínku pracovního bonusu v § 40 odst. 1. Podle textu zákona by pár bez dětí ve vlastním bytě při příjmu vyšším o korunu ztratil až 4 019 Kč. Článek na kód neodkazuje |
+| [pavelkudrna83/lean-czech-law](https://github.com/pavelkudrna83/lean-czech-law) | Otevřená data e-Sbírky | Kontrola konzistence předpisů |
+| [cepice/lawcheck-cz](https://github.com/cepice/lawcheck-cz) | Předpisy z e-Sbírky | Rozbité odkazy a rozpory, malé jádro v Leanu |
+
+### Zahraničí
+
+| Projekt | Rozsah | Přínos |
+|---|---|---|
+| USA: [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) | 757 554 ustanovení US Code, 2 104 096 ustanovení CFR a další | 65 233 nalezených vad, samostatný model Gödelovy mezery v ústavě |
+| Německo: [JuliBD/lean-german-law](https://github.com/JuliBD/lean-german-law) | 6 153 spolkových předpisů, 109 732 norem, 219 990 odkazů | Celý korpus zkontroluje asi za 37 sekund |
+| Kanada: [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) | 11 748 federálních dokumentů, 269 084 oddílů, 186 888 odkazů | Kontroluje anglické i francouzské znění |
+| Slovensko: MartinMikusat/lean-slovak-law | 4 865 platných předpisů ze Slov-Lexu podle rejstříku | Repozitář nebyl 29. 12. 2026 veřejně dostupný, proto bez odkazu |
+
+### Nástroje a metody
+
+| Projekt | K čemu je |
+|---|---|
+| [edu-ap/legal-lean](https://github.com/edu-ap/legal-lean) (LegalLean) | Knihovna pro Lean 4. Typ `FormalisationBoundary` odděluje, co lze dokázat, od toho, co musí posoudit člověk |
+| [CatalaLang/catala](https://github.com/CatalaLang/catala) (Catala) | Programovací jazyk, ve kterém se kód píše přímo vedle textu zákona |
+
+Čísla uvádějí autoři projektů nebo rejstřík, stav k 29. 12. 2026. Nezávisle jsme je neověřovali. Tento repozitář navazuje na myšlenku lean-us-law, kód z něj nepřebírá. Podrobnější srovnání: [Přehled projektů](docs/prehled-projektu.md).
 
 ## Chyba nebo jiný výklad?
 
