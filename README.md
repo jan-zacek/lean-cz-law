@@ -16,6 +16,39 @@ Všechny nálezy, počty kontrol a omezení jsou v README každého zákona.
 
 ## Jak se zákon prověřuje
 
+```mermaid
+flowchart LR
+    subgraph B1["Blok 1: Korpus, sémantika, stavový automat"]
+        direction TB
+        P0["<b>P0 Archiv</b><br/>právní korpus"] --> P1["<b>P1 Odkazy</b><br/>vazby mezi ustanoveními"]
+        P1 --> P2["<b>P2 Význam</b><br/>sémantika, počítání vektorů"]
+        P2 --> P3["<b>P3 Proces</b><br/>stavový automat, procesní trasy"]
+    end
+    subgraph B2["Blok 2: Matematické jádro a výstup"]
+        direction TB
+        P4["<b>P4 Důkazy</b><br/>tvrzení v Leanu 4"] --> P5["<b>P5 Zpráva</b><br/>finální prezentace"]
+    end
+    subgraph B3["Blok 3: Empirické a reformní dopady"]
+        direction TB
+        P6["<b>P6 Dopady</b><br/>návrh simulátoru"] -.-> P7["<b>P7 až P10</b><br/>modelace, simulace,<br/>zapojení agentů"]
+    end
+    B1 --> B2
+    B2 -.-> B3
+    classDef hotovo fill:#dcefe3,stroke:#2f6b4a,color:#16301f
+    classDef navrh fill:#fdf0d5,stroke:#9a6b12,color:#3b2a08
+    classDef zamer fill:#f1f1f1,stroke:#777,color:#333,stroke-dasharray:5 4
+    class P0,P1,P2,P3,P4,P5 hotovo
+    class P6 navrh
+    class P7 zamer
+    style B1 fill:none,stroke:#888
+    style B2 fill:none,stroke:#888
+    style B3 fill:none,stroke:#888
+```
+
+Zelené úrovně jsou u prvního zákona hotové, žlutá je návrh. Čárkované úrovně P7 až P10 jsou záměr, práce na nich nezačala.
+
+Vektor je jedna kombinace vstupů, na které se porovnává model se zákonem a formulářem. Procesní trasa je jeden průchod řízením od začátku do konce.
+
 | Úroveň | Otázka |
 |---|---|
 | P0 Archiv | Z jakých textů vycházíme? |
