@@ -66,6 +66,7 @@ Celou tabulku má [`pokryti.csv`](pokryti.csv). Výběr toho, co model nepokrýv
 | [`vysledek.json`](vysledek.json) | počty případů a rozdělení rozdílů |
 | [`rozdily_zakon_vzor.csv`](rozdily_zakon_vzor.csv) | 400 ukázek: 200 případů s největším a 200 s nejmenším rozdílem |
 | [`pokryti.csv`](pokryti.csv) | co ze zákona model počítá, co je vstup a co chybí |
+| [`spocitej.py`](spocitej.py) | orientační výpočet daně z běžných údajů, bez osvobození |
 | [`zakon.py`](zakon.py) | výpočet podle zákona, vzoru a EPO |
 | [`mrizka.py`](mrizka.py) | vytvoří případy a porovná je |
 | [`Davka.lean`](Davka.lean) | pouští model nad souborem případů |

@@ -27,6 +27,8 @@ jobs:
           pip install pymupdf==1.26.6
           for f in zakony/*/P1/nalezy.py; do python -X utf8 "$f"; done
           python -X utf8 zakony/citaty.py
+      - name: Nástroje pro dotazy
+        run: python -X utf8 nastroje/zkouska.py
       - name: Porovnávací kontroly
         run: |
           for f in zakony/*/overit.py situace/*/overit.py; do python -X utf8 "$f" "$(elan which lean)" "$RUNNER_TEMP/$(basename "$(dirname "$f")")"; done

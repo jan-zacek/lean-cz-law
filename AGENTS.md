@@ -17,9 +17,11 @@ Repozitář přepisuje české zákony do Leanu 4 a prověřuje je od úředníh
 | Citáty k nálezům v odkazech | `zakony/<zákon>/P1/nalezy.csv`, ověřuje je `zakony/citaty.py` |
 | Co model nepočítá | `zakony/<zákon>/P2/pokryti.csv` |
 | Jak metodu chápat a kde má hranice | [`docs/proc-lean-v-legislative.md`](docs/proc-lean-v-legislative.md) |
+| Odpověď na otázku ke znění zákona | skill [`dotazy-na-zakon`](.agents/skills/dotazy-na-zakon/SKILL.md) |
+| Hledání, citace a souvislosti v archivu | `nastroje/zakon.py`, jeho zkouška je `nastroje/zkouska.py` |
 | Podobné projekty | [`docs/prehled-projektu.md`](docs/prehled-projektu.md) |
 
-Začněte README zákona, potom otevřete přehled úrovně, které se úkol týká. Soubory `*.fragmenty.json` mají až 3 MB. Nečtěte je celé, hledejte v nich skriptem.
+Začněte README zákona, potom otevřete přehled úrovně, které se úkol týká. Soubory `*.fragmenty.json` mají až 3 MB. Nečtěte je celé, hledejte v nich skriptem `nastroje/zakon.py`.
 
 ## Jak je zákon uspořádaný
 
@@ -71,6 +73,7 @@ Potřebujete [elan](https://github.com/leanprover/elan) (verzi Leanu si vezme z 
 ```bash
 lake build --wfail
 python -X utf8 zakony/citaty.py
+python -X utf8 nastroje/zkouska.py
 python -X utf8 zakony/<zákon>/P1/nalezy.py
 python -X utf8 zakony/<zákon>/overit.py "$(elan which lean)" <prázdná složka>
 python -X utf8 zakony/<zákon>/P5/prehledy.py
@@ -115,6 +118,7 @@ Bez `/fragmenty` vrátí údaje o předpisu. Delší předpisy mají víc strán
    - `P5/prehledy.py` bez parametrů, zapíše README zákona a přehledy ve složkách.
 3. **Výsledky musí být opakovatelné.** Náhodné případy generujte s pevným začátkem (`random.Random(…)`) a do README nedávejte čas běhu.
 4. **Hlavní `README.md`:** přidejte řádek do tabulky zákonů se zněním, stavem a hlavním nálezem.
+5. **Dotazy:** ověřte, že zákon vypisuje `python -X utf8 nastroje/zakon.py seznam` a že příkaz `text` najde jeho ustanovení. Potom ho doplňte do popisu skillu, popis je stejný v `.agents/skills/` i `.claude/skills/`.
 
 ### Co se dá převzít
 

@@ -6,7 +6,7 @@
 ## Na co si dát pozor
 
 - **e-Sbírka pod datem 1. 1. 2027 vydávala starý vzor přiznání.** Vyhláška č. 388/2025 Sb. tam 29. 12. 2026 měla ještě přílohu z roku 2026. Nový vzor je jen v PDF novely č. 206/2026 Sb. ([`206_2026_priloha_vzor_2027.pdf`](zdroje/206_2026_priloha_vzor_2027.pdf)), kontrola proto vychází z něj.
-- **Ceník zemědělské půdy je bez poslední novely.** Vyhlášku č. 298/2014 Sb. mění od 1. 1. 2027 vyhláška č. 287/2026 Sb. Úplné znění k 29. 12. 2026 chybělo, v archivu jsou oba texty zvlášť.
+- **Ceník zemědělské půdy je bez poslední novely.** Vyhlášku č. 298/2014 Sb. mění od 1. 1. 2027 vyhláška č. 287/2026 Sb. Úplné znění k 29. 12. 2026 chybělo, místo textu novely e-Sbírka vydávala jen oznámení, že ho teprve digitalizuje. Archiv proto ceny pro rok 2027 nemá.
 - **Popis elektronického přiznání (EPO) je z 29. 11. 2024.** Novější se nenašel.
 - **5 zdrojů v repozitáři není.** Jde o materiály, které nejsou právním předpisem. Adresy jsou níže, otisky v manifestu.
 

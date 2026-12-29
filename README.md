@@ -67,6 +67,20 @@ python -X utf8 zakony/338-1992-dan-z-nemovitych-veci/overit.py "$(elan which lea
 python -X utf8 situace/vystavba-vhcn/overit.py "$(elan which lean)" /tmp/vhcn
 ```
 
+## Ptejte se zákona
+
+Otevřete repozitář v AI agentovi, který umí spouštět příkazy (Codex, Claude Code, Gemini CLI, GitHub Copilot), a zeptejte se běžnou větou, například „Kdy je daň splatná?“ nebo „Kolik zaplatím za byt 70 m² v Praze 4?“. Skill [`dotazy-na-zakon`](.agents/skills/dotazy-na-zakon/SKILL.md) ho vede k tomu, aby ustanovení ocitoval z archivu, uvedl znění a odkaz do e-Sbírky a částku spočítal skriptem.
+
+Totéž jde i bez agenta, stačí Python 3.12:
+
+```bash
+python -X utf8 nastroje/zakon.py hledej "osvědčení"
+python -X utf8 nastroje/zakon.py text "§ 15 odst. 2" --zakon 338
+python -X utf8 zakony/338-1992-dan-z-nemovitych-veci/P2/spocitej.py --praha 4 --jednotka byt:70
+```
+
+Odpovědi jsou orientační, nenahrazují právní ani daňové poradenství. Agent se může splést, proto si citaci ověřte podle odkazu.
+
 ## Co důkaz znamená a co ne
 
 Jádro Leanu zaručuje, že věta plyne z definic modelu. Nezaručuje, že model správně vykládá zákon. Mezera mezi textem zákona a kódem je hlavní riziko celé metody, proto jsou vedle důkazů úrovně P1 až P3.
