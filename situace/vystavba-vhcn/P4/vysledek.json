@@ -1,0 +1,189 @@
+{
+ "vet": 46,
+ "bez_axiomu": 11,
+ "axiomy": {
+  "Vhcn.Lhuty.seek_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.seek_first": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.seek_success": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.roll_ge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.roll_cross": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.threshold": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.sharp": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.safe_iff": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.wd_strict": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.wd_add": [
+   "propext"
+  ],
+  "Vhcn.Lhuty.overlap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.gap_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.no_gap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.chronology": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.terminal": [
+   "propext"
+  ],
+  "Vhcn.Lhuty.exclusion": [
+   "propext"
+  ],
+  "Vhcn.Lhuty.reachable": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.reachable_gap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Lhuty.zero_reserve": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Graf.certificate": [],
+  "Vhcn.Graf.path_bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Graf.acyclic": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Graf.final_stop": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Vhcn.Graf.shortest": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Protipriklad.gap_iff": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Vhcn.Protipriklad.safe_if_aligned": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Vhcn.Protipriklad.calendar": [],
+  "Vhcn.Protipriklad.threshold": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Protipriklad.no_gap_through_39": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Protipriklad.first_gap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Vhcn.Protipriklad.witness": [],
+  "Vhcn.Protipriklad.counterexample": [],
+  "Vhcn.Protipriklad.publication_based": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Vhcn.Protipriklad.no_trigger_if_timely": [
+   "propext"
+  ],
+  "Vhcn.Protipriklad.unknown_blocks": [],
+  "Vhcn.Protipriklad.unique_if_resolved": [
+   "propext"
+  ],
+  "Vhcn.Protipriklad.duplicate_2n": [
+   "propext"
+  ],
+  "Vhcn.Protipriklad.reachable_witness": [],
+  "Vhcn.Protipriklad.reachable_refutation": [],
+  "Vhcn.Protipriklad.guarded_safety": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Vhcn.Pravidla.afterWindow": [
+   "propext"
+  ],
+  "Vhcn.Pravidla.unknownRequiresCheck": [
+   "propext"
+  ],
+  "Vhcn.Pravidla.noMissingLength": [],
+  "Vhcn.Pravidla.splitCounterexample": [],
+  "Vhcn.Pravidla.priorEntry": [],
+  "Vhcn.Pravidla.differentReview": []
+ },
+ "shodne_radky": {
+  "pracovni_dny": 720,
+  "kalendar_lhut": 730,
+  "soubehy_lhut": 10950,
+  "pruchody": 46807
+ },
+ "shodne_celkem": 59207,
+ "vysledky_pruchodu": {
+  "BEZ_PODNETU_NELZE": 3136,
+  "BEZ_PODNETU_PO_MEZI": 2696,
+  "BEZ_POVOLENI": 1,
+  "KLADNA_REZERVA": 18736,
+  "MOZNO_EX_OFFICIO": 5832,
+  "NULOVA_REZERVA": 208,
+  "OVERIT": 4,
+  "POZDNI_PODNET": 11664,
+  "ROZHODNUTO": 72,
+  "ROZHODNUTO_DRIVE": 72,
+  "VCASNY_PO_MEZI": 4384,
+  "ZAMITNUTO": 2
+ },
+ "prvni_presah_dni": 40,
+ "otisk_vypoctu": "138799621278acadde0c5a57c5c2dbb84fa3d27297ff9e18d720f0edb98a7eaa"
+}

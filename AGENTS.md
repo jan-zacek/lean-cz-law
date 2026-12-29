@@ -13,6 +13,8 @@ Repozitář přepisuje české zákony do Leanu 4 a prověřuje je od úředníh
 | Problémy a výsledky jedné úrovně | `zakony/<zákon>/P0` až `P6`, vždy `README.md` |
 | Úřední texty, ze kterých se vychází | `zakony/<zákon>/P0/manifest.csv` a `P0/zdroje/` |
 | Výpočetní model v Leanu | `zakony/<zákon>/jadro/` |
+| Postup přes víc zákonů najednou | `situace/<situace>/README.md` |
+| Citáty k nálezům v odkazech | `zakony/<zákon>/P1/nalezy.csv`, ověřuje je `zakony/citaty.py` |
 | Co model nepočítá | `zakony/<zákon>/P2/pokryti.csv` |
 | Jak metodu chápat a kde má hranice | [`docs/proc-lean-v-legislative.md`](docs/proc-lean-v-legislative.md) |
 | Podobné projekty | [`docs/prehled-projektu.md`](docs/prehled-projektu.md) |
@@ -38,6 +40,14 @@ zakony/<číslo>-<rok>-<krátký-název>/
 
 Vzorem je [`zakony/338-1992-dan-z-nemovitych-veci`](zakony/338-1992-dan-z-nemovitych-veci/).
 
+### Zákon bez vlastního modelu
+
+Zákon, u kterého se prověřují jen odkazy nebo který je podkladem pro životní situaci, má pouze `README.md`, `P0/` a podle potřeby `P1/nalezy.csv`. Skripty `overit.py` a `P5/prehledy.py` nepotřebuje. Otisky a citáty všech zákonů kontroluje společný `zakony/citaty.py`.
+
+### Životní situace
+
+Složka `situace/<situace>/` skládá víc zákonů do jednoho postupu. Úřední texty ani hodnocení zákonů v ní nejsou, odkazuje na `zakony/`. Úrovně P1 až P4 mají stejný smysl jako u zákona, `overit.py` a `P5/prehledy.py` se volají stejně. Nález patří k zákonu, kterého se týká, situace na něj odkazuje. Vzorem je [`situace/vystavba-vhcn`](situace/vystavba-vhcn/).
+
 ## Pravidla
 
 1. **Hotové jádro neměňte.** `overit.py` hlídá jeho otisk SHA-256. Chybu modelu popište jako nález a doložte testem nebo větou. Opravu jádra dělejte jen na výslovný pokyn a s ní změňte i otisk.
@@ -45,7 +55,7 @@ Vzorem je [`zakony/338-1992-dan-z-nemovitych-veci`](zakony/338-1992-dan-z-nemovi
 3. **Nález bez zdroje není nález.** Uveďte ustanovení, znění, přesný citát a konkrétní vstup s částkou. Citáty ověřuje skript, ne paměť modelu.
 4. **Rozlišujte tři věci:** chybu v předpisu, chybu v modelu a skok, který ze zákona opravdu plyne.
 5. **Kontrolní výpočet pište z textu předpisu, ne z kódu jádra.** Když ho po neshodě upravíte podle jádra, napište to do mezí.
-6. **Čísla do README neopisujte.** Zprávu i přehledy skládají skripty v `P5`. Upravte skript a spusťte ho.
+6. **Čísla do README neopisujte.** Zprávu i přehledy skládají skripty v `P5`. Upravte skript a spusťte ho. Pokud je hodnocení psané ručně, musí jeho čísla hlídat skript.
 7. **Co nebylo ověřené, to napište.** Každý přehled má oddíl Meze. Přeskočená kontrola není splněná kontrola.
 8. **Do repozitáře patří jen texty, které se smějí šířit.** Právní předpisy ano. U studií, komerčních kopií a webových stránek uložte do manifestu jen adresu a otisk.
 9. **Žádné osobní údaje** ani data konkrétních poplatníků. Příklady jsou modelové.
@@ -60,6 +70,7 @@ Potřebujete [elan](https://github.com/leanprover/elan) (verzi Leanu si vezme z 
 
 ```bash
 lake build --wfail
+python -X utf8 zakony/citaty.py
 python -X utf8 zakony/<zákon>/P1/nalezy.py
 python -X utf8 zakony/<zákon>/overit.py "$(elan which lean)" <prázdná složka>
 python -X utf8 zakony/<zákon>/P5/prehledy.py
@@ -67,7 +78,7 @@ python -X utf8 zakony/<zákon>/P5/prehledy.py
 
 Na konci musí být v `overeni.json` hodnota `"vse_ok": true`. Seznam `preskoceno` říká, co neběželo, protože chybí podklady mimo repozitář.
 
-Totéž dělá po každém nahrání [`lean.yml`](.github/workflows/lean.yml) pro všechny složky v `zakony/`. Navíc hlídá, že uložená README odpovídají výsledkům.
+Totéž dělá po každém nahrání [`lean.yml`](.github/workflows/lean.yml) pro všechny složky v `zakony/` a `situace/`, které tyto skripty mají. Navíc hlídá, že uložená README odpovídají výsledkům.
 
 ## Jak přidat další zákon
 
@@ -98,7 +109,7 @@ Bez `/fragmenty` vrátí údaje o předpisu. Delší předpisy mají víc strán
 ### Zapojení do repozitáře
 
 1. **`lakefile.toml`:** přidejte `lean_lib` pro jádro a pro věty z P4 a obě jména zapište do `defaultTargets`. Názvy souborů `.lean` musí být v celém repozitáři jedinečné. `Audit` a `Overeni` už jsou obsazené.
-2. **Povinné skripty.** Automatický běh je u každého zákona volá takto a chyba musí vrátit nenulový kód:
+2. **Povinné skripty.** Automatický běh je u každého zákona s modelem volá takto a chyba musí vrátit nenulový kód:
    - `P1/nalezy.py` bez parametrů,
    - `overit.py <cesta k lean> <prázdná složka>`,
    - `P5/prehledy.py` bez parametrů, zapíše README zákona a přehledy ve složkách.

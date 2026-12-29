@@ -1,0 +1,47 @@
+{
+  "runs": 46807,
+  "outcomes": {
+    "OVERIT": 4,
+    "ZAMITNUTO": 2,
+    "BEZ_POVOLENI": 1,
+    "ROZHODNUTO_DRIVE": 72,
+    "ROZHODNUTO": 72,
+    "KLADNA_REZERVA": 18736,
+    "POZDNI_PODNET": 11664,
+    "BEZ_PODNETU_NELZE": 3136,
+    "NULOVA_REZERVA": 208,
+    "VCASNY_PO_MEZI": 4384,
+    "BEZ_PODNETU_PO_MEZI": 2696,
+    "MOZNO_EX_OFFICIO": 5832
+  },
+  "shortest": 9,
+  "calendar": {
+    "nominal": {
+      "40": 166,
+      "41": 74,
+      "42": 36,
+      "36": 2,
+      "37": 7,
+      "38": 13,
+      "39": 61,
+      "43": 6
+    },
+    "pracovni": {
+      "41": 85,
+      "40": 108,
+      "42": 107,
+      "36": 2,
+      "39": 48,
+      "38": 3,
+      "44": 3,
+      "43": 4,
+      "37": 5
+    }
+  },
+  "changes": 173,
+  "windows": {
+    "PRED": 4380,
+    "SHODA": 2190,
+    "PO": 4380
+  }
+}

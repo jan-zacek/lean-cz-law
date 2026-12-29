@@ -1,6 +1,6 @@
 name = "lean-cz-law"
 version = "0.1.0"
-defaultTargets = ["CzechPropertyTax", "Audit", "Overeni"]
+defaultTargets = ["CzechPropertyTax", "Audit", "Overeni", "VystavbaVhcn"]
 
 # Každý zákon má modely a důkazy ve vlastní složce pod zakony/.
 [[lean_lib]]
@@ -16,3 +16,8 @@ srcDir = "zakony/338-1992-dan-z-nemovitych-veci/jadro"
 [[lean_lib]]
 name = "Overeni"
 srcDir = "zakony/338-1992-dan-z-nemovitych-veci/P4"
+
+# Životní situace mají důkazy ve vlastní složce pod situace/.
+[[lean_lib]]
+name = "VystavbaVhcn"
+srcDir = "situace/vystavba-vhcn/P4"

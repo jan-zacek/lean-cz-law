@@ -1,0 +1,173 @@
+﻿od_ID;stav;datum;udalost;pramen;do_ID;novy_stav
+0;START;2027-01-03;Zařazení do větve A;§ 171 SZ, příloha 1, § 212 SZ, § 10 VHCN;1;TRASA
+0;START;2027-01-03;Zařazení do větve S;§ 171 SZ, příloha 1, § 212 SZ, § 10 VHCN;2;TRASA
+0;START;2027-01-03;Zařazení do větve D;§ 171 SZ, příloha 1, § 212 SZ, § 10 VHCN;3;TRASA
+1;TRASA;2027-01-04;Podáno a přijato, minimum GIA doloženo;GIA 7/4–5;4;PODANO
+1;TRASA;2027-01-04;Podáno a přijato, minimum GIA chybí;GIA 7/4–5;5;PODANO
+2;TRASA;2027-01-04;Podáno a přijato, minimum GIA doloženo;GIA 7/4–5;6;PODANO
+2;TRASA;2027-01-04;Podáno a přijato, minimum GIA chybí;GIA 7/4–5;7;PODANO
+3;TRASA;2027-01-04;Drobná síť 240 m, souhlasy doloženy. Evidence EVIDOVAT;§ 8 a 12 VHCN;8;BEZ_POVOLENI
+4;PODANO;2027-01-25;Konec 15. pracovního dne bez zamítnutí;GIA 7/4;9;KONTROLA
+5;PODANO;2027-01-25;Úřad využil možnost zamítnutí;GIA 7/4;10;ZAMITNUTO
+5;PODANO;2027-01-25;Konec 15. pracovního dne bez zamítnutí;GIA 7/4;9;KONTROLA
+6;PODANO;2027-01-25;Konec 15. pracovního dne bez zamítnutí;GIA 7/4;11;KONTROLA
+7;PODANO;2027-01-25;Úřad využil možnost zamítnutí;GIA 7/4;12;ZAMITNUTO
+7;PODANO;2027-01-25;Konec 15. pracovního dne bez zamítnutí;GIA 7/4;11;KONTROLA
+9;KONTROLA;2027-02-01;Bez výzvy do konce dne, bezvadnost od podání;§ 9/2 VHCN;13;BEH
+9;KONTROLA;2027-02-01;Výzva vypravena v poslední den;§ 9/1 VHCN;14;VYZVA
+11;KONTROLA;2027-02-01;Úplná žádost, řízení pokračuje;§ 196/1 SZ;15;BEH
+11;KONTROLA;2027-02-01;Pro vady doloženo přerušení a výzva;§ 196/4 SZ;16;VYZVA
+13;BEH;2027-02-02;Bez prodloužení, mez 2027-03-05;§ 10 VHCN;17;LHUTA
+13;BEH;2027-02-02;Doloženo prodloužení o 60 dní, mez 2027-05-04;§ 10 VHCN;18;LHUTA
+14;VYZVA;2027-02-01;Výzva doručena;§ 9/1 VHCN;19;DORUCENO
+14;VYZVA;2027-02-04;Výzva doručena;§ 9/1 VHCN;20;DORUCENO
+15;BEH;2027-02-02;Bez prodloužení, mez 2027-02-03;§ 196 SZ;21;LHUTA
+15;BEH;2027-02-02;Doloženo prodloužení o 30 dní, mez 2027-03-05;§ 196 SZ;22;LHUTA
+16;VYZVA;2027-02-01;Výzva doručena;modelová událost SZ;23;DORUCENO
+16;VYZVA;2027-02-04;Výzva doručena;modelová událost SZ;24;DORUCENO
+17;LHUTA;2027-03-05;Rozhodnutí vydáno v poslední den;§ 11/1 VHCN;25;ROZHODNUTO
+17;LHUTA;2027-03-05;Konec dne bez rozhodnutí, modelová fikce;§ 11/1 VHCN;26;FIKCE
+18;LHUTA;2027-05-04;Rozhodnutí vydáno v poslední den;§ 11/1 VHCN;25;ROZHODNUTO
+18;LHUTA;2027-05-04;Konec dne bez rozhodnutí, modelová fikce;§ 11/1 VHCN;27;FIKCE
+19;DORUCENO;2027-03-01;Náprava nedoložena, předat k posouzení;§ 9/1 VHCN;28;OVERIT
+19;DORUCENO;2027-03-01;Vady odstraněny, potvrzen nový počátek;§ 10 VHCN – předpoklad;29;BEH
+20;DORUCENO;2027-03-04;Náprava nedoložena, předat k posouzení;§ 9/1 VHCN;28;OVERIT
+20;DORUCENO;2027-03-04;Vady odstraněny, potvrzen nový počátek;§ 10 VHCN – předpoklad;30;BEH
+21;LHUTA;2027-02-03;Rozhodnutí vydáno v poslední den;§ 212a/1 SZ;31;ROZHODNUTO
+21;LHUTA;2027-02-03;Konec dne bez rozhodnutí, modelová fikce;§ 212a/1 SZ;32;FIKCE
+22;LHUTA;2027-03-05;Rozhodnutí vydáno v poslední den;§ 212a/1 SZ;31;ROZHODNUTO
+22;LHUTA;2027-03-05;Konec dne bez rozhodnutí, modelová fikce;§ 212a/1 SZ;33;FIKCE
+23;DORUCENO;2027-02-11;Vady odstraněny, potvrzen nový počátek;§ 196/4 SZ;34;BEH
+24;DORUCENO;2027-02-14;Vady odstraněny, potvrzen nový počátek;§ 196/4 SZ;35;BEH
+26;FIKCE;2027-03-12;Osvědčení vydáno v poslední modelový den;§ 11/2 VHCN;36;OSVEDCENI
+27;FIKCE;2027-05-11;Osvědčení vydáno v poslední modelový den;§ 11/2 VHCN;37;OSVEDCENI
+29;BEH;2027-03-02;Bez prodloužení, mez 2027-04-30;§ 10 VHCN;38;LHUTA
+29;BEH;2027-03-02;Doloženo prodloužení o 60 dní, mez 2027-06-29;§ 10 VHCN;39;LHUTA
+30;BEH;2027-03-05;Bez prodloužení, mez 2027-05-03;§ 10 VHCN;40;LHUTA
+30;BEH;2027-03-05;Doloženo prodloužení o 60 dní, mez 2027-07-02;§ 10 VHCN;41;LHUTA
+32;FIKCE;2027-02-18;Osvědčení vydáno v poslední modelový den;§ 212a/2 SZ;42;OSVEDCENI
+33;FIKCE;2027-03-20;Osvědčení vydáno v poslední modelový den;§ 212a/2 SZ;43;OSVEDCENI
+34;BEH;2027-02-12;Bez prodloužení, mez 2027-03-13;§ 196 SZ;44;LHUTA
+34;BEH;2027-02-12;Doloženo prodloužení o 30 dní, mez 2027-04-12;§ 196 SZ;45;LHUTA
+35;BEH;2027-02-15;Bez prodloužení, mez 2027-03-16;§ 196 SZ;46;LHUTA
+35;BEH;2027-02-15;Doloženo prodloužení o 30 dní, mez 2027-04-15;§ 196 SZ;47;LHUTA
+36;OSVEDCENI;2027-03-12;Zveřejnění v den vydání;modelová událost;48;ZVEREJNENO
+36;OSVEDCENI;2027-04-26;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;49;ZVEREJNENO
+37;OSVEDCENI;2027-05-11;Zveřejnění v den vydání;modelová událost;50;ZVEREJNENO
+37;OSVEDCENI;2027-06-25;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;51;ZVEREJNENO
+38;LHUTA;2027-04-30;Rozhodnutí vydáno v poslední den;§ 11/1 VHCN;25;ROZHODNUTO
+38;LHUTA;2027-04-30;Konec dne bez rozhodnutí, modelová fikce;§ 11/1 VHCN;52;FIKCE
+39;LHUTA;2027-06-29;Rozhodnutí vydáno v poslední den;§ 11/1 VHCN;25;ROZHODNUTO
+39;LHUTA;2027-06-29;Konec dne bez rozhodnutí, modelová fikce;§ 11/1 VHCN;53;FIKCE
+40;LHUTA;2027-05-03;Rozhodnutí vydáno v poslední den;§ 11/1 VHCN;25;ROZHODNUTO
+40;LHUTA;2027-05-03;Konec dne bez rozhodnutí, modelová fikce;§ 11/1 VHCN;54;FIKCE
+41;LHUTA;2027-07-02;Rozhodnutí vydáno v poslední den;§ 11/1 VHCN;25;ROZHODNUTO
+41;LHUTA;2027-07-02;Konec dne bez rozhodnutí, modelová fikce;§ 11/1 VHCN;55;FIKCE
+42;OSVEDCENI;2027-02-18;Zveřejnění v den vydání;modelová událost;56;ZVEREJNENO
+42;OSVEDCENI;2027-04-04;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;57;ZVEREJNENO
+43;OSVEDCENI;2027-03-20;Zveřejnění v den vydání;modelová událost;58;ZVEREJNENO
+43;OSVEDCENI;2027-05-04;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;59;ZVEREJNENO
+44;LHUTA;2027-03-13;Rozhodnutí vydáno v poslední den;§ 212a/1 SZ;31;ROZHODNUTO
+44;LHUTA;2027-03-13;Konec dne bez rozhodnutí, modelová fikce;§ 212a/1 SZ;60;FIKCE
+45;LHUTA;2027-04-12;Rozhodnutí vydáno v poslední den;§ 212a/1 SZ;31;ROZHODNUTO
+45;LHUTA;2027-04-12;Konec dne bez rozhodnutí, modelová fikce;§ 212a/1 SZ;61;FIKCE
+46;LHUTA;2027-03-16;Rozhodnutí vydáno v poslední den;§ 212a/1 SZ;31;ROZHODNUTO
+46;LHUTA;2027-03-16;Konec dne bez rozhodnutí, modelová fikce;§ 212a/1 SZ;62;FIKCE
+47;LHUTA;2027-04-15;Rozhodnutí vydáno v poslední den;§ 212a/1 SZ;31;ROZHODNUTO
+47;LHUTA;2027-04-15;Konec dne bez rozhodnutí, modelová fikce;§ 212a/1 SZ;63;FIKCE
+48;ZVEREJNENO;2027-03-13;Podnět v den 1 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+48;ZVEREJNENO;2027-03-27;Podnět v den 15 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+48;ZVEREJNENO;2027-03-27;Bez podnětu po 15 dnech · BEZ_PODNETU_NELZE;§ 11/3–5 VHCN;65;BEZ_PODNETU_NELZE
+49;ZVEREJNENO;2027-04-27;Podnět v den 1 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+49;ZVEREJNENO;2027-05-11;Podnět v den 15 · PODNET_PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;66;PODNET_PO_MEZI_ROZHODNUTI
+49;ZVEREJNENO;2027-05-11;Bez podnětu po 15 dnech · PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;67;PO_MEZI_ROZHODNUTI
+50;ZVEREJNENO;2027-05-12;Podnět v den 1 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+50;ZVEREJNENO;2027-05-26;Podnět v den 15 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+50;ZVEREJNENO;2027-05-26;Bez podnětu po 15 dnech · BEZ_PODNETU_NELZE;§ 11/3–5 VHCN;65;BEZ_PODNETU_NELZE
+51;ZVEREJNENO;2027-06-26;Podnět v den 1 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+51;ZVEREJNENO;2027-07-10;Podnět v den 15 · PODNET_PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;66;PODNET_PO_MEZI_ROZHODNUTI
+51;ZVEREJNENO;2027-07-10;Bez podnětu po 15 dnech · PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;67;PO_MEZI_ROZHODNUTI
+52;FIKCE;2027-05-07;Osvědčení vydáno v poslední modelový den;§ 11/2 VHCN;68;OSVEDCENI
+53;FIKCE;2027-07-08;Osvědčení vydáno v poslední modelový den;§ 11/2 VHCN;69;OSVEDCENI
+54;FIKCE;2027-05-10;Osvědčení vydáno v poslední modelový den;§ 11/2 VHCN;70;OSVEDCENI
+55;FIKCE;2027-07-13;Osvědčení vydáno v poslední modelový den;§ 11/2 VHCN;71;OSVEDCENI
+56;ZVEREJNENO;2027-02-19;Podnět v den 1 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+56;ZVEREJNENO;2027-03-05;Podnět v den 15 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+56;ZVEREJNENO;2027-03-05;Bez podnětu po 15 dnech · MOZNO_EX_OFFICIO;§ 212a/3–5 SZ;73;MOZNO_EX_OFFICIO
+57;ZVEREJNENO;2027-04-05;Podnět v den 1 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+57;ZVEREJNENO;2027-04-19;Podnět v den 15 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+57;ZVEREJNENO;2027-04-19;Bez podnětu po 15 dnech · MOZNO_EX_OFFICIO;§ 212a/3–5 SZ;73;MOZNO_EX_OFFICIO
+58;ZVEREJNENO;2027-03-21;Podnět v den 1 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+58;ZVEREJNENO;2027-04-04;Podnět v den 15 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+58;ZVEREJNENO;2027-04-04;Bez podnětu po 15 dnech · MOZNO_EX_OFFICIO;§ 212a/3–5 SZ;73;MOZNO_EX_OFFICIO
+59;ZVEREJNENO;2027-05-05;Podnět v den 1 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+59;ZVEREJNENO;2027-05-19;Podnět v den 15 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+59;ZVEREJNENO;2027-05-19;Bez podnětu po 15 dnech · MOZNO_EX_OFFICIO;§ 212a/3–5 SZ;73;MOZNO_EX_OFFICIO
+60;FIKCE;2027-03-28;Osvědčení vydáno v poslední modelový den;§ 212a/2 SZ;74;OSVEDCENI
+61;FIKCE;2027-04-27;Osvědčení vydáno v poslední modelový den;§ 212a/2 SZ;75;OSVEDCENI
+62;FIKCE;2027-03-31;Osvědčení vydáno v poslední modelový den;§ 212a/2 SZ;76;OSVEDCENI
+63;FIKCE;2027-04-30;Osvědčení vydáno v poslední modelový den;§ 212a/2 SZ;77;OSVEDCENI
+68;OSVEDCENI;2027-05-07;Zveřejnění v den vydání;modelová událost;78;ZVEREJNENO
+68;OSVEDCENI;2027-06-21;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;79;ZVEREJNENO
+69;OSVEDCENI;2027-07-08;Zveřejnění v den vydání;modelová událost;80;ZVEREJNENO
+69;OSVEDCENI;2027-08-22;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;81;ZVEREJNENO
+70;OSVEDCENI;2027-05-10;Zveřejnění v den vydání;modelová událost;82;ZVEREJNENO
+70;OSVEDCENI;2027-06-24;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;83;ZVEREJNENO
+71;OSVEDCENI;2027-07-13;Zveřejnění v den vydání;modelová událost;84;ZVEREJNENO
+71;OSVEDCENI;2027-08-27;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;85;ZVEREJNENO
+74;OSVEDCENI;2027-03-28;Zveřejnění v den vydání;modelová událost;86;ZVEREJNENO
+74;OSVEDCENI;2027-05-12;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;87;ZVEREJNENO
+75;OSVEDCENI;2027-04-27;Zveřejnění v den vydání;modelová událost;88;ZVEREJNENO
+75;OSVEDCENI;2027-06-11;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;89;ZVEREJNENO
+76;OSVEDCENI;2027-03-31;Zveřejnění v den vydání;modelová událost;90;ZVEREJNENO
+76;OSVEDCENI;2027-05-15;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;91;ZVEREJNENO
+77;OSVEDCENI;2027-04-30;Zveřejnění v den vydání;modelová událost;92;ZVEREJNENO
+77;OSVEDCENI;2027-06-14;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;93;ZVEREJNENO
+78;ZVEREJNENO;2027-05-08;Podnět v den 1 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+78;ZVEREJNENO;2027-05-22;Podnět v den 15 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+78;ZVEREJNENO;2027-05-22;Bez podnětu po 15 dnech · BEZ_PODNETU_NELZE;§ 11/3–5 VHCN;65;BEZ_PODNETU_NELZE
+79;ZVEREJNENO;2027-06-22;Podnět v den 1 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+79;ZVEREJNENO;2027-07-06;Podnět v den 15 · PODNET_PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;66;PODNET_PO_MEZI_ROZHODNUTI
+79;ZVEREJNENO;2027-07-06;Bez podnětu po 15 dnech · PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;67;PO_MEZI_ROZHODNUTI
+80;ZVEREJNENO;2027-07-09;Podnět v den 1 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+80;ZVEREJNENO;2027-07-23;Podnět v den 15 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+80;ZVEREJNENO;2027-07-23;Bez podnětu po 15 dnech · BEZ_PODNETU_NELZE;§ 11/3–5 VHCN;65;BEZ_PODNETU_NELZE
+81;ZVEREJNENO;2027-08-23;Podnět v den 1 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+81;ZVEREJNENO;2027-09-06;Podnět v den 15 · PODNET_PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;66;PODNET_PO_MEZI_ROZHODNUTI
+81;ZVEREJNENO;2027-09-06;Bez podnětu po 15 dnech · PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;67;PO_MEZI_ROZHODNUTI
+82;ZVEREJNENO;2027-05-11;Podnět v den 1 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+82;ZVEREJNENO;2027-05-25;Podnět v den 15 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+82;ZVEREJNENO;2027-05-25;Bez podnětu po 15 dnech · BEZ_PODNETU_NELZE;§ 11/3–5 VHCN;65;BEZ_PODNETU_NELZE
+83;ZVEREJNENO;2027-06-25;Podnět v den 1 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+83;ZVEREJNENO;2027-07-09;Podnět v den 15 · PODNET_PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;66;PODNET_PO_MEZI_ROZHODNUTI
+83;ZVEREJNENO;2027-07-09;Bez podnětu po 15 dnech · PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;67;PO_MEZI_ROZHODNUTI
+84;ZVEREJNENO;2027-07-14;Podnět v den 1 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+84;ZVEREJNENO;2027-07-28;Podnět v den 15 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+84;ZVEREJNENO;2027-07-28;Bez podnětu po 15 dnech · BEZ_PODNETU_NELZE;§ 11/3–5 VHCN;65;BEZ_PODNETU_NELZE
+85;ZVEREJNENO;2027-08-28;Podnět v den 1 · VCASNY_PODNET;§ 11/3–5 VHCN;64;VCASNY_PODNET
+85;ZVEREJNENO;2027-09-11;Podnět v den 15 · PODNET_PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;66;PODNET_PO_MEZI_ROZHODNUTI
+85;ZVEREJNENO;2027-09-11;Bez podnětu po 15 dnech · PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;67;PO_MEZI_ROZHODNUTI
+86;ZVEREJNENO;2027-03-29;Podnět v den 1 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+86;ZVEREJNENO;2027-04-12;Podnět v den 15 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+86;ZVEREJNENO;2027-04-12;Bez podnětu po 15 dnech · MOZNO_EX_OFFICIO;§ 212a/3–5 SZ;73;MOZNO_EX_OFFICIO
+87;ZVEREJNENO;2027-05-13;Podnět v den 1 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+87;ZVEREJNENO;2027-05-27;Podnět v den 15 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+87;ZVEREJNENO;2027-05-27;Bez podnětu po 15 dnech · MOZNO_EX_OFFICIO;§ 212a/3–5 SZ;73;MOZNO_EX_OFFICIO
+88;ZVEREJNENO;2027-04-28;Podnět v den 1 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+88;ZVEREJNENO;2027-05-12;Podnět v den 15 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+88;ZVEREJNENO;2027-05-12;Bez podnětu po 15 dnech · MOZNO_EX_OFFICIO;§ 212a/3–5 SZ;73;MOZNO_EX_OFFICIO
+89;ZVEREJNENO;2027-06-12;Podnět v den 1 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+89;ZVEREJNENO;2027-06-26;Podnět v den 15 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+89;ZVEREJNENO;2027-06-26;Bez podnětu po 15 dnech · MOZNO_EX_OFFICIO;§ 212a/3–5 SZ;73;MOZNO_EX_OFFICIO
+90;ZVEREJNENO;2027-04-01;Podnět v den 1 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+90;ZVEREJNENO;2027-04-15;Podnět v den 15 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+90;ZVEREJNENO;2027-04-15;Bez podnětu po 15 dnech · MOZNO_EX_OFFICIO;§ 212a/3–5 SZ;73;MOZNO_EX_OFFICIO
+91;ZVEREJNENO;2027-05-16;Podnět v den 1 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+91;ZVEREJNENO;2027-05-30;Podnět v den 15 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+91;ZVEREJNENO;2027-05-30;Bez podnětu po 15 dnech · MOZNO_EX_OFFICIO;§ 212a/3–5 SZ;73;MOZNO_EX_OFFICIO
+92;ZVEREJNENO;2027-05-01;Podnět v den 1 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+92;ZVEREJNENO;2027-05-15;Podnět v den 15 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+92;ZVEREJNENO;2027-05-15;Bez podnětu po 15 dnech · MOZNO_EX_OFFICIO;§ 212a/3–5 SZ;73;MOZNO_EX_OFFICIO
+93;ZVEREJNENO;2027-06-15;Podnět v den 1 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+93;ZVEREJNENO;2027-06-29;Podnět v den 15 · VCASNY_PODNET;§ 212a/3–5 SZ;72;VCASNY_PODNET
+93;ZVEREJNENO;2027-06-29;Bez podnětu po 15 dnech · MOZNO_EX_OFFICIO;§ 212a/3–5 SZ;73;MOZNO_EX_OFFICIO

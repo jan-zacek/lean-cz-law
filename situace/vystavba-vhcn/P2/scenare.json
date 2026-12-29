@@ -1,0 +1,1111 @@
+[
+ {
+  "id": "S01",
+  "rule": "spoustec",
+  "case": "Znalost před zadáním dokumentace",
+  "args": [
+   "2027-01-04",
+   "2027-05-01",
+   "2027-02-01"
+  ],
+  "expected": "EU_DRIVE",
+  "ref": "GIA 6/1, A7/4"
+ },
+ {
+  "id": "S02",
+  "rule": "mez",
+  "case": "Dva měsíce před podáním",
+  "args": [
+   "2027-04-15"
+  ],
+  "expected": "2027-02-15",
+  "ref": "GIA 6/1, A7/1"
+ },
+ {
+  "id": "S03",
+  "rule": "mez",
+  "case": "Kratší cílový měsíc",
+  "args": [
+   "2027-04-30"
+  ],
+  "expected": "2027-02-28",
+  "ref": "GIA 6/1, A7/1"
+ },
+ {
+  "id": "S04",
+  "rule": "okna",
+  "case": "Přijetí a podání týž den",
+  "args": [
+   "2027-01-04",
+   "2027-01-04"
+  ],
+  "expected": "2027-01-25 / 2027-02-01 / 2027-02-01",
+  "ref": "GIA 7/4–5, A9"
+ },
+ {
+  "id": "S05",
+  "rule": "okna",
+  "case": "Přijetí o den později",
+  "args": [
+   "2027-01-05",
+   "2027-01-04"
+  ],
+  "expected": "2027-01-26 / 2027-02-02 / 2027-02-01",
+  "ref": "GIA 7/4–5, A9"
+ },
+ {
+  "id": "S06",
+  "rule": "eu",
+  "case": "Chybí minimum, den 15",
+  "args": [
+   "2027-01-04",
+   "2027-01-25",
+   false,
+   true,
+   false
+  ],
+  "expected": "LZE_POSOUDIT",
+  "ref": "GIA 7/4"
+ },
+ {
+  "id": "S07",
+  "rule": "eu",
+  "case": "Den 16",
+  "args": [
+   "2027-01-04",
+   "2027-01-26",
+   false,
+   true,
+   false
+  ],
+  "expected": "MIMO_OKNO",
+  "ref": "GIA 7/4"
+ },
+ {
+  "id": "S08",
+  "rule": "eu",
+  "case": "Pozdní, ale už dostupné minimum",
+  "args": [
+   "2027-01-04",
+   "2027-01-20",
+   true,
+   true,
+   false
+  ],
+  "expected": "BEZ_SIGNALU",
+  "ref": "GIA 7/4"
+ },
+ {
+  "id": "S09",
+  "rule": "eu",
+  "case": "Výjimka",
+  "args": [
+   "2027-01-04",
+   "2027-01-20",
+   false,
+   true,
+   true
+  ],
+  "expected": "BEZ_SIGNALU",
+  "ref": "GIA 7/4"
+ },
+ {
+  "id": "S10",
+  "rule": "eu",
+  "case": "Neznámý stav",
+  "args": [
+   "2027-01-04",
+   "2027-01-20",
+   null,
+   true,
+   false
+  ],
+  "expected": "OVERIT",
+  "ref": "GIA 7/4"
+ },
+ {
+  "id": "S11",
+  "rule": "eu",
+  "case": "Zmocnění neověřeno",
+  "args": [
+   "2027-01-04",
+   "2027-01-20",
+   true,
+   null,
+   false
+  ],
+  "expected": "OVERIT",
+  "ref": "GIA 7/4"
+ },
+ {
+  "id": "S12",
+  "rule": "eu",
+  "case": "Jiný operátor",
+  "args": [
+   "2027-01-04",
+   "2027-01-20",
+   true,
+   false,
+   false
+  ],
+  "expected": "LZE_POSOUDIT",
+  "ref": "GIA 7/4"
+ },
+ {
+  "id": "S13",
+  "rule": "prechod",
+  "case": "Rozpracovaná stavba bez starého zápisu",
+  "args": [
+   "2026-11-20",
+   true,
+   false
+  ],
+  "expected": "2027-12-03",
+  "ref": "A19/5"
+ },
+ {
+  "id": "S14",
+  "rule": "mez",
+  "case": "Žádost 15. ledna, mez před zadáním",
+  "args": [
+   "2027-01-15"
+  ],
+  "expected": "2026-11-15",
+  "ref": "GIA 6/1, A7/1"
+ },
+ {
+  "id": "S15",
+  "rule": "prechod",
+  "case": "Dřívější zápis",
+  "args": [
+   "2026-11-20",
+   true,
+   true
+  ],
+  "expected": "MIMO_19_5",
+  "ref": "A19/5"
+ },
+ {
+  "id": "S16",
+  "rule": "prechod",
+  "case": "Starý zápis neznámý",
+  "args": [
+   "2026-11-20",
+   true,
+   null
+  ],
+  "expected": "OVERIT",
+  "ref": "A19/5"
+ },
+ {
+  "id": "S17",
+  "rule": "prechod",
+  "case": "Zadání v den účinnosti",
+  "args": [
+   "2026-12-03",
+   true,
+   false
+  ],
+  "expected": "MIMO_19_5",
+  "ref": "A19/5"
+ },
+ {
+  "id": "S18",
+  "rule": "stary",
+  "case": "rizeni_194_neukoncene",
+  "args": [
+   "rizeni_194_neukoncene"
+  ],
+  "expected": "DOKONCIT_194",
+  "ref": "A19/6–7"
+ },
+ {
+  "id": "S19",
+  "rule": "stary",
+  "case": "smlouva_194",
+  "args": [
+   "smlouva_194"
+  ],
+  "expected": "ZACHOVAT_PRAVA",
+  "ref": "A19/6–7"
+ },
+ {
+  "id": "S20",
+  "rule": "stary",
+  "case": "spor_ze_smlouvy_194",
+  "args": [
+   "spor_ze_smlouvy_194"
+  ],
+  "expected": "SPOR_14",
+  "ref": "A19/6–7"
+ },
+ {
+  "id": "S21",
+  "rule": "evidence",
+  "case": "Délka v mm a volba výjimky",
+  "args": [
+   99999,
+   true
+  ],
+  "expected": "VYJIMKA",
+  "ref": "GIA 6/2, A8/3"
+ },
+ {
+  "id": "S22",
+  "rule": "evidence",
+  "case": "Délka v mm a volba výjimky",
+  "args": [
+   100000,
+   true
+  ],
+  "expected": "VYJIMKA",
+  "ref": "GIA 6/2, A8/3"
+ },
+ {
+  "id": "S23",
+  "rule": "evidence",
+  "case": "Délka v mm a volba výjimky",
+  "args": [
+   100001,
+   true
+  ],
+  "expected": "EVIDOVAT",
+  "ref": "GIA 6/2, A8/3"
+ },
+ {
+  "id": "S24",
+  "rule": "evidence",
+  "case": "Délka v mm a volba výjimky",
+  "args": [
+   240000,
+   true
+  ],
+  "expected": "EVIDOVAT",
+  "ref": "GIA 6/2, A8/3"
+ },
+ {
+  "id": "S25",
+  "rule": "evidence",
+  "case": "Délka v mm a volba výjimky",
+  "args": [
+   80000,
+   true
+  ],
+  "expected": "VYJIMKA",
+  "ref": "GIA 6/2, A8/3"
+ },
+ {
+  "id": "S26",
+  "rule": "evidence",
+  "case": "Délka v mm a volba výjimky",
+  "args": [
+   80000,
+   null
+  ],
+  "expected": "OVERIT_VOLBU",
+  "ref": "GIA 6/2, A8/3"
+ },
+ {
+  "id": "S27",
+  "rule": "evidence",
+  "case": "Délka v mm a volba výjimky",
+  "args": [
+   80000,
+   false
+  ],
+  "expected": "EVIDOVAT",
+  "ref": "GIA 6/2, A8/3"
+ },
+ {
+  "id": "S28",
+  "rule": "evidence",
+  "case": "Délka v mm a volba výjimky",
+  "args": [
+   null,
+   true
+  ],
+  "expected": "OVERIT_DELKU",
+  "ref": "GIA 6/2, A8/3"
+ },
+ {
+  "id": "S29",
+  "rule": "evidence",
+  "case": "Ověřený uzavřený areál",
+  "args": [
+   240000,
+   true,
+   true
+  ],
+  "expected": "VYJIMKA",
+  "ref": "GIA 6/2, A8/3"
+ },
+ {
+  "id": "S30",
+  "rule": "evidence",
+  "case": "Mimořádný postup",
+  "args": [
+   240000,
+   true,
+   false,
+   true
+  ],
+  "expected": "VYJIMKA",
+  "ref": "GIA 6/2, A8/3"
+ },
+ {
+  "id": "S31",
+  "rule": "vady",
+  "case": "Stav výzvy ke konci dne",
+  "args": [
+   "2027-01-04",
+   "2027-01-29",
+   "NE",
+   null
+  ],
+  "expected": "BEZI",
+  "ref": "A9"
+ },
+ {
+  "id": "S32",
+  "rule": "vady",
+  "case": "Stav výzvy ke konci dne",
+  "args": [
+   "2027-01-04",
+   "2027-02-01",
+   "NE",
+   null
+  ],
+  "expected": "OD_POCATKU",
+  "ref": "A9"
+ },
+ {
+  "id": "S33",
+  "rule": "vady",
+  "case": "Stav výzvy ke konci dne",
+  "args": [
+   "2027-01-04",
+   "2027-02-03",
+   null,
+   null
+  ],
+  "expected": "OVERIT",
+  "ref": "A9"
+ },
+ {
+  "id": "S34",
+  "rule": "vady",
+  "case": "Stav výzvy ke konci dne",
+  "args": [
+   "2027-01-04",
+   "2027-02-03",
+   "2027-02-02",
+   null
+  ],
+  "expected": "OD_POCATKU",
+  "ref": "A9"
+ },
+ {
+  "id": "S35",
+  "rule": "vady",
+  "case": "Stav výzvy ke konci dne",
+  "args": [
+   "2027-01-04",
+   "2027-02-03",
+   "2027-02-01",
+   null
+  ],
+  "expected": "CEKA_DORUCENI",
+  "ref": "A9"
+ },
+ {
+  "id": "S36",
+  "rule": "vady",
+  "case": "Stav výzvy ke konci dne",
+  "args": [
+   "2027-01-04",
+   "2027-02-05",
+   "2027-02-01",
+   "2027-02-04"
+  ],
+  "expected": "2027-03-04",
+  "ref": "A9"
+ },
+ {
+  "id": "S37",
+  "rule": "vhcn",
+  "case": "Prodloužení bez automatického stavění",
+  "args": [
+   "2027-01-04",
+   0,
+   "",
+   false
+  ],
+  "expected": "2027-03-05",
+  "ref": "A10, S184/3–4"
+ },
+ {
+  "id": "S38",
+  "rule": "vhcn",
+  "case": "Prodloužení bez automatického stavění",
+  "args": [
+   "2027-01-04",
+   60,
+   "184_3",
+   true
+  ],
+  "expected": "2027-05-04",
+  "ref": "A10, S184/3–4"
+ },
+ {
+  "id": "S39",
+  "rule": "vhcn",
+  "case": "Prodloužení bez automatického stavění",
+  "args": [
+   "2027-01-04",
+   60,
+   "mnoho",
+   false
+  ],
+  "expected": "NEDOLOZENO",
+  "ref": "A10, S184/3–4"
+ },
+ {
+  "id": "S40",
+  "rule": "vhcn",
+  "case": "Prodloužení bez automatického stavění",
+  "args": [
+   "2027-01-04",
+   61,
+   "oba",
+   true
+  ],
+  "expected": "MIMO_LIMIT",
+  "ref": "A10, S184/3–4"
+ },
+ {
+  "id": "S41",
+  "rule": "vhcn",
+  "case": "Prodloužení bez automatického stavění",
+  "args": [
+   "2027-01-04",
+   30,
+   "jiny",
+   true
+  ],
+  "expected": "NEDOLOZENO",
+  "ref": "A10, S184/3–4"
+ },
+ {
+  "id": "S42",
+  "rule": "vhcn",
+  "case": "Prodloužení bez automatického stavění",
+  "args": [
+   "2027-01-04",
+   60,
+   "oba",
+   true
+  ],
+  "expected": "2027-05-04",
+  "ref": "A10, S184/3–4"
+ },
+ {
+  "id": "S43",
+  "rule": "fikce",
+  "case": "Rozhodnutí k poslednímu dni",
+  "args": [
+   "2027-03-05",
+   "2027-03-05",
+   "NE"
+  ],
+  "expected": "KANDIDAT",
+  "ref": "A11/1, S212a/1"
+ },
+ {
+  "id": "S44",
+  "rule": "fikce",
+  "case": "Rozhodnutí k poslednímu dni",
+  "args": [
+   "2027-03-05",
+   "2027-03-05",
+   "2027-03-05"
+  ],
+  "expected": "ROZHODNUTO",
+  "ref": "A11/1, S212a/1"
+ },
+ {
+  "id": "S45",
+  "rule": "fikce",
+  "case": "Rozhodnutí k poslednímu dni",
+  "args": [
+   "2027-03-05",
+   "2027-03-05",
+   null
+  ],
+  "expected": "OVERIT",
+  "ref": "A11/1, S212a/1"
+ },
+ {
+  "id": "S46",
+  "rule": "prava_cesty",
+  "case": "Práva cesty",
+  "args": [
+   true,
+   false
+  ],
+  "expected": "VYLUKA_8_1",
+  "ref": "GIA 8/1–2"
+ },
+ {
+  "id": "S47",
+  "rule": "prava_cesty",
+  "case": "Odchylka neověřena",
+  "args": [
+   false,
+   null
+  ],
+  "expected": "OVERIT",
+  "ref": "GIA 8/1–2"
+ },
+ {
+  "id": "S48",
+  "rule": "rychle",
+  "case": "První úkon, 30 dní",
+  "args": [
+   "2027-01-04",
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "expected": "2027-02-03",
+  "ref": "S196, S212, S212a"
+ },
+ {
+  "id": "S49",
+  "rule": "rychle",
+  "case": "Prosincové podání",
+  "args": [
+   "2026-12-16",
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "expected": "OVERIT_PRECHOD",
+  "ref": "S196, S212, S212a"
+ },
+ {
+  "id": "S50",
+  "rule": "rychle",
+  "case": "Nesplněná podmínka 1",
+  "args": [
+   "2027-01-04",
+   false,
+   true,
+   false,
+   true,
+   true,
+   true
+  ],
+  "expected": "MIMO_RYCHLOU_FIKCI",
+  "ref": "S196, S212, S212a"
+ },
+ {
+  "id": "S51",
+  "rule": "rychle",
+  "case": "Nesplněná podmínka 2",
+  "args": [
+   "2027-01-04",
+   true,
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "expected": "MIMO_RYCHLOU_FIKCI",
+  "ref": "S196, S212, S212a"
+ },
+ {
+  "id": "S52",
+  "rule": "rychle",
+  "case": "Nesplněná podmínka 3",
+  "args": [
+   "2027-01-04",
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "expected": "MIMO_RYCHLOU_FIKCI",
+  "ref": "S196, S212, S212a"
+ },
+ {
+  "id": "S53",
+  "rule": "rychle",
+  "case": "Nesplněná podmínka 4",
+  "args": [
+   "2027-01-04",
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "expected": "MIMO_RYCHLOU_FIKCI",
+  "ref": "S196, S212, S212a"
+ },
+ {
+  "id": "S54",
+  "rule": "rychle",
+  "case": "Nesplněná podmínka 5",
+  "args": [
+   "2027-01-04",
+   true,
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "expected": "MIMO_RYCHLOU_FIKCI",
+  "ref": "S196, S212, S212a"
+ },
+ {
+  "id": "S55",
+  "rule": "rychle",
+  "case": "Nesplněná podmínka 6",
+  "args": [
+   "2027-01-04",
+   true,
+   true,
+   false,
+   true,
+   true,
+   false
+  ],
+  "expected": "MIMO_RYCHLOU_FIKCI",
+  "ref": "S196, S212, S212a"
+ },
+ {
+  "id": "S56",
+  "rule": "rychle",
+  "case": "Prodloužení o 30 dní",
+  "args": [
+   "2027-01-04",
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   30,
+   "196_2a",
+   true
+  ],
+  "expected": "2027-03-05",
+  "ref": "S196, S212, S212a"
+ },
+ {
+  "id": "S57",
+  "rule": "rychle",
+  "case": "Prodloužení nad limit",
+  "args": [
+   "2027-01-04",
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   31,
+   "196_2a",
+   true
+  ],
+  "expected": "MIMO_LIMIT",
+  "ref": "S196, S212, S212a"
+ },
+ {
+  "id": "S58",
+  "rule": "osvedceni",
+  "case": "VHCN, pět pracovních dní",
+  "args": [
+   "A",
+   "2027-03-05"
+  ],
+  "expected": "2027-03-12",
+  "ref": "A11/2, S212a/2"
+ },
+ {
+  "id": "S59",
+  "rule": "osvedceni",
+  "case": "Zrychlená větev, 15 dní",
+  "args": [
+   "S",
+   "2027-02-03"
+  ],
+  "expected": "2027-02-18",
+  "ref": "A11/2, S212a/2"
+ },
+ {
+  "id": "S60",
+  "rule": "prezkum",
+  "case": "Podnět a přezkum po zveřejnění 10. 3.",
+  "args": [
+   "A",
+   "2027-03-05",
+   "2027-03-10",
+   "NE",
+   "2027-03-30"
+  ],
+  "expected": "BEZ_PODNETU_NELZE",
+  "ref": "A11/3–5, S212a/3–5"
+ },
+ {
+  "id": "S61",
+  "rule": "prezkum",
+  "case": "Podnět a přezkum po zveřejnění 10. 3.",
+  "args": [
+   "S",
+   "2027-03-05",
+   "2027-03-10",
+   "NE",
+   "2027-03-30"
+  ],
+  "expected": "MOZNO_EX_OFFICIO",
+  "ref": "A11/3–5, S212a/3–5"
+ },
+ {
+  "id": "S62",
+  "rule": "prezkum",
+  "case": "Podnět a přezkum po zveřejnění 10. 3.",
+  "args": [
+   "A",
+   "2027-03-05",
+   "2027-03-10",
+   "2027-03-25",
+   "2027-03-30"
+  ],
+  "expected": "VCASNY_PODNET",
+  "ref": "A11/3–5, S212a/3–5"
+ },
+ {
+  "id": "S63",
+  "rule": "prezkum",
+  "case": "Podnět a přezkum po zveřejnění 10. 3.",
+  "args": [
+   "A",
+   "2027-03-05",
+   "2027-03-10",
+   "2027-03-26",
+   "2027-03-30"
+  ],
+  "expected": "BEZ_PODNETU_NELZE",
+  "ref": "A11/3–5, S212a/3–5"
+ },
+ {
+  "id": "S64",
+  "rule": "prezkum",
+  "case": "Podnět a přezkum po zveřejnění 10. 3.",
+  "args": [
+   "S",
+   "2027-03-05",
+   "2027-03-10",
+   null,
+   "2027-03-30"
+  ],
+  "expected": "OVERIT",
+  "ref": "A11/3–5, S212a/3–5"
+ },
+ {
+  "id": "S65",
+  "rule": "prezkum",
+  "case": "Shodná mez, 6. 5. odlišný výsledek",
+  "args": [
+   "A",
+   "2027-03-05",
+   "2027-03-10",
+   "2027-03-18",
+   "2027-05-06"
+  ],
+  "expected": "PO_MEZI_ROZHODNUTI",
+  "ref": "A11/3–5, S212a/3–5"
+ },
+ {
+  "id": "S66",
+  "rule": "prezkum",
+  "case": "Shodná mez, 6. 5. odlišný výsledek",
+  "args": [
+   "S",
+   "2027-03-05",
+   "2027-03-10",
+   "2027-03-18",
+   "2027-05-06"
+  ],
+  "expected": "VCASNY_PODNET",
+  "ref": "A11/3–5, S212a/3–5"
+ },
+ {
+  "id": "S67",
+  "rule": "prevzeti",
+  "case": "Převzetí změny trasy",
+  "args": [
+   null
+  ],
+  "expected": "OVERIT",
+  "ref": "A7/5, A8/2, A19/3"
+ },
+ {
+  "id": "S68",
+  "rule": "prevzeti",
+  "case": "Převzetí změny trasy",
+  "args": [
+   false
+  ],
+  "expected": "PROVERIT_JINY_ZAPIS",
+  "ref": "A7/5, A8/2, A19/3"
+ },
+ {
+  "id": "S69",
+  "rule": "prevzeti",
+  "case": "Převzetí změny trasy",
+  "args": [
+   true
+  ],
+  "expected": "PREVZATO_7_5",
+  "ref": "A7/5, A8/2, A19/3"
+ },
+ {
+  "id": "S70",
+  "rule": "opusteni",
+  "case": "Po třech letech bez změny",
+  "args": [
+   "2026-12-04",
+   "2029-12-05",
+   null
+  ],
+  "expected": "OVERIT",
+  "ref": "A8/1"
+ },
+ {
+  "id": "S71",
+  "rule": "opusteni",
+  "case": "Po třech letech bez změny",
+  "args": [
+   "2026-12-04",
+   "2029-12-05",
+   false
+  ],
+  "expected": "UPOUSTI",
+  "ref": "A8/1"
+ },
+ {
+  "id": "S72",
+  "rule": "opusteni",
+  "case": "Po třech letech bez změny",
+  "args": [
+   "2026-12-04",
+   "2029-12-05",
+   true
+  ],
+  "expected": "VYJIMKA",
+  "ref": "A8/1"
+ },
+ {
+  "id": "S73",
+  "rule": "drobna",
+  "case": "Síť 80 m bez souhlasu",
+  "args": [
+   80000,
+   false,
+   false,
+   false
+  ],
+  "expected": "MIMO_BOD_37",
+  "ref": "S171, příl. 1/1/a/37 a 1/2, A12"
+ },
+ {
+  "id": "S74",
+  "rule": "drobna",
+  "case": "Přípojka 100 m",
+  "args": [
+   100000,
+   true,
+   false,
+   false
+  ],
+  "expected": "DROBNA_37",
+  "ref": "S171, příl. 1/1/a/37 a 1/2, A12"
+ },
+ {
+  "id": "S75",
+  "rule": "drobna",
+  "case": "Přípojka 100,001 m",
+  "args": [
+   100001,
+   true,
+   false,
+   false
+  ],
+  "expected": "MIMO_BOD_37",
+  "ref": "S171, příl. 1/1/a/37 a 1/2, A12"
+ },
+ {
+  "id": "S76",
+  "rule": "drobna",
+  "case": "Síť 240 m se souhlasy",
+  "args": [
+   240000,
+   false,
+   true,
+   false
+  ],
+  "expected": "DROBNA_37",
+  "ref": "S171, příl. 1/1/a/37 a 1/2, A12"
+ },
+ {
+  "id": "S77",
+  "rule": "drobna",
+  "case": "Souhlas neprokázán",
+  "args": [
+   240000,
+   false,
+   null,
+   false
+  ],
+  "expected": "OVERIT",
+  "ref": "S171, příl. 1/1/a/37 a 1/2, A12"
+ },
+ {
+  "id": "S78",
+  "rule": "drobna",
+  "case": "Výluka EIA",
+  "args": [
+   80000,
+   true,
+   true,
+   true
+  ],
+  "expected": "VYLOUCENO",
+  "ref": "S171, příl. 1/1/a/37 a 1/2, A12"
+ },
+ {
+  "id": "S79",
+  "rule": "pripoloz",
+  "case": "Pásmo a kvalifikovaná dohoda",
+  "args": [
+   true,
+   true
+  ],
+  "expected": "VYJIMKA_2i",
+  "ref": "L2i/2–3, A12"
+ },
+ {
+  "id": "S80",
+  "rule": "pripoloz",
+  "case": "Pásmo a kvalifikovaná dohoda",
+  "args": [
+   true,
+   false
+  ],
+  "expected": "NESPLNENO",
+  "ref": "L2i/2–3, A12"
+ },
+ {
+  "id": "S81",
+  "rule": "pripoloz",
+  "case": "Pásmo a kvalifikovaná dohoda",
+  "args": [
+   null,
+   true
+  ],
+  "expected": "OVERIT",
+  "ref": "L2i/2–3, A12"
+ },
+ {
+  "id": "S82",
+  "rule": "soubeh",
+  "case": "Drobná stavba, filtr fikcí",
+  "args": [
+   "DROBNA_37",
+   false,
+   true,
+   false
+  ],
+  "expected": "VYRADIT_FIKCI_STAVEBNIHO_POVOLENI",
+  "ref": "A10–12, S171, S212a"
+ },
+ {
+  "id": "S83",
+  "rule": "soubeh",
+  "case": "Neověřené povolení",
+  "args": [
+   "MIMO_BOD_37",
+   null,
+   true,
+   false
+  ],
+  "expected": "OVERIT",
+  "ref": "A10–12, S171, S212a"
+ },
+ {
+  "id": "S84",
+  "rule": "soubeh",
+  "case": "Jiný ověřený povolovaný záměr",
+  "args": [
+   "MIMO_BOD_37",
+   true,
+   true,
+   false
+  ],
+  "expected": "POROVNAT_A_S",
+  "ref": "A10–12, S171, S212a"
+ },
+ {
+  "id": "S85",
+  "rule": "soubeh",
+  "case": "Právo cesty",
+  "args": [
+   "MIMO_BOD_37",
+   true,
+   true,
+   true
+  ],
+  "expected": "OVERIT",
+  "ref": "A10–12, S171, S212a"
+ },
+ {
+  "id": "S86",
+  "rule": "vhcn",
+  "case": "Nominální konec v sobotu",
+  "args": [
+   "2027-01-05",
+   0,
+   "",
+   false
+  ],
+  "expected": "2027-03-06",
+  "ref": "A10, S184/3–4"
+ },
+ {
+  "id": "S87",
+  "rule": "vhcn",
+  "case": "Varianta posunu na pondělí",
+  "args": [
+   "2027-01-05",
+   0,
+   "",
+   false,
+   "pracovni"
+  ],
+  "expected": "2027-03-08",
+  "ref": "A10, S184/3–4"
+ }
+]

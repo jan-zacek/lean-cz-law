@@ -1,0 +1,27 @@
+﻿zdroj;id_odkazu;typ;popis;predpis;paragraf;odstavec;pevna_verze;stav_1712;cil_1712;stav_0101;cil_0101
+200/1994@2026-12-03#2854485;26755773;int_odkaz;§ 13 odst. 1 písm. a);200/1994;13;1;;paragraf nenalezen;;paragraf nenalezen;
+200/1994@2026-12-03#2854487;26755887;int_odkaz;§ 13 odst. 1 písm. b);200/1994;13;1;;paragraf nenalezen;;paragraf nenalezen;
+200/1994@2026-12-03#2854489;26756001;int_odkaz;§ 13 odst. 1 písm. c);200/1994;13;1;;paragraf nenalezen;;paragraf nenalezen;
+500/2004@2025-07-01#6111071;33615305;int_odkaz;§ 115 odst. 1 písm. c);500/2004;115;1;;odstavec nenalezen;;odstavec nenalezen;
+127/2005@2026-12-03#6246331;34472841;int_odkaz;34);127/2005;ppc;34;;poznámka nenalezena;;poznámka nenalezena;
+127/2005@2026-12-03#6249253;34104971;int_odkaz;§ 42 odst. 2;127/2005;42;2;;paragraf nenalezen;;paragraf nenalezen;
+127/2005@2026-12-03#6249281;34105259;int_odkaz;§ 54 odst. 1 písm. a);127/2005;54;1;;odstavec nenalezen;;odstavec nenalezen;
+127/2005@2026-12-03#6249281;34105275;int_odkaz;§ 54 odst. 1 písm. b);127/2005;54;1;;odstavec nenalezen;;odstavec nenalezen;
+127/2005@2026-12-03#614978947;112817687;int_odkaz;34);127/2005;ppc;34;;poznámka nenalezena;;poznámka nenalezena;
+194/2017@2026-12-03#8994185;40153695;ext_odkaz;Zákon č. 127/2005 Sb., o elektronických komunikacích a o změně některých souvisejících zákonů;127/2005;;;2023-01-01;chybí požadovaná verze;;chybí požadovaná verze;
+194/2017@2026-12-03#8994185;40153709;ext_odkaz;o elektronických komunikacích;127/2005;;;2023-01-01;chybí požadovaná verze;;chybí požadovaná verze;
+194/2017@2026-12-03#8994301;40172051;ext_odkaz;Zákon č. 416/2009 Sb.;416/2009;;;2016-05-01;chybí požadovaná verze;;chybí požadovaná verze;
+283/2021@2026-12-01#1254563209;215308433;int_odkaz;80);283/2021;ppc;80;;poznámka nenalezena;;poznámka nenalezena;
+283/2021@2026-12-01#1254563305;215308523;int_odkaz;80);283/2021;ppc;80;;poznámka nenalezena;;poznámka nenalezena;
+283/2021@2026-12-01#1254563389;215308977;int_odkaz;§ 111a;283/2021;111a;;;paragraf nenalezen;;paragraf nenalezen;
+283/2021@2026-12-01#9517423;40974063;int_odkaz;§ 244;283/2021;244;;;paragraf nenalezen;;paragraf nenalezen;
+283/2021@2027-01-01#9521069;40862487;int_odkaz;§ 30a;283/2021;30a;;;budoucí zdroj;;paragraf nenalezen;
+215/2026@2027-01-01#1254570909;215302287;ext_odkaz;§ 4b odst. 8;200/1994;4b;8;2026-01-01;budoucí zdroj;;chybí požadovaná verze;
+215/2026@2027-01-01#1254570909;215302297;ext_odkaz;zákona č. 200/1994 Sb., o zeměměřictví a o změně a doplnění některých zákonů souvisejících s jeho zavedením;200/1994;;;2026-01-01;budoucí zdroj;;chybí požadovaná verze;
+215/2026@2027-01-01#1254570915;215303267;ext_odkaz;§ 4b odst. 8;200/1994;4b;8;2027-01-01;budoucí zdroj;;chybí požadovaná verze;
+215/2026@2027-01-01#1254570915;215303277;ext_odkaz;zákona č. 200/1994 Sb.;200/1994;;;2027-01-01;budoucí zdroj;;chybí požadovaná verze;
+215/2026@2027-01-01#1254572413;215289469;ext_odkaz;Zákon č. 416/2009 Sb.;416/2009;;;2026-01-01;budoucí zdroj;;chybí požadovaná verze;
+215/2026@2027-01-01#1254572621;215289669;ext_odkaz;zákona č. 416/2009 Sb.;416/2009;;;2027-01-01;budoucí zdroj;;chybí požadovaná verze;
+219/2026@2026-12-03#1255099119;215565143;ext_odkaz;Zákon č. 200/1994 Sb., o zeměměřictví a o změně a doplnění některých zákonů souvisejících s jeho zavedením;200/1994;;;2026-11-01;chybí požadovaná verze;;chybí požadovaná verze;
+219/2026@2026-12-03#1255099235;215564735;ext_odkaz;zákona č. 200/1994 Sb.;200/1994;;;2027-01-01;chybí požadovaná verze;;chybí požadovaná verze;
+219/2026@2026-12-03#1255099257;215564771;ext_odkaz;Zákon č. 127/2005 Sb., o elektronických komunikacích a o změně některých souvisejících zákonů;127/2005;;;2026-11-01;chybí požadovaná verze;;chybí požadovaná verze;

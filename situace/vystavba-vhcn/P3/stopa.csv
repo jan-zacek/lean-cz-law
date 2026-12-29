@@ -1,0 +1,10 @@
+﻿datum;udalost;pramen;stav
+2027-01-03;Zařazení do větve A;§ 171 SZ, příloha 1, § 212 SZ, § 10 VHCN;TRASA
+2027-01-04;Podáno a přijato, minimum GIA doloženo;GIA 7/4–5;PODANO
+2027-01-25;Konec 15. pracovního dne bez zamítnutí;GIA 7/4;KONTROLA
+2027-02-01;Bez výzvy do konce dne, bezvadnost od podání;§ 9/2 VHCN;BEH
+2027-02-02;Bez prodloužení, mez 2027-03-05;§ 10 VHCN;LHUTA
+2027-03-05;Konec dne bez rozhodnutí, modelová fikce;§ 11/1 VHCN;FIKCE
+2027-03-12;Osvědčení vydáno v poslední modelový den;§ 11/2 VHCN;OSVEDCENI
+2027-04-26;Zveřejnění se simulovaným zpožděním 45 dní;stresový test;ZVEREJNENO
+2027-05-11;Podnět v den 15 · PODNET_PO_MEZI_ROZHODNUTI;§ 11/3–5 VHCN;PODNET_PO_MEZI_ROZHODNUTI

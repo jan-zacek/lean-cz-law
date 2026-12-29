@@ -1,0 +1,88 @@
+﻿ID;Situace;Pravidlo;Zdroj;Vstupy;Očekávání;Výsledek;Stav
+S01;Znalost před zadáním dokumentace;spoustec;GIA 6/1, A7/4;"[""2027-01-04"", ""2027-05-01"", ""2027-02-01""]";EU_DRIVE;EU_DRIVE;OK
+S02;Dva měsíce před podáním;mez;GIA 6/1, A7/1;"[""2027-04-15""]";2027-02-15;2027-02-15;OK
+S03;Kratší cílový měsíc;mez;GIA 6/1, A7/1;"[""2027-04-30""]";2027-02-28;2027-02-28;OK
+S04;Přijetí a podání týž den;okna;GIA 7/4–5, A9;"[""2027-01-04"", ""2027-01-04""]";2027-01-25 / 2027-02-01 / 2027-02-01;2027-01-25 / 2027-02-01 / 2027-02-01;OK
+S05;Přijetí o den později;okna;GIA 7/4–5, A9;"[""2027-01-05"", ""2027-01-04""]";2027-01-26 / 2027-02-02 / 2027-02-01;2027-01-26 / 2027-02-02 / 2027-02-01;OK
+S06;Chybí minimum, den 15;eu;GIA 7/4;"[""2027-01-04"", ""2027-01-25"", false, true, false]";LZE_POSOUDIT;LZE_POSOUDIT;OK
+S07;Den 16;eu;GIA 7/4;"[""2027-01-04"", ""2027-01-26"", false, true, false]";MIMO_OKNO;MIMO_OKNO;OK
+S08;Pozdní, ale už dostupné minimum;eu;GIA 7/4;"[""2027-01-04"", ""2027-01-20"", true, true, false]";BEZ_SIGNALU;BEZ_SIGNALU;OK
+S09;Výjimka;eu;GIA 7/4;"[""2027-01-04"", ""2027-01-20"", false, true, true]";BEZ_SIGNALU;BEZ_SIGNALU;OK
+S10;Neznámý stav;eu;GIA 7/4;"[""2027-01-04"", ""2027-01-20"", null, true, false]";OVERIT;OVERIT;OK
+S11;Zmocnění neověřeno;eu;GIA 7/4;"[""2027-01-04"", ""2027-01-20"", true, null, false]";OVERIT;OVERIT;OK
+S12;Jiný operátor;eu;GIA 7/4;"[""2027-01-04"", ""2027-01-20"", true, false, false]";LZE_POSOUDIT;LZE_POSOUDIT;OK
+S13;Rozpracovaná stavba bez starého zápisu;prechod;A19/5;"[""2026-11-20"", true, false]";2027-12-03;2027-12-03;OK
+S14;Žádost 15. ledna, mez před zadáním;mez;GIA 6/1, A7/1;"[""2027-01-15""]";2026-11-15;2026-11-15;OK
+S15;Dřívější zápis;prechod;A19/5;"[""2026-11-20"", true, true]";MIMO_19_5;MIMO_19_5;OK
+S16;Starý zápis neznámý;prechod;A19/5;"[""2026-11-20"", true, null]";OVERIT;OVERIT;OK
+S17;Zadání v den účinnosti;prechod;A19/5;"[""2026-12-03"", true, false]";MIMO_19_5;MIMO_19_5;OK
+S18;rizeni_194_neukoncene;stary;A19/6–7;"[""rizeni_194_neukoncene""]";DOKONCIT_194;DOKONCIT_194;OK
+S19;smlouva_194;stary;A19/6–7;"[""smlouva_194""]";ZACHOVAT_PRAVA;ZACHOVAT_PRAVA;OK
+S20;spor_ze_smlouvy_194;stary;A19/6–7;"[""spor_ze_smlouvy_194""]";SPOR_14;SPOR_14;OK
+S21;Délka v mm a volba výjimky;evidence;GIA 6/2, A8/3;[99999, true];VYJIMKA;VYJIMKA;OK
+S22;Délka v mm a volba výjimky;evidence;GIA 6/2, A8/3;[100000, true];VYJIMKA;VYJIMKA;OK
+S23;Délka v mm a volba výjimky;evidence;GIA 6/2, A8/3;[100001, true];EVIDOVAT;EVIDOVAT;OK
+S24;Délka v mm a volba výjimky;evidence;GIA 6/2, A8/3;[240000, true];EVIDOVAT;EVIDOVAT;OK
+S25;Délka v mm a volba výjimky;evidence;GIA 6/2, A8/3;[80000, true];VYJIMKA;VYJIMKA;OK
+S26;Délka v mm a volba výjimky;evidence;GIA 6/2, A8/3;[80000, null];OVERIT_VOLBU;OVERIT_VOLBU;OK
+S27;Délka v mm a volba výjimky;evidence;GIA 6/2, A8/3;[80000, false];EVIDOVAT;EVIDOVAT;OK
+S28;Délka v mm a volba výjimky;evidence;GIA 6/2, A8/3;[null, true];OVERIT_DELKU;OVERIT_DELKU;OK
+S29;Ověřený uzavřený areál;evidence;GIA 6/2, A8/3;[240000, true, true];VYJIMKA;VYJIMKA;OK
+S30;Mimořádný postup;evidence;GIA 6/2, A8/3;[240000, true, false, true];VYJIMKA;VYJIMKA;OK
+S31;Stav výzvy ke konci dne;vady;A9;"[""2027-01-04"", ""2027-01-29"", ""NE"", null]";BEZI;BEZI;OK
+S32;Stav výzvy ke konci dne;vady;A9;"[""2027-01-04"", ""2027-02-01"", ""NE"", null]";OD_POCATKU;OD_POCATKU;OK
+S33;Stav výzvy ke konci dne;vady;A9;"[""2027-01-04"", ""2027-02-03"", null, null]";OVERIT;OVERIT;OK
+S34;Stav výzvy ke konci dne;vady;A9;"[""2027-01-04"", ""2027-02-03"", ""2027-02-02"", null]";OD_POCATKU;OD_POCATKU;OK
+S35;Stav výzvy ke konci dne;vady;A9;"[""2027-01-04"", ""2027-02-03"", ""2027-02-01"", null]";CEKA_DORUCENI;CEKA_DORUCENI;OK
+S36;Stav výzvy ke konci dne;vady;A9;"[""2027-01-04"", ""2027-02-05"", ""2027-02-01"", ""2027-02-04""]";2027-03-04;2027-03-04;OK
+S37;Prodloužení bez automatického stavění;vhcn;A10, S184/3–4;"[""2027-01-04"", 0, """", false]";2027-03-05;2027-03-05;OK
+S38;Prodloužení bez automatického stavění;vhcn;A10, S184/3–4;"[""2027-01-04"", 60, ""184_3"", true]";2027-05-04;2027-05-04;OK
+S39;Prodloužení bez automatického stavění;vhcn;A10, S184/3–4;"[""2027-01-04"", 60, ""mnoho"", false]";NEDOLOZENO;NEDOLOZENO;OK
+S40;Prodloužení bez automatického stavění;vhcn;A10, S184/3–4;"[""2027-01-04"", 61, ""oba"", true]";MIMO_LIMIT;MIMO_LIMIT;OK
+S41;Prodloužení bez automatického stavění;vhcn;A10, S184/3–4;"[""2027-01-04"", 30, ""jiny"", true]";NEDOLOZENO;NEDOLOZENO;OK
+S42;Prodloužení bez automatického stavění;vhcn;A10, S184/3–4;"[""2027-01-04"", 60, ""oba"", true]";2027-05-04;2027-05-04;OK
+S43;Rozhodnutí k poslednímu dni;fikce;A11/1, S212a/1;"[""2027-03-05"", ""2027-03-05"", ""NE""]";KANDIDAT;KANDIDAT;OK
+S44;Rozhodnutí k poslednímu dni;fikce;A11/1, S212a/1;"[""2027-03-05"", ""2027-03-05"", ""2027-03-05""]";ROZHODNUTO;ROZHODNUTO;OK
+S45;Rozhodnutí k poslednímu dni;fikce;A11/1, S212a/1;"[""2027-03-05"", ""2027-03-05"", null]";OVERIT;OVERIT;OK
+S46;Práva cesty;prava_cesty;GIA 8/1–2;[true, false];VYLUKA_8_1;VYLUKA_8_1;OK
+S47;Odchylka neověřena;prava_cesty;GIA 8/1–2;[false, null];OVERIT;OVERIT;OK
+S48;První úkon, 30 dní;rychle;S196, S212, S212a;"[""2027-01-04"", true, true, false, true, true, true]";2027-02-03;2027-02-03;OK
+S49;Prosincové podání;rychle;S196, S212, S212a;"[""2026-12-16"", true, true, false, true, true, true]";OVERIT_PRECHOD;OVERIT_PRECHOD;OK
+S50;Nesplněná podmínka 1;rychle;S196, S212, S212a;"[""2027-01-04"", false, true, false, true, true, true]";MIMO_RYCHLOU_FIKCI;MIMO_RYCHLOU_FIKCI;OK
+S51;Nesplněná podmínka 2;rychle;S196, S212, S212a;"[""2027-01-04"", true, false, false, true, true, true]";MIMO_RYCHLOU_FIKCI;MIMO_RYCHLOU_FIKCI;OK
+S52;Nesplněná podmínka 3;rychle;S196, S212, S212a;"[""2027-01-04"", true, true, true, true, true, true]";MIMO_RYCHLOU_FIKCI;MIMO_RYCHLOU_FIKCI;OK
+S53;Nesplněná podmínka 4;rychle;S196, S212, S212a;"[""2027-01-04"", true, true, false, false, true, true]";MIMO_RYCHLOU_FIKCI;MIMO_RYCHLOU_FIKCI;OK
+S54;Nesplněná podmínka 5;rychle;S196, S212, S212a;"[""2027-01-04"", true, true, false, true, false, true]";MIMO_RYCHLOU_FIKCI;MIMO_RYCHLOU_FIKCI;OK
+S55;Nesplněná podmínka 6;rychle;S196, S212, S212a;"[""2027-01-04"", true, true, false, true, true, false]";MIMO_RYCHLOU_FIKCI;MIMO_RYCHLOU_FIKCI;OK
+S56;Prodloužení o 30 dní;rychle;S196, S212, S212a;"[""2027-01-04"", true, true, false, true, true, true, 30, ""196_2a"", true]";2027-03-05;2027-03-05;OK
+S57;Prodloužení nad limit;rychle;S196, S212, S212a;"[""2027-01-04"", true, true, false, true, true, true, 31, ""196_2a"", true]";MIMO_LIMIT;MIMO_LIMIT;OK
+S58;VHCN, pět pracovních dní;osvedceni;A11/2, S212a/2;"[""A"", ""2027-03-05""]";2027-03-12;2027-03-12;OK
+S59;Zrychlená větev, 15 dní;osvedceni;A11/2, S212a/2;"[""S"", ""2027-02-03""]";2027-02-18;2027-02-18;OK
+S60;Podnět a přezkum po zveřejnění 10. 3.;prezkum;A11/3–5, S212a/3–5;"[""A"", ""2027-03-05"", ""2027-03-10"", ""NE"", ""2027-03-30""]";BEZ_PODNETU_NELZE;BEZ_PODNETU_NELZE;OK
+S61;Podnět a přezkum po zveřejnění 10. 3.;prezkum;A11/3–5, S212a/3–5;"[""S"", ""2027-03-05"", ""2027-03-10"", ""NE"", ""2027-03-30""]";MOZNO_EX_OFFICIO;MOZNO_EX_OFFICIO;OK
+S62;Podnět a přezkum po zveřejnění 10. 3.;prezkum;A11/3–5, S212a/3–5;"[""A"", ""2027-03-05"", ""2027-03-10"", ""2027-03-25"", ""2027-03-30""]";VCASNY_PODNET;VCASNY_PODNET;OK
+S63;Podnět a přezkum po zveřejnění 10. 3.;prezkum;A11/3–5, S212a/3–5;"[""A"", ""2027-03-05"", ""2027-03-10"", ""2027-03-26"", ""2027-03-30""]";BEZ_PODNETU_NELZE;BEZ_PODNETU_NELZE;OK
+S64;Podnět a přezkum po zveřejnění 10. 3.;prezkum;A11/3–5, S212a/3–5;"[""S"", ""2027-03-05"", ""2027-03-10"", null, ""2027-03-30""]";OVERIT;OVERIT;OK
+S65;Shodná mez, 6. 5. odlišný výsledek;prezkum;A11/3–5, S212a/3–5;"[""A"", ""2027-03-05"", ""2027-03-10"", ""2027-03-18"", ""2027-05-06""]";PO_MEZI_ROZHODNUTI;PO_MEZI_ROZHODNUTI;OK
+S66;Shodná mez, 6. 5. odlišný výsledek;prezkum;A11/3–5, S212a/3–5;"[""S"", ""2027-03-05"", ""2027-03-10"", ""2027-03-18"", ""2027-05-06""]";VCASNY_PODNET;VCASNY_PODNET;OK
+S67;Převzetí změny trasy;prevzeti;A7/5, A8/2, A19/3;[null];OVERIT;OVERIT;OK
+S68;Převzetí změny trasy;prevzeti;A7/5, A8/2, A19/3;[false];PROVERIT_JINY_ZAPIS;PROVERIT_JINY_ZAPIS;OK
+S69;Převzetí změny trasy;prevzeti;A7/5, A8/2, A19/3;[true];PREVZATO_7_5;PREVZATO_7_5;OK
+S70;Po třech letech bez změny;opusteni;A8/1;"[""2026-12-04"", ""2029-12-05"", null]";OVERIT;OVERIT;OK
+S71;Po třech letech bez změny;opusteni;A8/1;"[""2026-12-04"", ""2029-12-05"", false]";UPOUSTI;UPOUSTI;OK
+S72;Po třech letech bez změny;opusteni;A8/1;"[""2026-12-04"", ""2029-12-05"", true]";VYJIMKA;VYJIMKA;OK
+S73;Síť 80 m bez souhlasu;drobna;S171, příl. 1/1/a/37 a 1/2, A12;[80000, false, false, false];MIMO_BOD_37;MIMO_BOD_37;OK
+S74;Přípojka 100 m;drobna;S171, příl. 1/1/a/37 a 1/2, A12;[100000, true, false, false];DROBNA_37;DROBNA_37;OK
+S75;Přípojka 100,001 m;drobna;S171, příl. 1/1/a/37 a 1/2, A12;[100001, true, false, false];MIMO_BOD_37;MIMO_BOD_37;OK
+S76;Síť 240 m se souhlasy;drobna;S171, příl. 1/1/a/37 a 1/2, A12;[240000, false, true, false];DROBNA_37;DROBNA_37;OK
+S77;Souhlas neprokázán;drobna;S171, příl. 1/1/a/37 a 1/2, A12;[240000, false, null, false];OVERIT;OVERIT;OK
+S78;Výluka EIA;drobna;S171, příl. 1/1/a/37 a 1/2, A12;[80000, true, true, true];VYLOUCENO;VYLOUCENO;OK
+S79;Pásmo a kvalifikovaná dohoda;pripoloz;L2i/2–3, A12;[true, true];VYJIMKA_2i;VYJIMKA_2i;OK
+S80;Pásmo a kvalifikovaná dohoda;pripoloz;L2i/2–3, A12;[true, false];NESPLNENO;NESPLNENO;OK
+S81;Pásmo a kvalifikovaná dohoda;pripoloz;L2i/2–3, A12;[null, true];OVERIT;OVERIT;OK
+S82;Drobná stavba, filtr fikcí;soubeh;A10–12, S171, S212a;"[""DROBNA_37"", false, true, false]";VYRADIT_FIKCI_STAVEBNIHO_POVOLENI;VYRADIT_FIKCI_STAVEBNIHO_POVOLENI;OK
+S83;Neověřené povolení;soubeh;A10–12, S171, S212a;"[""MIMO_BOD_37"", null, true, false]";OVERIT;OVERIT;OK
+S84;Jiný ověřený povolovaný záměr;soubeh;A10–12, S171, S212a;"[""MIMO_BOD_37"", true, true, false]";POROVNAT_A_S;POROVNAT_A_S;OK
+S85;Právo cesty;soubeh;A10–12, S171, S212a;"[""MIMO_BOD_37"", true, true, true]";OVERIT;OVERIT;OK
+S86;Nominální konec v sobotu;vhcn;A10, S184/3–4;"[""2027-01-05"", 0, """", false]";2027-03-06;2027-03-06;OK
+S87;Varianta posunu na pondělí;vhcn;A10, S184/3–4;"[""2027-01-05"", 0, """", false, ""pracovni""]";2027-03-08;2027-03-08;OK

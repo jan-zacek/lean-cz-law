@@ -6,13 +6,31 @@ Zákon, vzor přiznání a elektronický formulář mají říkat totéž. Tento
 
 > Pracovní materiál, stav k 29. 12. 2026. Neprošel právní kontrolou, není to úřední výklad ani daňové poradenství.
 
-## Zpracované zákony
+Repozitář má dvě části. [`zakony/`](zakony/) hodnotí jednotlivé předpisy, [`situace/`](situace/) je skládá do postupu, kterým člověk nebo firma skutečně prochází.
+
+## Zákony
 
 | Zákon | Znění | Stav | Hlavní nález |
 |---|---|---|---|
 | [Daň z nemovitých věcí](zakony/338-1992-dan-z-nemovitych-veci/) | od 1. 1. 2027 | P0 až P5 hotové, P6 návrh | Vzor přiznání pro rok 2027 stále započítává arkýře do zastavěné plochy, stavební zákon už ne |
+| [Sítě s velmi vysokou kapacitou](zakony/218-2026-site-s-velmi-vysokou-kapacitou/), č. 218/2026 Sb. | od 3. 12. 2026 | P0 až P4 hotové | Lhůta k přezkumu povolení může skončit dřív než lhůta pro podnět |
+| [Stavební zákon](zakony/283-2021-stavebni-zakon/), č. 283/2021 Sb. | od 1. 12. 2026 a od 1. 1. 2027 | P1 celý zákon, P2 až P4 část | Prosincové znění odkazuje na paragraf, který ještě neplatí, a na jiný už zrušený |
+| [Novela stavebního zákona](zakony/215-2026-novela-stavebniho-zakona/), č. 215/2026 Sb. | vyhlášené a od 1. 1. 2027 | P1 část | Dělená účinnost rozpojila čtyři dvojice souvisejících změn |
+| [Strategicky významná infrastruktura](zakony/416-2009-strategicky-vyznamna-infrastruktura/), č. 416/2009 Sb. | od 1. 12. 2026 | P1, část P2 | § 2n má v prosinci 2026 dva odstavce 4 |
+| [Elektronické komunikace](zakony/127-2005-elektronicke-komunikace/), č. 127/2005 Sb. | od 3. 12. 2026 | P1 | Přestupek trestá porušení povinnosti, která byla zrušena |
+| [Správní řád](zakony/500-2004-spravni-rad/), č. 500/2004 Sb. | od 1. 7. 2025 | P1 | Jeden odkaz na neexistující odstavec, bez dopadu |
 
-Všechny nálezy, počty kontrol a omezení jsou v README každého zákona. Složky P0 až P6 mají vlastní přehled problémů a výsledků.
+Jako podklad jsou uložené i [nařízení o gigabitové infrastruktuře](zakony/eu-2024-1309-gigabitova-infrastruktura/), [zeměměřictví](zakony/200-1994-zememerictvi/), [doprovodný zákon č. 219/2026 Sb.](zakony/219-2026-doprovodny-zakon-k-218-2026/), [koordinace staveb infrastruktury](zakony/194-2017-koordinace-staveb-infrastruktury/), [státní svátky](zakony/245-2000-statni-svatky/) a [pravidla EU pro lhůty](zakony/eu-1182-1971-lhuty-a-terminy/).
+
+Všechny nálezy, počty kontrol a omezení jsou v README každého zákona. U daně z nemovitých věcí mají složky P0 až P6 i vlastní přehled problémů a výsledků.
+
+## Životní situace
+
+| Situace | Stav |
+|---|---|
+| [Výstavba sítě s velmi vysokou kapacitou](situace/vystavba-vhcn/) | P1 až P4 hotové, spojuje dvanáct předpisů |
+| [Osobní daně](situace/osobni-dane/) | hotová jen daň z nemovitých věcí |
+| [Podnikání](situace/podnikani/) | záměr |
 
 ## Jak se zákon prověřuje
 
@@ -41,10 +59,12 @@ Důkazy ověří [elan](https://github.com/leanprover/elan), verzi Leanu si vezm
 lake build --wfail
 ```
 
-Porovnávací kontroly má každý zákon ve vlastním skriptu `overit.py` (Python 3.12 bez dalších knihoven):
+Porovnávací kontroly mají zákony a situace s vlastním modelem ve skriptu `overit.py` (Python 3.12 bez dalších knihoven). Citáty, na kterých stojí nálezy v odkazech, hlídá společný skript:
 
 ```bash
-python -X utf8 zakony/<zákon>/overit.py "$(elan which lean)" /tmp/overeni
+python -X utf8 zakony/citaty.py
+python -X utf8 zakony/338-1992-dan-z-nemovitych-veci/overit.py "$(elan which lean)" /tmp/dan
+python -X utf8 situace/vystavba-vhcn/overit.py "$(elan which lean)" /tmp/vhcn
 ```
 
 ## Co důkaz znamená a co ne
@@ -99,8 +119,8 @@ Založte prosím issue. Nejvíc pomůže ustanovení, konkrétní vstup, očeká
 
 ## Licence
 
-Kód a dokumentace mají licenci [MIT](LICENSE). Texty předpisů ve složkách `P0/zdroje` pocházejí z [e-Sbírky](https://e-sbirka.gov.cz/) a pražské vyhlášky ze [Sbírky právních předpisů územních samosprávných celků](https://sbirkapp.gov.cz/). Právní předpisy jsou úředními díly a autorskoprávní ochraně nepodléhají (§ 3 písm. a) zákona č. 121/2000 Sb.), licence MIT se na ně proto nevztahuje.
+Kód a dokumentace mají licenci [MIT](LICENSE). Texty předpisů ve složkách `P0/zdroje` pocházejí z [e-Sbírky](https://e-sbirka.gov.cz/) a pražské vyhlášky ze [Sbírky právních předpisů územních samosprávných celků](https://sbirkapp.gov.cz/). Předpisy EU pocházejí z [EUR-Lex](https://eur-lex.europa.eu/), © Evropská unie, podmínky opakovaného použití stanoví EUR-Lex. České právní předpisy jsou úředními díly a autorskoprávní ochraně nepodléhají (§ 3 písm. a) zákona č. 121/2000 Sb.), licence MIT se na ně proto nevztahuje.
 
 ## In English
 
-Czech statutes in Lean 4, checked from the official text through the official form to the fiscal impact. Each act has its own folder under `zakony/` with an executable model, kernel-checked theorems, comparison with separately written calculations and a list of findings. The first one covers the Real Estate Tax Act: the official 2027 form still carries the old definition of built-up area. Not legally reviewed, not legal or tax advice.
+Czech statutes in Lean 4, checked from the official text through the official form to the fiscal impact. Each act has its own folder under `zakony/` with an executable model, kernel-checked theorems, comparison with separately written calculations and a list of findings. The first one covers the Real Estate Tax Act: the official 2027 form still carries the old definition of built-up area. `situace/` combines several acts into one real-life procedure. The first one covers the construction of very high capacity networks: when a permit arises by expiry of a deadline, the time limit for reviewing it can end before the time limit for requesting the review. Not legally reviewed, not legal or tax advice.

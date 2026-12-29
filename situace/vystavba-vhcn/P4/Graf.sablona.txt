@@ -1,0 +1,40 @@
+def valid (e : Node × Node) : Bool :=
+  e.1.2.1 < e.2.2.1 && e.2.2.1 ≤ 11 && e.2.2.2 ≤ e.1.2.2 + 1
+
+set_option maxHeartbeats 4000000
+set_option maxRecDepth 8192
+theorem certificate : edges.length = 172 ∧ edges.all valid = true := by decide
+
+inductive Walk : Node → Node → Nat → Prop where
+ | stay (v) : Walk v v 0
+ | next {u v w n} : (u,v) ∈ edges → Walk v w n → Walk u w (n+1)
+
+theorem path_bound {u v n} (p : Walk u v n) :
+    u.2.1 + n ≤ v.2.1 ∧ v.2.2 ≤ u.2.2 + n := by
+ induction p with
+ | stay => simp
+ | next e _ ih =>
+   have h := List.all_eq_true.mp certificate.2 _ e
+   simp [valid] at h
+   omega
+
+theorem acyclic {v n} (p : Walk v v n) : n = 0 := by
+ have := path_bound p
+ omega
+
+theorem final_stop {u v n} (hu : u.2.1 = 11) (p : Walk u v n) : n = 0 := by
+ cases p with
+ | stay => rfl
+ | next e _ =>
+   have h := List.all_eq_true.mp certificate.2 _ e
+   simp [valid] at h
+   omega
+
+theorem shortest : Walk origin target 9 ∧ ∀ n, Walk origin target n → 9 ≤ n := by
+ constructor
+ · WITNESS
+ · intro n h
+   have b := (path_bound h).2
+   change 9 ≤ 0 + n at b
+   omega
+end Vhcn.Graf

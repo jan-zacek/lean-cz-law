@@ -1,0 +1,19 @@
+{
+  "states": 94,
+  "edges": 172,
+  "runs": 175,
+  "dead": 0,
+  "unseen": 0,
+  "steps": 9,
+  "outcomes": {
+    "ROZHODNUTO": 24,
+    "VCASNY_PODNET": 84,
+    "BEZ_PODNETU_NELZE": 12,
+    "PODNET_PO_MEZI_ROZHODNUTI": 12,
+    "PO_MEZI_ROZHODNUTI": 12,
+    "OVERIT": 4,
+    "ZAMITNUTO": 2,
+    "MOZNO_EX_OFFICIO": 24,
+    "BEZ_POVOLENI": 1
+  }
+}

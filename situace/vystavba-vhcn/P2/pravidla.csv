@@ -1,0 +1,20 @@
+﻿Funkce;Parametry;Pramen;Testů
+evidence;(mm, volba, areal=False, mimoradna=False);GIA 6/2, A8/3;10
+drobna;(mm, pripojka, vlastni_nebo_souhlas, vyluka);S171, příl. 1/1/a/37 a 1/2, A12;6
+pripoloz;(pasmo, dohoda);L2i/2–3, A12;3
+prechod;(start, nedokonceno, stary_zapis);A19/5;4
+mez;(podani);GIA 6/1, A7/1;3
+spoustec;(znalost, prace, zadani);GIA 6/1, A7/4;1
+prevzeti;(potvrzeno);A7/5, A8/2, A19/3;3
+opusteni;(posledni, ke_dni, platne);A8/1;3
+eu;(prijato, ke_dni, minimum, stejny, vyjimka);GIA 7/4;7
+vady;(podani, konec_dne, vypraveno, doruceno=None);A9;6
+vhcn;(bezvadna, prodlouzeni, duvod, usneseni, mode='nominal');A10, S184/3–4;8
+rychle;(zahajeni, zadost, plan, eia, s193, souhlasy, druh, prodlouzeni=0, duvod='', usneseni=False, mode='nominal');S196, S212, S212a;10
+fikce;(mez, den, rozhodnuti);A11/1, S212a/1;3
+prava_cesty;(pravo, odchylka);GIA 8/1–2;2
+osvedceni;(rezim, mez);A11/2, S212a/2;2
+prezkum;(rezim, mez, zverejneni, podnet, den, mode='nominal');A11/3–5, S212a/3–5;7
+stary;(typ);A19/6–7;3
+okna;(prijato, podano);GIA 7/4–5, A9;2
+soubeh;(drobna37, povoleni_overeno, rychla, cesta);A10–12, S171, S212a;4

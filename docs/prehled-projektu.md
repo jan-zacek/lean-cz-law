@@ -29,4 +29,4 @@ Slovenský projekt `MartinMikusat/lean-slovak-law` uvádí rejstřík se 4 865 p
 
 ## Čím se liší tento repozitář
 
-Neprochází celou sbírku a není to kalkulačka pro veřejnost. Bere jeden zákon a sleduje ho celou cestou: úřední text, odkazy, výpočet, vzor přiznání, elektronický formulář, lhůty, důkazy a dopad na rozpočty.
+Neprochází celou sbírku a není to kalkulačka pro veřejnost. Bere jednotlivé zákony a životní situace a sleduje je celou cestou: úřední text, odkazy, výpočet, vzor přiznání, elektronický formulář, lhůty, důkazy a dopad na rozpočty.
