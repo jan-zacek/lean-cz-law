@@ -68,7 +68,7 @@ Založte prosím issue. Nejvíc pomůže ustanovení, konkrétní vstup, očeká
 
 ## Licence
 
-Kód a dokumentace jsou pod [licencí MIT](LICENSE). Právní předpisy v `P0/zdroje` jsou úřední díla a autorské právo se na ně nevztahuje (§ 3 autorského zákona).
+Kód a dokumentace mají licenci [MIT](LICENSE). Texty předpisů v [`P0/zdroje`](zakony/338-1992-dan-z-nemovitych-veci/P0/zdroje/) pocházejí z [e-Sbírky](https://e-sbirka.gov.cz/) a pražské vyhlášky ze [Sbírky právních předpisů územních samosprávných celků](https://sbirkapp.gov.cz/). Právní předpisy jsou úředními díly a autorskoprávní ochraně nepodléhají (§ 3 písm. a) zákona č. 121/2000 Sb.), licence MIT se na ně proto nevztahuje.
 
 ## In English
 
