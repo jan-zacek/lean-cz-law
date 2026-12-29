@@ -12,7 +12,7 @@ Znění od 1. 1. 2027, stav k 29. 12. 2026. Kontroly běží na Leanu 4.36.0. J�
 | N2 | § 11d odst. 1 písm. a) nařizuje zaokrouhlit základ daně „na celé koruny“, základem jsou ale metry čtvereční. | Chyba textu, výpočet je z kontextu jasný. |
 | N3 | Zvýšení daně za podnikání (§ 11a) zaokrouhluje vzor přiznání zvlášť, zákon až v součtu. | Před koeficienty nejvýš 1 Kč, vždy v neprospěch poplatníka. Obecně dokázáno. |
 
-Dalších osm nálezů se týká samotného modelu. Všechny jsou v [závěrečné zprávě](P5/zprava.html) (soubor stáhněte a otevřete v prohlížeči).
+Dalších osm nálezů se týká samotného modelu. Všechny jsou v [závěrečné zprávě](zprava.html) (soubor stáhněte a otevřete v prohlížeči).
 
 ## Výsledky podle úrovní
 
@@ -23,7 +23,7 @@ Dalších osm nálezů se týká samotného modelu. Všechny jsou v [závěrečn
 | P2 Význam a kombinace | Počítá model totéž co zákon, vzor a EPO? | 122 304 případů, žádný rozdíl bez vysvětlení |
 | P3 Proces | Vede každý průchod k výsledku? | 44 stavů, 94 průchodů, žádná slepá ulička, jedna chybějící kontrola vstupu |
 | P4 Důkazy | Co platí pro všechny vstupy? | 76 + 29 vět, jen standardní axiomy, bez `sorry` a `native_decide` |
-| P5 Zpráva | Co z toho plyne? | [zpráva](P5/zprava.html) |
+| P5 Zpráva | Co z toho plyne? | [zpráva](zprava.html) |
 | P6 Dopady | Komu a kolik? | [návrh simulátoru](P6/NAVRH.md) a kontrola na výnosech obcí, **simulátor hotový není** |
 
 Výpočty v P2 a P3 psal podle předpisů jeden jazykový model. U 104 případů se výpočet podle EPO upravil až po neshodě s modelem, shoda tam nic nedokazuje. Neurčité pojmy a právní kvalifikaci vstupů (druh stavby, nárok na osvobození) zadává člověk.
@@ -38,7 +38,8 @@ Výpočty v P2 a P3 psal podle předpisů jeden jazykový model. U 104 případ�
 | [`P2/`](P2/) | výpočty podle zákona, vzoru přiznání a EPO, porovnání s jádrem, matice pokrytí |
 | [`P3/`](P3/) | stavy, přechody a průchody řízením |
 | [`P4/`](P4/) | 29 vět nad jádrem, z toho 13 protipříkladů |
-| [`P5/`](P5/) | zpráva |
+| [`zprava.html`](zprava.html) | závěrečná zpráva (P5) |
+| [`P5/`](P5/) | skript, který zprávu skládá z výsledků |
 | [`P6/`](P6/) | návrh simulátoru, kontrola na výnosech obcí, ukázka na modelových poplatnících |
 
 V `P0/zdroje` nejsou studie PAQ Research, kopie zákona ze zakonyprolidi.cz, metodický pokyn GFŘ, popis struktury EPO a stránka Ministerstva financí. Odkazy na ně jsou v manifestu.

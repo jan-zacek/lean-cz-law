@@ -1,4 +1,4 @@
-"""P5 – složí zprava.html z výsledků P1–P6. Čísla čte ze souborů, nepřepisují se ručně."""
+"""P5 – složí ../zprava.html z výsledků P1–P6. Čísla čte ze souborů, nepřepisují se ručně."""
 import json, csv
 from pathlib import Path
 r=Path(__file__).resolve().parents[1]; J=lambda p: json.loads((r/p).read_text('utf8'))
@@ -63,4 +63,4 @@ html=f'''<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="
 <h2>Co jádro nepokrývá</h2>{tab(['Ustanovení','Obsah','Stav','Poznámka'],[[q['ustanovení'],q['obsah'],q['stav v jádru'],q['poznámka']] for q in pok if q['stav v jádru'] in ('vstup','částečně','chybí')])}
 <h2>Meze</h2><ul><li>Zaokrouhlení řádku 318 na dvě desetinná místa přibylo do nezávislého výpočtu podle EPO až po prvních neshodách s jádrem. Popis EPO udává jen formát pole, ne způsob zaokrouhlení. U {r318} dotčených případů proto shoda s EPO není nezávislý důkaz.</li><li>e-Sbírka 29. 12. 2026 zobrazuje vyhlášku 388/2025 Sb. pod datem 1. 1. 2027 se starou přílohou z roku 2026. Nový vzor má jen v PDF, z něj kontrola vychází.</li><li>Nezávislé výpočty v P2 a P3 vznikly podle textu předpisů, psal je Claude stejně jako tuto zprávu. Chybu ve výkladu, kterou by sdílely s jádrem, neodhalí.</li><li>Počty případů popisují testovací mřížku, ne četnost ve skutečnosti.</li><li>Ceny zemědělské půdy pro rok 2027 mění vyhláška 287/2026 Sb. Úplné znění ceníku s touto změnou e-Sbírka 29. 12. 2026 ještě neměla.</li><li>Procesní model P3 je přepis § 13a, 15, 16a, 16b a 19c. Navazující kroky podle daňového řádu nezahrnuje.</li></ul>
 </main></body></html>'''
-(r/'P5/zprava.html').write_text(html,encoding='utf8'); print(len(html),jinak,r318,prijato)
+(r/'zprava.html').write_text(html,encoding='utf8'); print(len(html),jinak,r318,prijato)
