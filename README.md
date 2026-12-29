@@ -14,8 +14,8 @@ Repozitář má dvě části. [`zakony/`](zakony/) hodnotí jednotlivé předpis
 |---|---|---|---|
 | [Daň z nemovitých věcí](zakony/338-1992-dan-z-nemovitych-veci/) | od 1. 1. 2027 | P0 až P5 hotové, P6 návrh | Vzor přiznání pro rok 2027 stále započítává arkýře do zastavěné plochy, stavební zákon už ne |
 | [Sítě s velmi vysokou kapacitou](zakony/218-2026-site-s-velmi-vysokou-kapacitou/), č. 218/2026 Sb. | od 3. 12. 2026 | P0 až P4 hotové | Lhůta k přezkumu povolení může skončit dřív než lhůta pro podnět |
-| [Stavební zákon](zakony/283-2021-stavebni-zakon/), č. 283/2021 Sb. | od 1. 12. 2026 a od 1. 1. 2027 | P1 celý zákon, P2 až P4 část | Prosincové znění odkazuje na paragraf, který ještě neplatí, a na jiný už zrušený |
-| [Novela stavebního zákona](zakony/215-2026-novela-stavebniho-zakona/), č. 215/2026 Sb. | vyhlášené a od 1. 1. 2027 | P1 část | Dělená účinnost rozpojila čtyři dvojice souvisejících změn |
+| [Stavební zákon](zakony/283-2021-stavebni-zakon/), č. 283/2021 Sb. | od 1. 12. 2026, od 1. 1. 2027 a od 1. 1. 2028 | P0 a P1 celý zákon, P2 a P3 soupis, porovnání a P4 jen část | Nový § 193 odst. 2 odkazuje na § 91, který tatáž novela zrušila; výjimka v § 277 odst. 2 míří po přečíslování na jiné podmínky; v úplném znění § 230 odst. 2 chybějí slova z novely |
+| [Novela stavebního zákona](zakony/215-2026-novela-stavebniho-zakona/), č. 215/2026 Sb. | vyhlášené a od 1. 1. 2027 | P1 čl. I a část | Dělená účinnost rozpojila šest dvojic souvisejících změn, jeden bod odkazuje na paragraf, který jiný bod ruší, jedno přečíslování zůstalo bez opravy odkazu |
 | [Strategicky významná infrastruktura](zakony/416-2009-strategicky-vyznamna-infrastruktura/), č. 416/2009 Sb. | od 1. 12. 2026 | P1, část P2 | § 2n má v prosinci 2026 dva odstavce 4 |
 | [Elektronické komunikace](zakony/127-2005-elektronicke-komunikace/), č. 127/2005 Sb. | od 3. 12. 2026 | P1 | Přestupek trestá porušení povinnosti, která byla zrušena |
 | [Správní řád](zakony/500-2004-spravni-rad/), č. 500/2004 Sb. | od 1. 7. 2025 | P1 | Jeden odkaz na neexistující odstavec, bez dopadu |

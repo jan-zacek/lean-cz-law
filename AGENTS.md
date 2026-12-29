@@ -18,6 +18,8 @@ Repozitář přepisuje české zákony do Leanu 4 a prověřuje je od úředníh
 | Co model nepočítá | `zakony/<zákon>/P2/pokryti.csv` |
 | Jak metodu chápat a kde má hranice | [`docs/proc-lean-v-legislative.md`](docs/proc-lean-v-legislative.md) |
 | Odpověď na otázku ke znění zákona | skill [`dotazy-na-zakon`](.agents/skills/dotazy-na-zakon/SKILL.md) |
+| Postup pro další zákon nebo nové znění, krok za krokem | skill [`novy-zakon`](.agents/skills/novy-zakon/SKILL.md) |
+| Stažení znění z e-Sbírky do archivu | `nastroje/stahni.py` |
 | Hledání, citace a souvislosti v archivu | `nastroje/zakon.py`, jeho zkouška je `nastroje/zkouska.py` |
 | Podobné projekty | [`docs/prehled-projektu.md`](docs/prehled-projektu.md) |
 
@@ -44,7 +46,7 @@ Vzorem je [`zakony/338-1992-dan-z-nemovitych-veci`](zakony/338-1992-dan-z-nemovi
 
 ### Zákon bez vlastního modelu
 
-Zákon, u kterého se prověřují jen odkazy nebo který je podkladem pro životní situaci, má pouze `README.md`, `P0/` a podle potřeby `P1/nalezy.csv`. Skripty `overit.py` a `P5/prehledy.py` nepotřebuje. Otisky a citáty všech zákonů kontroluje společný `zakony/citaty.py`.
+Zákon, u kterého se prověřují jen odkazy nebo který je podkladem pro životní situaci, má pouze `README.md`, `P0/` a podle potřeby `P1/nalezy.csv`. Skripty `overit.py` a `P5/prehledy.py` nepotřebuje. Když je má, volají se stejně jako u zákona s modelem; vzorem je [`zakony/283-2021-stavebni-zakon`](zakony/283-2021-stavebni-zakon/). Otisky a citáty všech zákonů kontroluje společný `zakony/citaty.py`.
 
 ### Životní situace
 
@@ -85,6 +87,8 @@ Totéž dělá po každém nahrání [`lean.yml`](.github/workflows/lean.yml) pr
 
 ## Jak přidat další zákon
 
+Pracovní postup s příkazy a známými pastmi je ve skillu [`novy-zakon`](.agents/skills/novy-zakon/SKILL.md). Tady je závazný přehled úrovní.
+
 Úrovně jdou po sobě a každá má podmínku, kdy je hotová. Můžete skončit dřív, stav potom uveďte v hlavním README.
 
 | Krok | Co udělat | Hotovo, když |
@@ -107,7 +111,7 @@ Text po částech vrací adresa podle čísla předpisu a data znění, napřík
 https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F1992%2F338%2F2027-01-01/fragmenty?cisloStranky=0
 ```
 
-Bez `/fragmenty` vrátí údaje o předpisu. Delší předpisy mají víc stránek, projděte je všechny. Ověřte, že text odpovídá požadovanému datu: e-Sbírka 29. 12. 2026 u jedné vyhlášky vydávala pod novým datem starou přílohu.
+Bez `/fragmenty` vrátí údaje o předpisu. Delší předpisy mají víc stránek, projděte je všechny. Obojí udělá `nastroje/stahni.py`, který navíc ověří datum znění, upozorní na novější znění a vypíše řádky do manifestu. Ověřte, že text odpovídá požadovanému datu: e-Sbírka 29. 12. 2026 u jedné vyhlášky vydávala pod novým datem starou přílohu.
 
 ### Zapojení do repozitáře
 
@@ -125,6 +129,8 @@ Bez `/fragmenty` vrátí údaje o předpisu. Delší předpisy mají víc strán
 | Soubor ze vzorového zákona | Co upravit |
 |---|---|
 | `P1/odkazy.py` | cestu ke zdroji, cesty k modelu, vynechaná písmena v označení |
+| `P1/odkazy.py` ze stavebního zákona (zákon bez modelu) | skript běží beze změny, číslo předpisu čte z názvu složky; znění vyjmenujte v `P1/zneni.txt` a závěry pište do `P1/posouzeni.csv`. Na jiném zákoně označí i zvláštnosti, které je potřeba posoudit nebo ve skriptu ošetřit |
+| `P1/novela.py`, `P1/precislovani.py` ze stavebního zákona | cestu k novele, článek s body, čtení článku o účinnosti a seznam znění |
 | `P4/over.py` | názvy souborů jádra a jméno první věty mezi protipříklady |
 | `P3/proces.py` | tabulku přechodů |
 | `overit.py` | otisk jádra a seznam kontrol; část, která pouští původní `verify.py`, patří jen ke vzorovému zákonu |
