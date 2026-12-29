@@ -1,25 +1,25 @@
-﻿soubor;řádek;odkaz;fragment;stav;text
-jadro/CzechPropertyTax.lean;39;§ 12f;2385889;ok;§ 12f
-jadro/CzechPropertyTax.lean;59;§ 11f;2385827;ok;§ 11f
-jadro/CzechPropertyTax.lean;95;§ 12 odst. 4;2385995;ok;(4) Pokud se na nemovitou věc vztahuje vedle místního koeficientu pro vymezené nemovité věci také jiný místní 
-jadro/CzechPropertyTax.lean;95;§ 12ab odst. 6;2386027;ok;(6) Místní koeficienty podle odstavců 1 až 3 a 5 se nevztahují na pozemek zařazený do skupiny vybraných zemědě
-jadro/CzechPropertyTax.lean;137;§ 11c;2385749;ok;§ 11c
-jadro/CzechPropertyTax.lean;164;§ 5;2383529;ok;§ 5
-jadro/CzechPropertyTax.lean;164;§ 2;2383337;ok;§ 2
-jadro/CzechPropertyTax.lean;199;§ 19c;1254561343;ok;§ 19c
-jadro/CzechPropertyTax.lean;237;§ 10 odst. 3;2385171;ok;(3) Základem daně ze staveb a jednotek u jednotky je upravená podlahová plocha, kterou je výměra podlahové plo
-jadro/CzechPropertyTax.lean;251;§ 11a;2384971;ok;§ 11a
-jadro/CzechPropertyTax.lean;288;§ 10a;2385647;ok;§ 10a
-jadro/CzechPropertyTax.lean;353;§ 11e;2385805;ok;§ 11e
-jadro/CzechPropertyTax.lean;353;§ 15;2384291;ok;§ 15
-jadro/README.md;27;§ 5;2383529;ok;§ 5
-jadro/README.md;28;§ 10;2384925;ok;§ 10
-jadro/README.md;29;§ 11a;2384971;ok;§ 11a
-jadro/README.md;30;§ 11b;2385741;ok;§ 11b
-jadro/README.md;31;§ 11f;2385827;ok;§ 11f
-jadro/README.md;32;§ 12;2385973;ok;§ 12
-jadro/README.md;33;§ 12f;2385889;ok;§ 12f
-jadro/README.md;34;§ 13a;2384151;ok;§ 13a
-jadro/README.md;35;§ 19c;1254561343;ok;§ 19c
-jadro/README.md;61;§ 12 odst. 7;2386001;ok;(7) Pokud se na nemovitou věc vztahuje vedle místního koeficientu pro jednotlivou skupinu nemovitých věcí také
-jadro/README.md;73;§ 15 odst. 5;2385239;ok;(5) Jsou-li důvody pro podání daňového přiznání podle ustanovení § 13a odst. 11 nebo odst. 12 nebo je-li prodl
+﻿soubor;řádek;odkaz;cíl;stav;text
+jadro/CzechPropertyTax.lean;39;§ 12f;§ 12f;ok;/-- § 12f. Počet dle vyhlášky k RUD. namedSpa = Františkovy Lázně,
+jadro/CzechPropertyTax.lean;59;§ 11f;§ 11f;ok;/-- § 11f. Index 109,99 % se zadá jako 10999. -/
+jadro/CzechPropertyTax.lean;95;§ 12 odst. 4;§ 12 odst. 4;ok;/-- § 12 odst. 4–8, § 12ab odst. 6. Výjimka OZV se týká pouze MČ/obvodu. -/
+jadro/CzechPropertyTax.lean;95;§ 12ab odst. 6;§ 12ab odst. 6;ok;/-- § 12 odst. 4–8, § 12ab odst. 6. Výjimka OZV se týká pouze MČ/obvodu. -/
+jadro/CzechPropertyTax.lean;137;§ 11c;§ 11c;ok;/-- § 11c–d. Gross je již zaokrouhleno. Nároky jsou za celý list před podílem. -/
+jadro/CzechPropertyTax.lean;164;§ 5;§ 5;ok;/-- § 5. Plochy až po vyloučení nezdanitelných částí dle § 2. -/
+jadro/CzechPropertyTax.lean;164;§ 2;§ 2;ok;/-- § 5. Plochy až po vyloučení nezdanitelných částí dle § 2. -/
+jadro/CzechPropertyTax.lean;199;§ 19c;§ 19c;ok;/-- § 19c. Dokončení se kvalifikuje podle rozhodného práva.
+jadro/CzechPropertyTax.lean;237;§ 10 odst. 3;§ 10 odst. 3;ok;/-- § 10 odst. 3–5. Bez společných částí, uvedené výměry se nesčítají. -/
+jadro/CzechPropertyTax.lean;251;§ 11a;§ 11a;ok;/-- Příplatková plocha obsahuje jen prostory po výjimkách § 11a.
+jadro/CzechPropertyTax.lean;288;§ 10a;§ 10a;ok;/-- Osm skupin § 10a. Odlišné skupiny nelze sloučit ani při shodě sazeb. -/
+jadro/CzechPropertyTax.lean;353;§ 11e;§ 11e;ok;/-! ## § 11e a § 15 • jeden správce, jeden poplatník a jedno období -/
+jadro/CzechPropertyTax.lean;353;§ 15;§ 15;ok;/-! ## § 11e a § 15 • jeden správce, jeden poplatník a jedno období -/
+jadro/README.md;27;§ 5;§ 5;ok;| § 5, 5a, 6 | LandSheet, landTrace | Deset skupin, čisté výměry v setinách m². U zemědělské půdy povinná vyhlášková cena v haléřích za m², 
+jadro/README.md;28;§ 10;§ 10;ok;| § 10, 10a, 11 | BuildingSheet, item, buildingTrace | Osm skupin, samostatné sazby příslušenství, prahy podlaží bez předčasného zaokrouhlen
+jadro/README.md;29;§ 11a;§ 11a;ok;| § 11a | extraArea10000, extraRate | U domu příplatek 3,50 Kč, u jednotky kladný rozdíl proti sazbě 18 Kč. Vstup už vylučuje osvobozené a v
+jadro/README.md;30;§ 11b;§ 11b;ok;| § 11b–e | settle, assess2027 | Úhrn základů za list, celé Kč po sazbě, zvýšení a osvobození, IK, podíl, MK. Každý list má jedinečné ID. Po
+jadro/README.md;31;§ 11f;§ 11f;ok;| § 11f | nextInflationCoeff, effectiveLandInflation | Index 109,99 % se zadá jako 10999. Vstup IK 10 znamená 1,0. A a B vždy 1,0, W přebírá
+jadro/README.md;32;§ 12;§ 12;ok;| § 12, 12ab | validMK, resolveLocalCoeff | A, B a W jen skupinový MK 0,5–1,5. Jinak přednost OOP, MČ před katastrem, souběh se skupinou, ob
+jadro/README.md;33;§ 12f;§ 12f;ok;| § 12f, 16a, 16b | category, ozvApplies, oopApplies | Počet z vyhlášky k RUD. Pomocné kontroly lhůt pracují s platnými daty YYYYMMDD, včetn
+jadro/README.md;34;§ 13a;§ 13a;ok;| § 13a, 15 | branchTax, schedule, assess2027 | Samostatné minimum 90 Kč až ze součtu každé větve. Pod 50 Kč se částka stanoví, předpis je n
+jadro/README.md;35;§ 19c;§ 19c;ok;| § 19c | History, Footprint, oldRules | Zadávají se obě geometrie k rozhodnému dni. Datum dokončení nebo změny podle nové úpravy se porovná
+jadro/README.md;61;§ 12 odst. 7;§ 12 odst. 7;ok;| Katastr 3,5, skupina 0,8, přednost skupiny vůči MČ, bez MČ | 0,8 | 3,5 podle § 12 odst. 7 |
+jadro/README.md;73;§ 15 odst. 5;§ 15 odst. 5;ok;**NEVÍM**, jak správce rozdělí lichou korunu při předpisu dvou splátek v celých Kč. Výstup ukazuje matematicky stejné poloviny v haléřích. U

@@ -7,7 +7,7 @@ Znění od 1. 1. 2027, stav k 29. 12. 2026.
 
 **Vzor přiznání pro rok 2027 stále započítává arkýře do zastavěné plochy, stavební zákon už ne.** Celkem kontrola našla tři nedostatky v předpisech a osm míst k úpravě v modelu.
 
-**Daň za výpočtový list počítá jádro přesně podle elektronického přiznání (EPO).** Ve všech 105 503 přijatých testovacích případech vyšlo přesně totéž jako nezávislý výpočet podle EPO. Od doslovného znění zákona se liší v 1 286 případech, vždy kvůli zaokrouhlení zvýšení daně podle § 11a.
+**Daň za výpočtový list počítá jádro přesně podle elektronického přiznání (EPO).** Ve všech 105 503 přijatých testovacích případech vyšlo přesně totéž jako nezávislý výpočet podle EPO. Od doslovného znění zákona se výsledná daň liší v 730 případech, vždy kvůli zaokrouhlení zvýšení daně podle § 11a.
 
 **Na příjmy státního rozpočtu má daň přímý dopad nula.** Celý výnos patří obcím. Etapa P6 proto musí počítat zvlášť obce, stát a kraje.
 
@@ -36,10 +36,12 @@ Zvýšení daně za podnikání v domě (§ 11a) vzor zaokrouhluje zvlášť. §
 
 ## Výsledky podle úrovní
 
+Každá složka má vlastní přehled: co se kontrolovalo, jaké problémy se našly a co je ve kterém souboru.
+
 | Úroveň | Co se kontrolovalo | Výsledek |
 | --- | --- | --- |
 | [P0 Archiv](P0/) | 31 zdrojů s adresou a otiskem SHA-256 | úřední text zákona se shoduje s veřejnou kopií ve všech 477 porovnaných částech včetně tabulek sazeb |
-| [P1 Odkazy](P1/) | 75 odkazů uvnitř zákona, 24 odkazů modelu, 128 odkazů vzoru přiznání | všechny vnitřní cíle existují, 5 vede do jiných předpisů; 5 rozporů mezi zdroji |
+| [P1 Odkazy](P1/) | 108 odkazů uvnitř zákona, 24 odkazů modelu, 84 odkazů vzoru přiznání | žádný rozbitý odkaz; 5 rozporů mezi zdroji |
 | [P2 Význam a kombinace](P2/) | 122 304 případů včetně všech 768 souběhů místních koeficientů | žádný rozdíl bez vysvětlení |
 | [P3 Proces](P3/) | 44 stavů, 65 přechodů, 94 průchodů; 15 876 podání jádrem | žádná slepá ulička, jedna chybějící kontrola vstupu (N5) |
 | [P4 Důkazy](P4/) | původních 76 vět a 29 nových (16 obecných, 13 protipříkladů) | všechny prošly, jen standardní axiomy, bez `sorry` a `native_decide` |
@@ -157,7 +159,7 @@ Jádro zůstalo beze změny. Všechny nálezy jsou doložené testem nebo větou
 | [`P2/`](P2/) | výpočty podle zákona, vzoru přiznání a EPO, porovnání s jádrem, matice pokrytí |
 | [`P3/`](P3/) | stavy, přechody a průchody řízením |
 | [`P4/`](P4/) | 29 vět nad jádrem, z toho 13 protipříkladů |
-| [`P5/`](P5/) | skript, který z výsledků skládá tento dokument |
+| [`P5/`](P5/) | skripty, které z výsledků skládají tento dokument a přehledy ve složkách |
 | [`P6/`](P6/) | návrh simulátoru, kontrola na výnosech obcí, ukázka na modelových poplatnících |
 
 V `P0/zdroje` nejsou studie PAQ Research, kopie zákona ze zakonyprolidi.cz, metodický pokyn GFŘ, popis struktury EPO a stránka Ministerstva financí. Odkazy na ně jsou v manifestu.
@@ -168,11 +170,11 @@ V `P0/zdroje` nejsou studie PAQ Research, kopie zákona ze zakonyprolidi.cz, met
 python -X utf8 overit.py "$(elan which lean)" /tmp/overeni
 ```
 
-Citáty, na kterých stojí nálezy N1 až N3, ověří `P1/nalezy.py` (potřebuje knihovnu PyMuPDF).
+Citáty, na kterých stojí nálezy N1 až N3, a odkazy vzoru přiznání ověří `P1/nalezy.py` (potřebuje knihovnu PyMuPDF).
 
-Skript `overit.py` přeskočí úplnou kontrolu odkazů P1 a kalibraci P6. Potřebují podklady třetích stran nebo objemná data, která v repozitáři nejsou. Uložené výsledky obou kontrol pocházejí z úplného běhu 29. 12. 2026, adresy a otisky podkladů jsou v [`P0/manifest.csv`](P0/manifest.csv) a `P6/kalibrace.json`.
+Skript `overit.py` přeskočí porovnání zdrojů v P1 (`P1/reference.py`) a kalibraci P6. Potřebují podklady třetích stran nebo objemná data, která v repozitáři nejsou. Uložené výsledky obou kontrol pocházejí z úplného běhu 29. 12. 2026, adresy a otisky podkladů jsou v [`P0/manifest.csv`](P0/manifest.csv) a `P6/kalibrace.json`.
 
-Úplný běh včetně P1 a kalibrace P6 potřebuje tyto soubory ve složce `P0/zdroje`, knihovnu PyMuPDF a data z `P6/kalibrace.json`:
+Úplný běh včetně obou kontrol potřebuje tyto soubory ve složce `P0/zdroje`, knihovnu PyMuPDF a data z `P6/kalibrace.json`:
 
 ```bash
 python -X utf8 overit.py <cesta k lean> <prázdná složka> <složka s daty P6>

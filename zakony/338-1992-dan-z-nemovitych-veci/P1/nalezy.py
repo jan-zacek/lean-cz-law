@@ -1,6 +1,6 @@
-"""Ověří citáty, na kterých stojí nálezy N1 až N3, přímo v předpisech uložených v P0/zdroje. Potřebuje PyMuPDF.
-Úplná kontrola odkazů je v reference.py, ta vyžaduje i zdroje mimo repozitář."""
-import html, json, re
+"""Ověří citáty, na kterých stojí nálezy N1 až N3, a odkazy vzoru přiznání na zákon. Čte předpisy uložené v P0/zdroje.
+Potřebuje PyMuPDF. Porovnání zdrojů je v reference.py, to vyžaduje i zdroje mimo repozitář."""
+import csv, html, json, re
 from pathlib import Path
 import fitz
 Z=Path(__file__).resolve().parents[1]/'P0/zdroje'
@@ -24,3 +24,13 @@ for n,kde,text,q in D:
     print('OK',n,kde)
 if '19c' in vzor: raise SystemExit('N1: vzor už § 19c zmiňuje, nález přehodnotit')
 print('OK N1 vzor přiznání § 19c nezmiňuje')
+import odkazy as O
+radky=[]
+for m in O.PAR.finditer(vzor):
+    if re.match(r'[^.;]{0,45}?(daňového řádu|občansk|stavebního zákona|katastrálního|zákona č\.)',vzor[m.end():m.end()+60]): continue
+    for c in O.cile_par(m): radky.append([m.group(0),O.nazev(*c),'ok' if O.existuje(*c) else 'NENALEZENO',vzor[max(0,m.start()-90):m.end()+60]])
+with open(Path(__file__).resolve().parent/'odkazy_vzoru.csv','w',newline='',encoding='utf-8-sig') as f:
+    w=csv.writer(f,delimiter=';'); w.writerow(['odkaz','cíl','stav','okolí']); w.writerows(radky)
+chyb=[r for r in radky if r[2]!='ok']
+for r in chyb: print('NENALEZENO',r)
+print('odkazy vzoru přiznání, cílů:',len(radky)); raise SystemExit(bool(chyb))

@@ -26,7 +26,7 @@ for a,b in (("require('version 4.19.0,' in version, version)","pass"),("opts = [
 import os
 def puvodni(): p=subprocess.run([sys.executable,'-X','utf8',str(kopie/'verify.py')],capture_output=True,encoding='utf8',env=dict(os.environ,LEAN=lean)); return 'jadro/verify.py',p.returncode,p.stdout+p.stderr
 with ThreadPoolExecutor(3) as ex:
-    f=[ex.submit(py,'P2/mrizka.py',lean,tmp,5000),ex.submit(puvodni),ex.submit(lambda:[*([py('P1/reference.py')] if P1 else []),py('P3/proces.py'),py('P3/pruchody.py',lean,tmp),py('P6/domacnosti.py',lean,tmp),*([py('P6/kalibrace.py',data)] if data else [])])]
+    f=[ex.submit(py,'P2/mrizka.py',lean,tmp,5000),ex.submit(puvodni),ex.submit(lambda:[*([py('P1/reference.py')] if P1 else []),py('P1/odkazy.py'),py('P3/proces.py'),py('P3/pruchody.py',lean,tmp),py('P6/domacnosti.py',lean,tmp),*([py('P6/kalibrace.py',data)] if data else [])])]
     v+=[f[0].result(),f[1].result(),*f[2].result()]
 for n in preskoceno: print('PŘESKOČENO '+n)
 for n,k,o in v: print(('OK    ' if not k else 'CHYBA ')+n); k and print(o[-1500:])

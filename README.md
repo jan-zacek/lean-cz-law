@@ -12,7 +12,7 @@ Zákon, vzor přiznání a elektronický formulář mají říkat totéž. Tento
 |---|---|---|---|
 | [Daň z nemovitých věcí](zakony/338-1992-dan-z-nemovitych-veci/) | od 1. 1. 2027 | P0 až P5 hotové, P6 návrh | Vzor přiznání pro rok 2027 stále započítává arkýře do zastavěné plochy, stavební zákon už ne |
 
-Všechny nálezy, počty kontrol a omezení jsou v README každého zákona.
+Všechny nálezy, počty kontrol a omezení jsou v README každého zákona. Složky P0 až P6 mají vlastní přehled problémů a výsledků.
 
 ## Jak se zákon prověřuje
 
@@ -88,6 +88,10 @@ Po zveřejnění projektu lean-us-law 5. 12. 2026 začaly podobné projekty vzni
 | [CatalaLang/catala](https://github.com/CatalaLang/catala) (Catala) | Programovací jazyk, ve kterém se kód píše přímo vedle textu zákona |
 
 Čísla uvádějí autoři projektů nebo rejstřík, stav k 29. 12. 2026. Nezávisle jsme je neověřovali. Tento repozitář navazuje na myšlenku lean-us-law, kód z něj nepřebírá. Podrobnější srovnání: [Přehled projektů](docs/prehled-projektu.md).
+
+## Jak přidat další zákon
+
+Postup krok za krokem, uspořádání složek a pravidla jsou v souboru [`AGENTS.md`](AGENTS.md). Je psaný pro AI agenty, poslouží ale i lidem.
 
 ## Chyba nebo jiný výklad?
 

@@ -24,8 +24,12 @@ jobs:
         run: "! grep -rnwE 'sorry|admit|native_decide' --include=*.lean zakony | grep -v 'Bez sorry'"
       - name: Citáty k nálezům
         run: |
-          pip install pymupdf
+          pip install pymupdf==1.26.6
           for z in zakony/*/; do python -X utf8 "$z/P1/nalezy.py"; done
       - name: Porovnávací kontroly
         run: |
           for z in zakony/*/; do python -X utf8 "$z/overit.py" "$(elan which lean)" "$RUNNER_TEMP/$(basename "$z")"; done
+      - name: README odpovídají výsledkům
+        run: |
+          for z in zakony/*/; do python -X utf8 "$z/P5/prehledy.py"; done
+          git diff --exit-code -- 'zakony/*README.md'
