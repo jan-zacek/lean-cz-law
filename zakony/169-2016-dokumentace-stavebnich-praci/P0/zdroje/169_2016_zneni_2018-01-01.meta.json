@@ -1,0 +1,42 @@
+{
+ "cisloCastky": "65",
+ "datumCasVyhlaseni": "2016-05-31T00:00:00.000+02:00",
+ "datumUcinnostiOd": "2016-10-01",
+ "datumUcinnostiZneniOd": "2018-01-01",
+ "dokumentBaseId": 52643,
+ "druhPravnihoAktuKod": "NOPRAKT",
+ "eli": "/eli/cz/sb/2016/169/2018-01-01",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "169/2016 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Vyhláška o stanovení rozsahu dokumentace veřejné zakázky na stavební práce a soupisu stavebních prací, dodávek a služeb s výkazem výměr",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "405/2017 Sb.",
+   "staleUrl": "/sb/2017/405"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2016,
+ "sablonaHierarchieKod": "SABL_NOVY_PA_VYHLASKA",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2016/169/2018-01-01",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "AKTUALNI",
+ "uplnaCitace": "Vyhláška č. 169/2016 Sb., o stanovení rozsahu dokumentace veřejné zakázky na stavební práce a soupisu stavebních prací, dodávek a služeb s výkazem výměr",
+ "uplnaCitaceSNovelami": "Vyhláška č. 169/2016 Sb., o stanovení rozsahu dokumentace veřejné zakázky na stavební práce a soupisu stavebních prací, dodávek a služeb s výkazem výměr ve znění vyhlášky č. 405/2017 Sb.",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Vyhláška č. 169/2016 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": false,
+ "zobrazitRegistrPravAPovinnosti": false,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": false,
+ "zobrazitVykladovaStanoviska": false
+}

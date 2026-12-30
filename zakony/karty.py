@@ -1,14 +1,15 @@
 """Ověří, že každý nález v hodnocení zákona má jednotnou kartu. python -X utf8 zakony/karty.py
 
 Nález je oddíl „### N<číslo>: …“ v zakony/<zákon>/README.md. Karta má pole v tomto pořadí:
-Úroveň, Ustanovení a znění, Trvání, Dopad, Co s tím, Co mluví proti, Jak se našel.
+Úroveň, Ustanovení a znění, Trvání, Dopad, Jak často, Co s tím, Co mluví proti, Jak se našel.
+„Jak často“ je volitelné a patří k nálezu, u kterého se výskyt počítal na datech (P6).
 „Co mluví proti“ je povinné u nálezu, který trvá (pole Trvání obsahuje slovo „trvá“), jinak je volitelné.
 Každý nález musí mít citát v P1/nalezy.csv, nebo musí mít zákon vlastní P1/nalezy.py, který citáty ověřuje.
 Podrobnosti jsou v AGENTS.md, oddíl Karta nálezu."""
 import csv, re, sys
 from pathlib import Path
 Z=Path(__file__).resolve().parent
-POLE=['Úroveň','Ustanovení a znění','Trvání','Dopad','Co s tím','Co mluví proti','Jak se našel']; VOLITELNE={'Co mluví proti'}
+POLE=['Úroveň','Ustanovení a znění','Trvání','Dopad','Jak často','Co s tím','Co mluví proti','Jak se našel']; VOLITELNE={'Jak často','Co mluví proti'}
 def karty(text):
     """Vrátí [(označení, název, [(pole, hodnota)])] pro všechny nálezy v textu."""
     v=[]
@@ -27,7 +28,7 @@ def chyby_karty(pole):
         if p not in h and p not in VOLITELNE: ch.append(f'chybí pole „{p}“')
         elif p in h and not h[p].strip(): ch.append(f'pole „{p}“ je prázdné')
     if [p for p in jmena if p in POLE]!=[p for p in POLE if p in h]: ch.append('pole nejsou v předepsaném pořadí')
-    if 'Úroveň' in h and not re.fullmatch(r'P[1-4](?:(?:, P[1-4])* a P[1-4])?',h['Úroveň'].strip()): ch.append('Úroveň má být P1 až P4, například „P2 a P4“')
+    if 'Úroveň' in h and not re.fullmatch(r'P[1-6](?:(?:, P[1-6])* a P[1-6])?',h['Úroveň'].strip()): ch.append('Úroveň má být P1 až P6, například „P2 a P4“')
     if 'trvá' in h.get('Trvání','') and 'Co mluví proti' not in h: ch.append('nález trvá, chybí pole „Co mluví proti“')
     return ch
 if __name__=='__main__':

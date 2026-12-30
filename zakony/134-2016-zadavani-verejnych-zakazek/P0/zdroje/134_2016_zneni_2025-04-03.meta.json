@@ -1,0 +1,43 @@
+{
+ "cisloCastky": "51",
+ "datumCasVyhlaseni": "2016-04-29T00:00:00.000+02:00",
+ "datumUcinnostiOd": "2016-10-01",
+ "datumUcinnostiZneniDo": "2026-12-31",
+ "datumUcinnostiZneniOd": "2025-04-03",
+ "dokumentBaseId": 52575,
+ "druhPravnihoAktuKod": "SMISNOV",
+ "eli": "/eli/cz/sb/2016/134/2025-04-03",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "134/2016 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Zákon o zadávání veřejných zakázek",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "69/2025 Sb.",
+   "staleUrl": "/sb/2025/69"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2016,
+ "sablonaHierarchieKod": "SABL_SMIS_NOVELA_ZAKON",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2016/134/2025-04-03",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "AKTUALNI",
+ "uplnaCitace": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+ "uplnaCitaceSNovelami": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Zákon č. 134/2016 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": true,
+ "zobrazitRegistrPravAPovinnosti": true,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}

@@ -85,10 +85,11 @@ Každý nález v README zákona je oddíl `### N<číslo>: <co je špatně, jedn
 
 | Pole | Co do něj patří |
 |---|---|
-| Úroveň | Na které úrovni nález vznikl: P1 odkazy a rozpory zdrojů, P2 význam a výpočet, P3 proces a lhůty, P4 důkaz. Víc úrovní zapište „P2 a P4“. |
+| Úroveň | Na které úrovni nález vznikl: P1 odkazy a rozpory zdrojů, P2 význam a výpočet, P3 proces a lhůty, P4 důkaz, P6 dopady na datech. Víc úrovní zapište „P2 a P4“. |
 | Ustanovení a znění | Přesné místo a datum znění, ve kterém bylo ověřeno. U srovnání i druhý předpis. |
 | Trvání | Od kdy do kdy. Nález, který platí dál, má v poli slovo „trvá“. Když začátek neznáte, napište „zjištěno ve znění od …, trvá“. |
 | Dopad | Koho se týká a jak, u výpočtu s částkou. I „žádný, cíl je zřejmý“ je odpověď. |
+| Jak často | Volitelné, mezi poli Dopad a Co s tím. Kolikrát se případ vyskytl ve veřejných datech, se zdrojem a obdobím. Jen když se to opravdu počítalo. |
 | Co s tím | Změna textu předpisu nebo postup, bez adresáta. U nálezu, který skončil, „zpětně nic“ a co má vědět ten, kdo řeší věc z té doby. |
 | Co mluví proti | Nejsilnější námitka proti nálezu a co kontrola neověřila. Povinné u nálezu, který trvá. |
 | Jak se našel | Která kontrola nález našla a kde jsou citáty. |
