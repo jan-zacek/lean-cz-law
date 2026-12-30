@@ -1,0 +1,47 @@
+{
+ "cisloCastky": "124",
+ "datumCasVyhlaseni": "2021-07-29T00:00:00.000+02:00",
+ "datumUcinnostiOd": "2024-01-01",
+ "datumUcinnostiZneniDo": "2027-12-31",
+ "datumUcinnostiZneniOd": "2027-01-01",
+ "dokumentBaseId": 57441,
+ "druhPravnihoAktuKod": "NOPRAKT",
+ "eli": "/eli/cz/sb/2021/283/2027-01-01",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "283/2021 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Zákon stavební zákon",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "465/2023 Sb.",
+   "staleUrl": "/sb/2023/465"
+  },
+  {
+   "kodDokumentuSbirky": "215/2026 Sb.",
+   "staleUrl": "/sb/2026/215"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2021,
+ "sablonaHierarchieKod": "SABL_NOVY_PA_ZAKON",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2021/283/2027-01-01",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "BUDOUCI",
+ "uplnaCitace": "Zákon č. 283/2021 Sb., stavební zákon",
+ "uplnaCitaceSNovelami": "Zákon č. 283/2021 Sb., stavební zákon",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Zákon č. 283/2021 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": false,
+ "zobrazitRegistrPravAPovinnosti": true,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}

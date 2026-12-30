@@ -12,9 +12,12 @@ Znění od 1. 12. 2026, u nálezu i znění od 1. 1. 2027. Stav k 29. 12. 2026.
 
 První odstavec 4 vylučuje odvolání proti povolení strategické investiční stavby. Druhý dovoluje vymezit takovou stavbu jako veřejně prospěšnou. Druhý odstavec přidala novela od 1. 12. 2026, jeden z dřívějších odstavců ale zrušila až od 1. 1. 2027. Příčinu popisuje [hodnocení novely č. 215/2026 Sb.](../215-2026-novela-stavebniho-zakona/).
 
-- **Trvání:** jen prosinec 2026. Od ledna je vyloučení odvolání v odstavci 3.
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 2n odst. 4, znění od 1. 12. 2026
+- **Trvání:** od 1. 12. 2026 do 31. 12. 2026. Od ledna je vyloučení odvolání v odstavci 3.
 - **Dopad:** Poučení nebo rozhodnutí z prosince, které cituje „§ 2n odst. 4“, může mířit na dvě různá pravidla. Totéž pravidlo má navíc v lednu jiné číslo.
 - **Co s tím:** U dokumentů z prosince 2026 citovat i obsah pravidla, ne jen číslo odstavce.
+- **Jak se našel:** Kontrola odkazů a stavby v situaci [výstavba sítí](../../situace/vystavba-vhcn/P1/), citáty v [`P1/nalezy.csv`](P1/nalezy.csv). [P4](../../situace/vystavba-vhcn/P4/) ověřuje, že odkaz na zdvojený odstavec nelze jednoznačně určit.
 
 ## Výsledky podle úrovní
 

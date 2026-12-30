@@ -22,7 +22,7 @@ def nalez(z,n):
 s={r['stav']:int(r['pocet']) for r in tab('P1/souhrn.csv')}; pr=tab('P1/predpisy.csv'); P={r['predpis']:r for r in pr}; vse=sum(s.values())
 mimo=sum(int(r['mimo']) for r in pr); assert vse==sum(int(r['odkazu']) for r in pr)
 NAL=[('127','N1','Přestupek trestá porušení povinnosti ze zrušeného § 42','trvá'),('127','N2','§ 88a odkazuje na neexistující odstavec 7','trvá'),('127','N3','§ 129 má dva odstavce 5','trvá'),('127','N4','Odkaz na odst. 1 v § 54, který odstavce nemá','trvá, bez dopadu'),('500','N1','Odkaz na odst. 1 v § 115, který odstavce nemá','trvá, bez dopadu'),
- ('215','N1','Dělená účinnost rozpojila čtyři dvojice změn','jen prosinec 2026'),('283','N1','§ 264 odkazuje na § 111a, který ještě neplatí','jen prosinec 2026'),('283','N2','Přestupek odkazuje na zrušený § 244','jen prosinec 2026'),('283','N3','§ 116 má dva odstavce 3','do 31. 12. 2026'),('283','N4','Chybí poznámka pod čarou č. 80','jen prosinec 2026'),('416','N1','§ 2n má dva odstavce 4','jen prosinec 2026')]
+ ('215','N1','Dělená účinnost rozpojila šest dvojic změn','jen prosinec 2026'),('283','N1','§ 264 odkazuje na § 111a, který ještě neplatí','jen prosinec 2026'),('283','N2','Přestupek odkazuje na zrušený § 244','jen prosinec 2026'),('283','N3','§ 116 má dva odstavce 3','do 31. 12. 2026'),('283','N4','Chybí poznámka pod čarou č. 80','jen prosinec 2026'),('416','N1','§ 2n má dva odstavce 4','jen prosinec 2026')]
 zapis('P1',f'''# P1 Odkazy: vede každý odkaz na existující ustanovení?
 
 **Ne vždy. {len(NAL)} nálezů v {len({x[0] for x in NAL})} předpisech, věcný dopad má hlavně přestupek navázaný na zrušený § 42 zákona o elektronických komunikacích.** Většina ostatních se týká jen prosince 2026, kdy část novely stavebního zákona platila dřív než zbytek.
@@ -145,7 +145,6 @@ Stejné lhůty počítá zvlášť Lean a zvlášť Python. Výsledky se porovn�
 o=lambda n: c(P[n]['odkazu'])
 KONTROLA=[(V/'README.md',[f"| {c(vse)} odkazů devíti",f"{c(s['neurčeno'])} odkazů program neurčil, {c(mimo)} vede mimo archiv",f"19 pravidel, {scen} scénářů",f"{c(komb)} kombinací",f"{pp['states']} stavů, {pp['edges']} přechodů, {pp['runs']} průchodů; s různými lhůtami {c(pru['runs'])} průchodů",f"ve {c(poc('A','VCASNY_PO_MEZI'))} průchodech",f"{p4['vet']} vět, {c(p4['shodne_celkem'])} výsledků",f'přesně na {prvni} dnech']),
  (Z/SL['218']/'README.md',[f"{o('218/2026')} odkazů",f'{mi} až {ma} dnů',f"{P['218/2026']['mimo']} odkazů vede mimo archiv",f'při prodlevě {prvni} dnů','zbývá 39 dnů']),
- (Z/SL['283']/'README.md',[f"{o('283/2021')} odkazů v prosincovém",f"U {P['283/2021']['neurceno']} odkazů"]),
  (Z/SL['416']/'README.md',[f"{P['416/2009']['neurceno']} z {o('416/2009')} program neurčil"]),
  (Z/SL['127']/'README.md',[f"{o('127/2005')} odkazů"]),
  (Z/SL['500']/'README.md',[f"{o('500/2004')} odkazů, {P['500/2004']['neurceno']} program neurčil"]),

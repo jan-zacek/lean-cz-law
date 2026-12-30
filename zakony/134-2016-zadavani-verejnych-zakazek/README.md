@@ -18,11 +18,16 @@ Ve vyhlášeném znění obě písmena c) existovala a stanovila, že hodnota do
 
 Písmena zrušil [zákon č. 166/2023 Sb.](../166-2023-novela-zadavani-verejnych-zakazek/) s účinností od 16. 7. 2023: v odstavci 5 „písmeno c) se zrušuje“ (čl. I bod 250), odstavec 6 dostal nové znění bez písmen (bod 251). Stejný odkaz v § 173 tatáž novela opravila na „9 věta druhá“ (bod 192). § 273 nemění žádný její bod a důvodová zpráva ho nezmiňuje. Jde tedy o opomenutí, ne o záměr.
 
-- **Dopad:** U smluv uzavřených podle zákonů z roku 2006, které ještě běží, není z textu jasné, zda se starší změny do stropu 30 % započítávají.
-- **Co mluví proti:** Takových smluv ubývá. Výkladem lze odkaz vztáhnout na odstavec 9, který součet cenových nárůstů upravuje dnes. Důvodová zpráva navíc říká, že nová úprava se má použít i na dříve uzavřené smlouvy.
-- **Co s tím:** V § 273 odst. 6 nahradit odkaz slovy „podle § 222 odst. 9“, nebo druhou větu zrušit. Pravidlo, na které mířila, už neplatí.
 
 Stejný odkaz má i znění od 3. 4. 2025. Program v zákoně přečetl 947 odkazů, tento jediný je bez cíle. Nezávisle to potvrzují značky e-Sbírky, výpis je v [znacky_esbirky.csv](../../situace/zadani-verejne-zakazky/P1/znacky_esbirky.csv).
+
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 273 odst. 6 a § 222 odst. 5 a 6, znění od 1. 1. 2027
+- **Trvání:** od 16. 7. 2023, trvá
+- **Dopad:** U smluv uzavřených podle zákonů z roku 2006, které ještě běží, není z textu jasné, zda se starší změny do stropu 30 % započítávají.
+- **Co s tím:** V § 273 odst. 6 nahradit odkaz slovy „podle § 222 odst. 9“, nebo druhou větu zrušit. Pravidlo, na které mířila, už neplatí.
+- **Co mluví proti:** Takových smluv ubývá. Výkladem lze odkaz vztáhnout na odstavec 9, který součet cenových nárůstů upravuje dnes. Důvodová zpráva navíc říká, že nová úprava se má použít i na dříve uzavřené smlouvy.
+- **Jak se našel:** Kontrola odkazů v situaci [zadání veřejné zakázky](../../situace/zadani-verejne-zakazky/P1/), potvrzují ji značky e-Sbírky. Citáty jsou v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ## Vlastnosti, které plynou ze zákona
 

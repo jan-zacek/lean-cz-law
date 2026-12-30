@@ -12,7 +12,7 @@
 | § 129 má dva odstavce 5 | trvá | [č. 127 N3](../../../zakony/127-2005-elektronicke-komunikace/README.md#n3--129-má-dva-odstavce-5-a-žádný-odstavec-6) |
 | Odkaz na odst. 1 v § 54, který odstavce nemá | trvá, bez dopadu | [č. 127 N4](../../../zakony/127-2005-elektronicke-komunikace/README.md#n4-odkaz-na-odstavec-1-v-paragrafu-bez-odstavců) |
 | Odkaz na odst. 1 v § 115, který odstavce nemá | trvá, bez dopadu | [č. 500 N1](../../../zakony/500-2004-spravni-rad/README.md#n1-odkaz-na-odstavec-1-v-paragrafu-bez-odstavců) |
-| Dělená účinnost rozpojila čtyři dvojice změn | jen prosinec 2026 | [č. 215 N1](../../../zakony/215-2026-novela-stavebniho-zakona/README.md#n1-dělená-účinnost-rozpojila-související-body) |
+| Dělená účinnost rozpojila šest dvojic změn | jen prosinec 2026 | [č. 215 N1](../../../zakony/215-2026-novela-stavebniho-zakona/README.md#n1-dělená-účinnost-rozpojila-související-body) |
 | § 264 odkazuje na § 111a, který ještě neplatí | jen prosinec 2026 | [č. 283 N1](../../../zakony/283-2021-stavebni-zakon/README.md#n1-obnova-stavby-odkazuje-na--111a-který-ještě-neplatí) |
 | Přestupek odkazuje na zrušený § 244 | jen prosinec 2026 | [č. 283 N2](../../../zakony/283-2021-stavebni-zakon/README.md#n2-přestupek-odkazuje-na-zrušený--244) |
 | § 116 má dva odstavce 3 | do 31. 12. 2026 | [č. 283 N3](../../../zakony/283-2021-stavebni-zakon/README.md#n3--116-má-dva-odstavce-3) |
