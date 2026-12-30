@@ -1,0 +1,19 @@
+{
+ "vet": 19,
+ "porovnanych_radku": 20224,
+ "maly_dodavky_sluzby": 3000000,
+ "maly_stavby": 9000000,
+ "limit_ustredni": 3491000,
+ "limit_ostatni": 5386000,
+ "limit_stavby": 134764000,
+ "limit_socialni": 18703000,
+ "limit_sektor_obrana": 10773000,
+ "castka_casti_dodavky": 1995000,
+ "castka_casti_stavby": 24938000,
+ "odstup_ustredni": 491000,
+ "zlom_stavby": 898426667,
+ "strop_zpr": 50000000,
+ "odkazu": 1029,
+ "odkazu_v_zakone": 947,
+ "odkazu_bez_cile": 1
+}
