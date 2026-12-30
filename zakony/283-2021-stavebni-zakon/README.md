@@ -13,10 +13,13 @@ Znění od 1. 12. 2026, od 1. 1. 2027 a od 1. 1. 2028, stav e-Sbírky k 29. 12. 
 
 Podle § 193 odst. 2 nenarušuje veřejné zájmy záměr vyhrazené stavby, o kterém je uzavřena plánovací smlouva a stavebník se v ní zaváže podat podnět ke změně územně plánovací dokumentace a „uhradit náklady uvedené v § 91 odst. 1“. Odstavec vložil bod 444 novely č. 215/2026 Sb. Bod 203 téže novely § 91 zrušil. Oba body platí od 1. 1. 2027.
 
-- **Trvání:** od 1. 1. 2027, platí i ve znění od 1. 1. 2028.
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 193 odst. 2 a zrušený § 91, znění od 1. 1. 2027
+- **Trvání:** od 1. 1. 2027, trvá (i ve znění od 1. 1. 2028)
 - **Dopad:** Není určeno, které náklady má stavebník ve smlouvě převzít. Na tom závisí, zda se záměr smí odchýlit od územního plánu. Do 31. 12. 2026 vyjmenovával § 91 odst. 1 náklady na mapové podklady, zpracování dokumentace, vyhodnocení vlivů, úplné znění a náhradu za změnu v území.
 - **Co s tím:** Nahradit odkaz výčtem nákladů, nebo odkazem na ustanovení, které úhradu upravuje nově. Novela jinde stejný odkaz důsledně vypustila (body 205, 206, 245 a 256), tady zůstal.
-- **Jak se našel:** e-Sbírka tento odkaz nevyznačila, takže ho kontrola značek nevidí. Našlo ho až vlastní čtení textu.
+- **Co mluví proti:** Odkaz může být míněn na § 91 ve znění do 31. 12. 2026. Text to neříká a novela stejný odkaz jinde vypustila.
+- **Jak se našel:** Vlastní čtení textu v [`P1/odkazy.py`](P1/odkazy.py). e-Sbírka tento odkaz nevyznačila, kontrola jejích údajů ho nevidí. Citáty jsou v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ### N9: Odkaz v § 277 odst. 2 míří po přečíslování na jiné podmínky
 
@@ -28,28 +31,39 @@ Podle § 193 odst. 2 nenarušuje veřejné zájmy záměr vyhrazené stavby, o k
 | písm. f) | zkoušku před odbornou komisí | bezúhonnost |
 | písm. g) | (nebylo) | zkouška před odbornou komisí, odstavec 2 ji nejmenuje |
 
-- **Trvání:** od 1. 1. 2027, platí i ve znění od 1. 1. 2028.
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 277 odst. 1 a 2, znění od 1. 1. 2027
+- **Trvání:** od 1. 1. 2027, trvá (i ve znění od 1. 1. 2028)
 - **Dopad:** Podle doslovného znění odborník z vysoké školy nově nemusí složit zkoušku před odbornou komisí a musí mít osvědčení, které se po něm dřív nechtělo. Jde o podmínky pro oprávnění vydávat kolaudační a další rozhodnutí.
-- **Co není jisté:** Zda je posun záměr. Z textu novely to neplyne, důvodovou zprávu kontrola nečetla. Pro chybu mluví, že novela odstavec 2 vůbec neuvádí.
 - **Co s tím:** Pokud se podmínky měnit neměly, nahradit v § 277 odst. 2 slova „e) a f)“ slovy „f) a g)“. Pokud měly, napsat to do odstavce 2 výslovně.
-- **Jak se našel:** Odkaz má cíl, takže ho kontrola existence nevidí. Našla ho až kontrola [`precislovani.py`](P1/precislovani.py), která hledá odkazy na přečíslovaná místa v ustanoveních, jejichž text se ve stejný den nezměnil.
+- **Co mluví proti:** Posun může být záměr: nové písmeno e) žádá osvědčení a to může u odborníka z vysoké školy zkoušku před komisí nahrazovat. Z textu novely to neplyne, důvodovou zprávu kontrola nečetla. Pro chybu mluví, že novela odstavec 2 vůbec neuvádí.
+- **Jak se našel:** Kontrola [`P1/precislovani.py`](P1/precislovani.py), která hledá odkazy na přečíslovaná místa v ustanoveních, jejichž text se ve stejný den nezměnil. Odkaz má cíl, kontrola existence ho nevidí. Citáty jsou v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ### N6: Dvě poznámky pod čarou mají číslo 67
 
 Jedna poznámka č. 67 uvádí § 6a zákona č. 406/2000 Sb., druhá vyhlášku č. 38/2022 Sb. Značka 67 je v textu třikrát: v § 39 písm. f) u „cíle energetické koncepce“ a dvakrát v § 167 odst. 1.
 
-- **Trvání:** nejméně od 11. 6. 2026, trvá.
-- **Dopad:** Malý, poznámky nejsou závazné. Čtenář ale nepozná, která poznámka patří ke které značce. Kontrola nezjišťovala, zda dvojí číslo vzniklo ve vyhlášených novelách, nebo až při skládání úplného znění.
+- **Úroveň:** P1
+- **Ustanovení a znění:** poznámky pod čarou č. 67, § 39 písm. f) a § 167 odst. 1, znění od 1. 1. 2027
+- **Trvání:** nejméně od 11. 6. 2026, trvá
+- **Dopad:** Malý, poznámky nejsou závazné. Čtenář ale nepozná, která poznámka patří ke které značce.
 - **Co s tím:** Jednu z poznámek přečíslovat a u každé ze tří značek určit, ke které poznámce patří.
+- **Co mluví proti:** Poznámky pod čarou nejsou závazné. Dvojí číslo mohlo vzniknout až při skládání úplného znění, to kontrola nezjišťovala.
+- **Jak se našel:** Kontrola poznámek pod čarou v [`P1/odkazy.py`](P1/odkazy.py), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ### N8: V úplném znění § 230 odst. 2 chybějí slova z novely
 
 Bod 497 novely ukládá tři změny § 230 odst. 2. Druhá zní: „na konci textu odstavce 2 se doplňují slova ‚uvedených v odstavci 1 písm. a) přílohy č. 2 k tomuto zákonu‘“. Úplné znění e-Sbírky tato slova nemá, první a třetí změnu ano.
 
-- **Trvání:** od 1. 12. 2026, trvá.
+Odstavec měl před novelou jedinou větu. „Konec textu věty první“ (první změna) a „konec textu odstavce 2“ (druhá změna) je proto stejné místo a pokyn neříká, v jakém pořadí mají slova stát.
+
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 230 odst. 2, znění od 1. 12. 2026 a od 1. 1. 2027; bod 497 novely č. 215/2026 Sb.
+- **Trvání:** od 1. 12. 2026, trvá
 - **Dopad:** Závazná je novela ve Sbírce zákonů, úplné znění je informativní. Kdo čte jen úplné znění, slova nevidí. Věcný rozdíl je malý: písmeno a) přílohy č. 2 jsou rodinné domy a stavby pro rodinnou rekreaci, o kterých odstavec mluví i bez doplnění.
-- **Příčina:** Odstavec měl před novelou jedinou větu. „Konec textu věty první“ (první změna) a „konec textu odstavce 2“ (druhá změna) je proto stejné místo a pokyn neříká, v jakém pořadí mají slova stát.
 - **Co s tím:** Opravit pokyn nejbližší novelou a do té doby u úplného znění na rozdíl upozornit.
+- **Co mluví proti:** Závazná je novela, ne úplné znění, a věcný rozdíl je malý. Pokyn lze provést i tak, že se obě doplnění zařadí za sebe.
+- **Jak se našel:** Kontrola promítnutí novely [`P1/novela.py`](P1/novela.py), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ## Nedostatky, které skončily 31. 12. 2026
 
@@ -57,36 +71,56 @@ Bod 497 novely ukládá tři změny § 230 odst. 2. Druhá zní: „na konci tex
 
 § 264 odst. 8 dovoluje pro obnovu zničené stavby změnit územní plán „podle § 111a“. Odstavec platí od 1. 12. 2026, § 111a až od 1. 1. 2027.
 
-- **Trvání:** jen prosinec 2026.
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 264 odst. 8 a § 111a, znění od 1. 12. 2026
+- **Trvání:** od 1. 12. 2026 do 31. 12. 2026
 - **Dopad:** V prosinci nejde zjistit, jakým postupem se má změna pořídit.
+- **Co s tím:** Zpětně nic. U věcí z prosince 2026 pracovat s prosincovým zněním a o chybě vědět.
+- **Jak se našel:** Kontrola [`P1/odkazy.py`](P1/odkazy.py), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ### N2: Přestupek odkazuje na zrušený § 244
 
 Podle § 301 odst. 1 písm. h) je přestupkem užívat jednoduchou stavbu v rozporu s rozhodnutím o změně v užívání „podle § 244“. § 244 byl zrušen k 1. 12. 2026, znění přestupku se mění až od 1. 1. 2027.
 
-- **Trvání:** jen prosinec 2026.
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 301 odst. 1 písm. h) a zrušený § 244, znění od 1. 12. 2026
+- **Trvání:** od 1. 12. 2026 do 31. 12. 2026
 - **Dopad:** Druhá část skutkové podstaty odkazuje na ustanovení, které neplatí. Pro jednání z prosince 2026 je potřeba posoudit, zda se vztahuje i na dřívější rozhodnutí podle § 244.
+- **Co s tím:** Zpětně nic. U věcí z prosince 2026 pracovat s prosincovým zněním a o chybě vědět.
+- **Jak se našel:** Kontrola [`P1/odkazy.py`](P1/odkazy.py), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ### N3: § 116 má dva odstavce 3
 
 Třetím odstavcem začíná jak výčet pozemků zahrnutých do zastavěného území, tak pravidlo, že se území vymezuje v územním plánu. § 117 odst. 1 přitom odkazuje na „§ 116 odst. 1 až 3“. Dvojí označení vyznačuje i e-Sbírka. Stejně vypadal § 116 už ve znění od 11. 6. 2026.
 
-- **Trvání:** do 31. 12. 2026. Od ledna má § 116 tři odstavce.
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 116 odst. 3 a § 117 odst. 1, znění od 11. 6. 2026 a od 1. 12. 2026
+- **Trvání:** nejméně od 11. 6. 2026 do 31. 12. 2026. Od ledna má § 116 tři odstavce.
 - **Dopad:** Citace „§ 116 odst. 3“ není jednoznačná. Na výsledek to nemá vliv, § 117 míří na oba.
+- **Co s tím:** Zpětně nic. Při citaci z doby do 31. 12. 2026 uvést i obsah odstavce, ne jen jeho číslo.
+- **Jak se našel:** Kontrola stavby textu v [`P1/odkazy.py`](P1/odkazy.py), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ### N4: Chybí poznámka pod čarou č. 80
 
 § 187 odst. 5 a § 230 odst. 6 odkazují na věcné břemeno podle „jiného právního předpisu80)“. Poznámka č. 80, která ty předpisy vyjmenovává, přibude až 1. 1. 2027.
 
-- **Trvání:** jen prosinec 2026.
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 187 odst. 5 a § 230 odst. 6, znění od 1. 12. 2026
+- **Trvání:** od 1. 12. 2026 do 31. 12. 2026
 - **Dopad:** Malý. Poznámky pod čarou nejsou závazné, čtenář ale nepozná, o které předpisy jde.
+- **Co s tím:** Zpětně nic. Poznámku č. 80 lze přečíst ve znění od 1. 1. 2027.
+- **Jak se našel:** Kontrola poznámek pod čarou v [`P1/odkazy.py`](P1/odkazy.py), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ### N7: § 193 nemá odstavec 3
 
 V prosincovém znění má § 193 odstavce 1, 2, 4, 5 a 6. Odstavce 4 až 6 doplnil bod 446 novely s účinností od 1. 12. 2026. Nový odstavec 2, který z dosavadního odstavce 2 dělá odstavec 3, vkládá bod 444 až od 1. 1. 2027.
 
-- **Trvání:** jen prosinec 2026.
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 193, znění od 1. 12. 2026
+- **Trvání:** od 1. 12. 2026 do 31. 12. 2026
 - **Dopad:** Malý, žádný odkaz na § 193 odst. 3 v prosincovém znění není.
+- **Co s tím:** Zpětně nic.
+- **Jak se našel:** Kontrola stavby textu v [`P1/odkazy.py`](P1/odkazy.py), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ### N10: Výjimky ze svépomoci míří v prosinci na jiné stavby
 
@@ -100,18 +134,26 @@ V prosincovém znění má § 193 odstavce 1, 2, 4, 5 a 6. Odstavce 4 až 6 dopl
 | písm. r) | studny | elektrické stanice |
 | písm. s) | čistírny odpadních vod do 50 ekvivalentních obyvatel | podzemní plynové vedení do 4 bar |
 
-- **Trvání:** jen prosinec 2026.
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 159 odst. 2 a 3, příloha č. 1 odst. 1 písm. a) a příloha č. 2 odst. 1, znění od 1. 12. 2026
+- **Trvání:** od 1. 12. 2026 do 31. 12. 2026
 - **Dopad:** Podle doslovného prosincového znění nejsou ze svépomoci vyloučené výrobny z obnovitelných zdrojů, studny ani čistírny, a naopak jsou vyloučené stavby, které zákonodárce vyloučit nechtěl. Pro stavby zahájené v prosinci 2026 je potřeba rozhodnout, zda platí číslo, nebo původní obsah položky.
-- **Jak se našel:** Kontrolou [`precislovani.py`](P1/precislovani.py). U odkazů do přílohy č. 2 e-Sbírka cíl neuvádí, našlo je čtení prostého textu.
+- **Co s tím:** Zpětně nic. U staveb zahájených v prosinci 2026 výslovně uvést, zda se výjimka posuzuje podle čísla položky, nebo podle jejího původního obsahu.
+- **Jak se našel:** Kontrola [`P1/precislovani.py`](P1/precislovani.py). U odkazů do přílohy č. 2 e-Sbírka cíl neuvádí, našlo je čtení prostého textu. Citáty jsou v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ### N11: Příloha č. 6 odkazuje na § 71 odst. 1 písm. h), které neexistuje
 
 Příloha č. 6 mluví o „požadavku podle § 71 odst. 1 písm. h)“. § 71 odst. 1 má jen písmena a) až f). Bod 697 novely odkaz od 1. 1. 2027 vypouští.
 
-- **Trvání:** nejméně od 11. 6. 2026 do 31. 12. 2026.
-- **Dopad:** Z přílohy nejde zjistit, o jaký požadavek šlo.
 
-**Co s tím:** U nálezů N1 až N4, N7, N10 a N11 už není co měnit. Kdo řeší věc z prosince 2026, měl by pracovat s prosincovým zněním a o chybě vědět. Jak podobným chybám předejít, popisuje [hodnocení novely](../215-2026-novela-stavebniho-zakona/).
+- **Úroveň:** P1
+- **Ustanovení a znění:** příloha č. 6 část II. a § 71 odst. 1, znění od 11. 6. 2026 a od 1. 12. 2026
+- **Trvání:** nejméně od 11. 6. 2026 do 31. 12. 2026
+- **Dopad:** Z přílohy nejde zjistit, o jaký požadavek šlo.
+- **Co s tím:** Zpětně nic, bod 697 novely č. 215/2026 Sb. odkaz od 1. 1. 2027 vypustil.
+- **Jak se našel:** Kontrola [`P1/odkazy.py`](P1/odkazy.py), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
+
+Jak podobným chybám předejít, popisuje [hodnocení novely](../215-2026-novela-stavebniho-zakona/).
 
 ## Pozorování
 

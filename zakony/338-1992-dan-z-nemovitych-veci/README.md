@@ -17,22 +17,37 @@ Znění od 1. 1. 2027, stav k 29. 12. 2026.
 
 Vzor přiznání pro rok 2027 (příloha vyhlášky č. 206/2026 Sb., úřední PDF) uvádí na dvou místech, že se „plochy lodžií a arkýřů započítávají“. Podle stavebního zákona od 1. 1. 2027 se arkýře nezapočítávají a § 19c určuje, kdy platí která definice. Vzor § 19c vůbec nezmiňuje. Stejnou větu má i nejnovější nalezený popis EPO, ten je ale z listopadu 2024.
 
+- **Úroveň:** P1
+- **Ustanovení a znění:** vzor přiznání v příloze vyhlášky č. 206/2026 Sb. a § 19c zákona, znění od 1. 1. 2027
+- **Trvání:** od 1. 1. 2027, trvá
 - **Dopad:** Pro rok 2027 prakticky žádný, rozhoduje stav k 1. lednu. Od období 2028 by vlastník novostavby s arkýřem podle vzoru přiznal víc, než má.
-- **Co s tím:** Upozornit Ministerstvo financí. Oprava je potřeba před přiznáním na rok 2028. Metodický pokyn GFŘ 91154/26 to vykládá správně.
+- **Co s tím:** Větu o arkýřích ve vzoru upravit podle § 19c, nejpozději před přiznáním na rok 2028. Metodický pokyn GFŘ 91154/26 to vykládá správně.
+- **Co mluví proti:** Vzor není zákon, rozhoduje text zákona. Metodický pokyn věc vykládá správně, správce daně tedy má podle čeho postupovat.
+- **Jak se našel:** Porovnání zdrojů v [P1](P1/), citáty ověřuje [`P1/nalezy.py`](P1/nalezy.py).
 
 ### N2: Metry čtvereční zaokrouhlené „na celé koruny“
 
 § 11d odst. 1 písm. a) nařizuje zaokrouhlit základ daně u staveb „na celé koruny“. Základem jsou ale metry čtvereční. § 11c má správně „na celé koruny nebo m²“.
 
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 11d odst. 1 písm. a) a § 11c, znění od 1. 1. 2027
+- **Trvání:** zjištěno ve znění od 1. 1. 2027, trvá
 - **Dopad:** Výpočet je z kontextu jasný, jde o chybu textu.
 - **Co s tím:** Zařadit k nejbližší novele.
+- **Co mluví proti:** Výpočet je z kontextu jednoznačný, jde jen o chybu textu.
+- **Jak se našel:** Čtení zákona při psaní výpočtu v [P2](P2/), citáty ověřuje [`P1/nalezy.py`](P1/nalezy.py).
 
 ### N3: Zaokrouhlení zvýšení daně za podnikání
 
 Zvýšení daně za podnikání v domě (§ 11a) vzor zaokrouhluje zvlášť. § 11d odst. 3 zaokrouhluje až součet po zvýšení a osvobození.
 
+- **Úroveň:** P2 a P4
+- **Ustanovení a znění:** § 11a a § 11d odst. 3, znění od 1. 1. 2027; vzor přiznání v příloze vyhlášky č. 206/2026 Sb.
+- **Trvání:** zjištěno ve znění od 1. 1. 2027, trvá
 - **Dopad:** Rozdíl vzniká jen při souběhu zvýšení a osvobození. Dokázáno: před koeficienty nejvýš 1 Kč, vždy v neprospěch poplatníka. Po koeficientech v testech nejvýš 10 Kč na list.
 - **Co s tím:** Nízká priorita, uvést v dokumentaci modelu.
+- **Co mluví proti:** Rozdíl je v jednotkách korun a vzniká jen při souběhu zvýšení a osvobození.
+- **Jak se našel:** Porovnání výpočtu podle zákona a podle vzoru v [P2](P2/), mez rozdílu dokazuje [P4](P4/). Citáty ověřuje [`P1/nalezy.py`](P1/nalezy.py).
 
 ## Výsledky podle úrovní
 

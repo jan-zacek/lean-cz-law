@@ -97,13 +97,23 @@ N5;283_2021_zneni_2027-01-01.fragmenty.json;paragraf_chybi;;§ 91
 
 Způsoby jsou `obsahuje`, `neobsahuje`, `xhtml`, `paragraf_je` a `paragraf_chybi`. Ověřuje je `python -X utf8 zakony/citaty.py`. Citát opiš ze souboru, ne z paměti.
 
-U nálezu vždy uveď:
+Nález zapiš do README zákona jako oddíl `### N<číslo>: <co je špatně>`: nahoře popis s citátem, pod ním karta se sedmi poli v pevném pořadí. Závazný popis polí je v `AGENTS.md`, oddíl Karta nálezu.
 
-- **co přesně text říká** a kde,
-- **trvání:** od kdy do kdy vada platí. Dohledej, jestli byla už ve znění před novelou,
-- **dopad:** co kvůli ní nejde určit nebo udělat. Když je malý, napiš to,
-- **co s tím:** změna textu, bez adresáta,
-- **nejsilnější námitku:** proč by to vadou být nemuselo. Když obstojí, je to pozorování.
+```markdown
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 193 odst. 2 a zrušený § 91, znění od 1. 1. 2027
+- **Trvání:** od 1. 1. 2027, trvá
+- **Dopad:** Není určeno, které náklady má stavebník převzít.
+- **Co s tím:** Nahradit odkaz výčtem nákladů.
+- **Co mluví proti:** Odkaz může být míněn na § 91 v dřívějším znění. Text to neříká.
+- **Jak se našel:** Vlastní čtení textu v `P1/odkazy.py`, citáty v `P1/nalezy.csv`.
+```
+
+- **Trvání:** dohledej, jestli vada byla už ve znění před novelou. Když trvá, napiš slovo „trvá“.
+- **Co s tím:** změna textu, bez adresáta.
+- **Co mluví proti:** nejsilnější námitka a co jsi neověřil. U trvajícího nálezu je povinná. Když námitka obstojí, je to pozorování, ne nález.
+
+Kartu ověří `python -X utf8 zakony/karty.py`.
 
 Vadu způsobenou novelou zapiš u zákona i u novely a propoj je odkazem. Čísla nálezů neměň, vedou na ně odkazy z jiných zpráv.
 
@@ -129,13 +139,14 @@ Vyber nejdřív jednu část s jasným vstupem a výstupem. U stavebního zákon
 
 ```bash
 python -X utf8 zakony/citaty.py
+python -X utf8 zakony/karty.py
 python -X utf8 nastroje/zkouska.py
 python -X utf8 zakony/<složka>/overit.py lean <prázdná složka>
 python -X utf8 zakony/<složka>/P5/prehledy.py
 git diff --stat
 ```
 
-**Hotovo, když:** všechny čtyři projdou a po `prehledy.py` se README nezmění.
+**Hotovo, když:** všech pět projde a po `prehledy.py` se README nezmění.
 
 ## 8. Odevzdání
 
