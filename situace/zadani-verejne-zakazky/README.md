@@ -14,6 +14,7 @@ Zadavatel odhadne hodnotu zakázky a podle ní zjistí, jak přísně musí post
 | --- | --- | --- |
 | [Zákon č. 134/2016 Sb.](../../zakony/134-2016-zadavani-verejnych-zakazek/), zadávání veřejných zakázek | režim zakázky, změny závazku | 1 nedostatek, 5 vlastností |
 | [Nařízení vlády č. 172/2016 Sb.](../../zakony/172-2016-financni-limity-verejnych-zakazek/) | finanční limity a částky | 2 pozorování |
+| [Zákon č. 166/2023 Sb.](../../zakony/166-2023-novela-zadavani-verejnych-zakazek/) | novela, která zrušila strop 50 % v § 222 | podklad |
 | [Vyhláška č. 345/2023 Sb.](../../zakony/345-2023-uverejnovani-formularu-zakazek/) | uveřejňování formulářů, profil zadavatele | podklad, odkazy ověřené |
 | [Vyhláška č. 169/2016 Sb.](../../zakony/169-2016-dokumentace-stavebnich-praci/) | dokumentace stavebních prací | podklad, odkazy ověřené |
 | [Vyhláška č. 170/2016 Sb.](../../zakony/170-2016-naklady-rizeni-o-prezkoumani/) | náklady řízení o přezkoumání | podklad |
