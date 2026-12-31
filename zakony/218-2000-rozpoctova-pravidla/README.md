@@ -36,7 +36,7 @@ Modelový příklad: poslední rozpočet má výdaje 1 200 miliard Kč, provizor
 - **Trvání:** nejméně od 1. 1. 2026, trvá
 - **Dopad:** Není zřejmé, které účty bod myslí.
 - **Co s tím:** Odkaz opravit nebo vypustit.
-- **Co mluví proti:** Odkaz může mířit na dřívější úpravu, kterou zákonodárce zrušil úmyslně. Historii § 72 kontrola nedohledala.
+- **Co mluví proti:** Kontrola nenašla nic, co by nález zpochybnilo. Ověřila jen, že § 72 není ve znění od 1. 1. 2026 ani od 1. 1. 2027. Starší znění ani novelu, která paragraf zrušila, nečetla, takže neví, co § 72 upravoval.
 - **Jak se našel:** Kontrola odkazů v situaci [hospodaření obce](../../situace/hospodareni-obce/P1/), citát v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ## Pozorování

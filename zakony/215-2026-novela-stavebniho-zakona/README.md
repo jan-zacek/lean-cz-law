@@ -61,7 +61,7 @@ Bod 577 vkládá do § 277 odst. 1 nové písmeno e) a dosavadní písmena e) a 
 - **Trvání:** od 1. 1. 2027, trvá
 - **Dopad:** Popisuje ho [stavební zákon N9](../283-2021-stavebni-zakon/#n9-odkaz-v--277-odst-2-míří-po-přečíslování-na-jiné-podmínky).
 - **Co s tím:** Opravit odkaz v § 277 odst. 2, nebo záměr vyjádřit výslovně. Pro příští novely: ke každému pokynu „dosavadní … se označují jako …“ vyhledat odkazy na dotčená místa.
-- **Co mluví proti:** Posun může být záměr: nové písmeno e) žádá osvědčení a to může u odborníka z vysoké školy zkoušku před komisí nahrazovat. Z textu novely to neplyne, důvodovou zprávu kontrola nečetla.
+- **Co mluví proti:** Kontrola ověřila jen text: novela písmena posunula a odstavec 2 nezměnila. Důvodovou zprávu nečetla, takže neví, zda se podmínky pro odborníka z vysoké školy měnit měly. Do jejího přečtení jde o podezření na opomenutí, ne o doloženou chybu.
 - **Jak se našel:** Kontrola přečíslování [`precislovani.py`](../283-2021-stavebni-zakon/P1/precislovani.py), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ## Výsledky podle úrovní

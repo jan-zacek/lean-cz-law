@@ -50,7 +50,7 @@ Podle § 193 odst. 2 nenarušuje veřejné zájmy záměr vyhrazené stavby, o k
 - **Trvání:** od 1. 1. 2027, trvá (i ve znění od 1. 1. 2028)
 - **Dopad:** Podle doslovného znění odborník z vysoké školy nově nemusí složit zkoušku před odbornou komisí a musí mít osvědčení, které se po něm dřív nechtělo. Jde o podmínky pro oprávnění vydávat kolaudační a další rozhodnutí.
 - **Co s tím:** Pokud se podmínky měnit neměly, nahradit v § 277 odst. 2 slova „e) a f)“ slovy „f) a g)“. Pokud měly, napsat to do odstavce 2 výslovně.
-- **Co mluví proti:** Posun může být záměr: nové písmeno e) žádá osvědčení a to může u odborníka z vysoké školy zkoušku před komisí nahrazovat. Z textu novely to neplyne, důvodovou zprávu kontrola nečetla. Pro chybu mluví, že novela odstavec 2 vůbec neuvádí.
+- **Co mluví proti:** Kontrola ověřila jen text: novela písmena posunula a odstavec 2 nezměnila. Důvodovou zprávu nečetla, takže neví, zda se podmínky pro odborníka z vysoké školy měnit měly. Do jejího přečtení jde o podezření na opomenutí, ne o doloženou chybu.
 - **Jak se našel:** Kontrola [`P1/precislovani.py`](P1/precislovani.py), která hledá odkazy na přečíslovaná místa v ustanoveních, jejichž text se ve stejný den nezměnil. Odkaz má cíl, kontrola existence ho nevidí. Citáty jsou v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ### N6: Dvě poznámky pod čarou mají číslo 67
