@@ -1,6 +1,6 @@
 """Ověří otisky úředních textů a citáty, na kterých stojí nálezy. python -X utf8 zakony/citaty.py
 Nálezy jsou v zakony/<zákon>/P1/nalezy.csv, texty v zakony/<zákon>/P0/zdroje. Způsoby kontroly:
-obsahuje = fragment obsahuje citát, xhtml = totéž ve zdrojovém zápisu e-Sbírky, paragraf_je / paragraf_chybi = znění má, nebo nemá daný paragraf."""
+obsahuje = fragment obsahuje citát, neobsahuje = fragment citát nemá, xhtml = totéž ve zdrojovém zápisu e-Sbírky, paragraf_je / paragraf_chybi = znění má, nebo nemá daný paragraf."""
 import csv, hashlib, html, json, re
 from pathlib import Path
 Z=Path(__file__).resolve().parent; tab=lambda p: list(csv.DictReader(p.read_text('utf-8-sig').splitlines(),delimiter=';'))
@@ -27,6 +27,7 @@ for s in sorted(Z.glob('*/P1/nalezy.csv')):
     for r in tab(s):
         d,q,kde=text(r['soubor']),r['text'],f"{s.parts[-3]} {r['nalez']}: {r['soubor']} {r['fragment']}"
         if r['zpusob']=='obsahuje': ok=q in d[r['fragment']][0]
+        elif r['zpusob']=='neobsahuje': ok=q not in d[r['fragment']][0]
         elif r['zpusob']=='xhtml': ok=q in d[r['fragment']][1]
         elif r['zpusob'] in ('paragraf_je','paragraf_chybi'): ok=any(t==q for t,_ in d.values())==(r['zpusob']=='paragraf_je')
         else: raise SystemExit('Neznámý způsob '+r['zpusob'])

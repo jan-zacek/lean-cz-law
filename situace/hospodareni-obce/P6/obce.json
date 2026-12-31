@@ -1,0 +1,96 @@
+{
+ "stav_k": "2025-12-31",
+ "obce_nad_limitem": {
+  "2019": {
+   "nas_vypocet": [
+    549,
+    549
+   ],
+   "urad": 549
+  },
+  "2022": {
+   "nas_vypocet": [
+    585,
+    585
+   ],
+   "urad": 585
+  },
+  "2023": {
+   "nas_vypocet": [
+    546,
+    575
+   ],
+   "urad": 565
+  },
+  "2024": {
+   "nas_vypocet": [
+    527,
+    556
+   ],
+   "urad": 547
+  },
+  "2025": {
+   "nas_vypocet": [
+    557,
+    581
+   ],
+   "urad": 577
+  }
+ },
+ "obci_v_monitoringu_2025": 6247,
+ "obci_s_daty_2025": 6247,
+ "nesplnily": {
+  "2023": {
+   "urad": 8,
+   "podle_splatek": [
+    7,
+    7
+   ],
+   "podle_cisteho_snizeni": [
+    71,
+    71
+   ]
+  },
+  "2024": {
+   "urad": 11,
+   "podle_splatek": [
+    8,
+    14
+   ],
+   "podle_cisteho_snizeni": [
+    68,
+    75
+   ]
+  },
+  "2025": {
+   "urad": 16,
+   "podle_splatek": [
+    15,
+    26
+   ],
+   "podle_cisteho_snizeni": [
+    90,
+    100
+   ]
+  }
+ },
+ "splatky_stacily_ciste_snizeni_ne_2025": [
+  75,
+  82
+ ],
+ "propocet_pozastaveni_2025_mil_kc": 71,
+ "chybelo_mene_nez_1000_kc_2020_2025": 1,
+ "nesplneni_podle_cisteho_snizeni_2020_2025": 514,
+ "nove_nad_limitem_2020_2025": 901,
+ "z_toho_bez_rustu_dluhu": 51,
+ "z_toho_vypadl_nejsilnejsi_rok": 47,
+ "stale_nad_2019_2025": 109,
+ "z_toho_kazdy_rok_dost_snizily": 34,
+ "nad_limitem_2019": 548,
+ "z_toho_pod_limitem_2025": 398,
+ "bez_rustu_prijmu_by_zustalo_nad": 90,
+ "nad_limitem_2025_s_uctem_459": 581,
+ "z_toho_do_2000_obyvatel": 544,
+ "dvojic_let_v_modelu": 37484,
+ "neshod_modelu": 0
+}

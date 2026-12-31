@@ -1,0 +1,46 @@
+{
+ "cisloCastky": "51",
+ "datumCasVyhlaseni": "2016-04-29T00:00:00.000+02:00",
+ "datumUcinnostiOd": "2016-10-01",
+ "datumUcinnostiZneniOd": "2027-01-01",
+ "dokumentBaseId": 52575,
+ "druhPravnihoAktuKod": "SMISNOV",
+ "eli": "/eli/cz/sb/2016/134/2027-01-01",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "134/2016 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Zákon o zadávání veřejných zakázek",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "469/2024 Sb.",
+   "staleUrl": "/sb/2024/469"
+  },
+  {
+   "kodDokumentuSbirky": "215/2026 Sb.",
+   "staleUrl": "/sb/2026/215"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2016,
+ "sablonaHierarchieKod": "SABL_SMIS_NOVELA_ZAKON",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2016/134/2027-01-01",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "BUDOUCI",
+ "uplnaCitace": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+ "uplnaCitaceSNovelami": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek ve znění zákona č. 368/2016 Sb., zákona č. 147/2017 Sb., zákona č. 183/2017 Sb., zákona č. 287/2018 Sb., zákona č. 277/2019 Sb., nálezu Ústavního soudu, vyhlášeného pod č. 309/2019 Sb., zákona č. 527/2020 Sb., zákona č. 543/2020 Sb., zákona č. 174/2021 Sb., zákona č. 417/2021 Sb., zákona č. 240/2022 Sb., zákona č. 166/2023 Sb., zákona č. 412/2023 Sb., zákona č. 238/2024 Sb., zákona č. 469/2024 Sb., zákona č. 69/2025 Sb. a zákona č. 215/2026 Sb.",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Zákon č. 134/2016 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": true,
+ "zobrazitRegistrPravAPovinnosti": true,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}

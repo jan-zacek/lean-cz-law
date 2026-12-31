@@ -1,6 +1,6 @@
 ---
 name: dotazy-na-zakon
-description: Odpovídá na otázky ke znění předpisů uložených v tomto repozitáři (daň z nemovitých věcí, stavební zákon a jeho novela, správní řád, elektronické komunikace, sítě s velmi vysokou kapacitou, rozpočtová pravidla, rozpočtové určení daní, hlavní město Praha a další). Dohledá a ocituje přesné ustanovení, porovná znění, ukáže souvislosti a známé nedostatky, u daně z nemovitých věcí orientačně spočítá částku. Použij pro dotazy typu „co říká § 11a“, „kdy je daň splatná“, „co se mění od roku 2027“, „kolik zaplatím za byt 82 m² v Praze 4“, „proč mi formulář vychází jinak než zákon“, „kdy vznikne povolení uplynutím lhůty“. Nepoužívej pro úpravy modelu a přidávání zákonů, to popisuje AGENTS.md.
+description: Odpovídá na otázky ke znění předpisů uložených v tomto repozitáři (daň z nemovitých věcí, stavební zákon a jeho novela, správní řád, elektronické komunikace, sítě s velmi vysokou kapacitou, rozpočtová pravidla, rozpočtové určení daní, veřejné zakázky, hlavní město Praha a další). Dohledá a ocituje přesné ustanovení, porovná znění, ukáže souvislosti a známé nedostatky, u daně z nemovitých věcí orientačně spočítá částku. Použij pro dotazy typu „co říká § 11a“, „kdy je daň splatná“, „co se mění od roku 2027“, „kolik zaplatím za byt 82 m² v Praze 4“, „proč mi formulář vychází jinak než zákon“, „kdy vznikne povolení uplynutím lhůty“. Nepoužívej pro přidávání zákonů a prověřování nových znění, na to je skill novy-zakon. Úpravy modelu popisuje AGENTS.md.
 ---
 
 # Dotazy na zákon

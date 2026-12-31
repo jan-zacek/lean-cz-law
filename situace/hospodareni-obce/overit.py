@@ -52,4 +52,16 @@ ZAK={'243-2000-rozpoctove-urceni-dani':[kc(float(pz)),kc(float(po))]+['0'+str(fl
 for z,texty in ZAK.items():
     q=(root.parents[1]/'zakony'/z/'README.md').read_text('utf8').replace('\xa0',' '); r=next(r for r in odk if r[0].startswith('_'.join(z.split('-')[:2])+'_'))
     chybi+=[f'{z}: {x}' for x in [*texty,f'{r[1]} odkaz'] if x not in q]
+# P6: čísla o skutečných obcích v textech musí odpovídat souhrnům
+Q=json.loads((root/'P6/obce.json').read_text('utf8')); az=lambda x: f'{x[0]} až {x[1]}' if x[0]!=x[1] else str(x[0]); N=Q['nesplnily']; r25=N['2025']
+nespl=lambda y: f"{N[y]['urad']} | {az(N[y]['podle_splatek'])} | {az(N[y]['podle_cisteho_snizeni'])} |"
+nad=f"asi {Q['obce_nad_limitem']['2025']['urad']} obcí"; obe=f"u {az(Q['splatky_stacily_ciste_snizeni_ne_2025'])} obcí"
+trvani=[f"{Q['stale_nad_2019_2025']} obcí",f" {Q['z_toho_kazdy_rok_dost_snizily']} pokaždé snížilo",f"Z {Q['nad_limitem_2019']} obcí nad limitem",f"pod limitem {Q['z_toho_pod_limitem_2025']}",f"Z {Q['nove_nad_limitem_2020_2025']} nových překročení"]
+if Q['chybelo_mene_nez_1000_kc_2020_2025']!=1 or Q['neshod_modelu']: chybi.append('P6: jediný případ pod 1 000 Kč nebo shoda modelu')
+P6={'situace/hospodareni-obce/P6':[*(f"| {y} | {az(x['nas_vypocet'])} | {x['urad']} | "+(nespl(y) if y in N else '') for y,x in Q['obce_nad_limitem'].items()),*trvani,obe,f"{nad} z {f(Q['obci_v_monitoringu_2025'])}",f"v {Q['nesplneni_podle_cisteho_snizeni_2020_2025']} případech",
+  f"jich bylo {Q['z_toho_bez_rustu_dluhu']}, ve {Q['z_toho_vypadl_nejsilnejsi_rok']} z nich",f"by jich {Q['bez_rustu_prijmu_by_zustalo_nad']} z nich",f"Z {Q['nad_limitem_2025_s_uctem_459']} obcí nad limitem včetně účtu 459 jich má {Q['z_toho_do_2000_obyvatel']} ",f"{f(Q['dvojic_let_v_modelu'])} skutečných dvojic"],
+ 'situace/hospodareni-obce':[nad,f"nesplnilo {az(r25['podle_cisteho_snizeni'])} obcí, ministerstvo jich napočítalo {r25['urad']}"],
+ 'zakony/23-2017-rozpoctova-odpovednost':[*(f'| {y} | {nespl(y)}' for y in N),*trvani,obe,f"asi o {Q['propocet_pozastaveni_2025_mil_kc']} milionů Kč",f"nastalo {Q['z_toho_bez_rustu_dluhu']}"]}
+for z,texty in P6.items():
+    q=(root.parents[1]/z/'README.md').read_text('utf8').replace('\xa0',' '); chybi+=[f'{z}: {x}' for x in texty if x not in q]
 print(json.dumps(dict(vse_ok=not ruzne and not chybi,rozdilne_soubory=ruzne,v_readme_nesedi=chybi,**v),ensure_ascii=False)); sys.exit(bool(ruzne or chybi))

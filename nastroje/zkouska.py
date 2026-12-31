@@ -29,8 +29,9 @@ U=[(S,m,0,f'celkem {c:,} Kč'.replace(',',' ')) for m,c in zip(modelovi,lean)]+[
  (T,('seznam',),0,'338_1992_zneni_2027-01-01')]
 with ThreadPoolExecutor(4) as ex: v=list(ex.map(lambda u:bez(u[0],*u[1]),U))
 chyby=[(u[1],kod,o[-300:]) for u,(kod,o) in zip(U,v) if kod!=u[2] or u[3] not in o.replace('\xa0',' ')]
-a,b=[re.search(r'^---\n.*?\n---\n',(K/p/'skills/dotazy-na-zakon/SKILL.md').read_text('utf8').replace('\r\n','\n'),re.S)[0] for p in ('.agents','.claude')]
-if a!=b: chyby.append('hlavičky obou SKILL.md se liší')
+for sk in sorted(p.name for p in (K/'.agents/skills').iterdir()):
+    a,b=[re.search(r'^---\n.*?\n---\n',(K/p/'skills'/sk/'SKILL.md').read_text('utf8').replace('\r\n','\n'),re.S)[0] for p in ('.agents','.claude')]
+    if a!=b: chyby.append(f'hlavičky obou SKILL.md se liší: {sk}')
 # odvozené místo v textu proti úřednímu označení e-Sbírky
 st,n=K/'zakony/283-2021-stavebni-zakon',lambda t: re.sub(r'\W+','',t); mist=0
 for datum,cast in (('2027-01-01','283_2021_stavebni_zakon_2027'),('2026-12-01','283_2021_stavebni_zakon_2026')):

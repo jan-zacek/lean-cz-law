@@ -15,9 +15,12 @@ Repozitář přepisuje české zákony do Leanu 4 a prověřuje je od úředníh
 | Výpočetní model v Leanu | `zakony/<zákon>/jadro/` |
 | Postup přes víc zákonů najednou | `situace/<situace>/README.md` |
 | Citáty k nálezům v odkazech | `zakony/<zákon>/P1/nalezy.csv`, ověřuje je `zakony/citaty.py` |
+| Jednotná podoba nálezu | oddíl Karta nálezu níže, hlídá ji `zakony/karty.py` |
 | Co model nepočítá | `zakony/<zákon>/P2/pokryti.csv` |
 | Jak metodu chápat a kde má hranice | [`docs/proc-lean-v-legislative.md`](docs/proc-lean-v-legislative.md) |
 | Odpověď na otázku ke znění zákona | skill [`dotazy-na-zakon`](.agents/skills/dotazy-na-zakon/SKILL.md) |
+| Postup pro další zákon nebo nové znění, krok za krokem | skill [`novy-zakon`](.agents/skills/novy-zakon/SKILL.md) |
+| Stažení znění z e-Sbírky do archivu | `nastroje/stahni.py` |
 | Hledání, citace a souvislosti v archivu | `nastroje/zakon.py`, jeho zkouška je `nastroje/zkouska.py` |
 | Podobné projekty | [`docs/prehled-projektu.md`](docs/prehled-projektu.md) |
 
@@ -44,7 +47,7 @@ Vzorem je [`zakony/338-1992-dan-z-nemovitych-veci`](zakony/338-1992-dan-z-nemovi
 
 ### Zákon bez vlastního modelu
 
-Zákon, u kterého se prověřují jen odkazy nebo který je podkladem pro životní situaci, má pouze `README.md`, `P0/` a podle potřeby `P1/nalezy.csv`. Skripty `overit.py` a `P5/prehledy.py` nepotřebuje. Otisky a citáty všech zákonů kontroluje společný `zakony/citaty.py`.
+Zákon, u kterého se prověřují jen odkazy nebo který je podkladem pro životní situaci, má pouze `README.md`, `P0/` a podle potřeby `P1/nalezy.csv`. Skripty `overit.py` a `P5/prehledy.py` nepotřebuje. Když je má, volají se stejně jako u zákona s modelem; vzorem je [`zakony/283-2021-stavebni-zakon`](zakony/283-2021-stavebni-zakon/). Otisky a citáty všech zákonů kontroluje společný `zakony/citaty.py`.
 
 ### Životní situace
 
@@ -54,7 +57,7 @@ Složka `situace/<situace>/` skládá víc zákonů do jednoho postupu. Úředn�
 
 1. **Hotové jádro neměňte.** `overit.py` hlídá jeho otisk SHA-256. Chybu modelu popište jako nález a doložte testem nebo větou. Opravu jádra dělejte jen na výslovný pokyn a s ní změňte i otisk.
 2. **Žádné `sorry`, `admit`, `native_decide` ani vlastní axiomy.**
-3. **Nález bez zdroje není nález.** Uveďte ustanovení, znění, přesný citát a konkrétní vstup s částkou. Citáty ověřuje skript, ne paměť modelu.
+3. **Nález bez zdroje není nález.** Uveďte ustanovení, znění, přesný citát a konkrétní vstup s částkou. Citáty ověřuje skript, ne paměť modelu. Každý nález má jednotnou kartu, viz oddíl Karta nálezu.
 4. **Rozlišujte tři věci:** chybu v předpisu, chybu v modelu a skok, který ze zákona opravdu plyne.
 5. **Kontrolní výpočet pište z textu předpisu, ne z kódu jádra.** Když ho po neshodě upravíte podle jádra, napište to do mezí.
 6. **Čísla do README neopisujte.** Zprávu i přehledy skládají skripty v `P5`. Upravte skript a spusťte ho. Pokud je hodnocení psané ručně, musí jeho čísla hlídat skript.
@@ -66,6 +69,35 @@ Složka `situace/<situace>/` skládá víc zákonů do jednoho postupu. Úředn�
 
 Texty pište česky a srozumitelně i pro čtenáře, který neprogramuje. Nejdřív problém a jeho dopad, potom postup.
 
+## Karta nálezu
+
+Každý nález v README zákona je oddíl `### N<číslo>: <co je špatně, jednou větou>`. Pod nadpisem je popis s přesným citátem, případně tabulka s příkladem, a potom karta se sedmi poli v tomto pořadí:
+
+```markdown
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 193 odst. 2 a zrušený § 91, znění od 1. 1. 2027
+- **Trvání:** od 1. 1. 2027, trvá
+- **Dopad:** Není určeno, které náklady má stavebník převzít.
+- **Co s tím:** Nahradit odkaz výčtem nákladů.
+- **Co mluví proti:** Odkaz může být míněn na § 91 v dřívějším znění. Text to neříká.
+- **Jak se našel:** Vlastní čtení textu v `P1/odkazy.py`, citáty v `P1/nalezy.csv`.
+```
+
+| Pole | Co do něj patří |
+|---|---|
+| Úroveň | Na které úrovni nález vznikl: P1 odkazy a rozpory zdrojů, P2 význam a výpočet, P3 proces a lhůty, P4 důkaz, P6 dopady na datech. Víc úrovní zapište „P2 a P4“. |
+| Ustanovení a znění | Přesné místo a datum znění, ve kterém bylo ověřeno. U srovnání i druhý předpis. |
+| Trvání | Od kdy do kdy. Nález, který platí dál, má v poli slovo „trvá“. Když začátek neznáte, napište „zjištěno ve znění od …, trvá“. |
+| Dopad | Koho se týká a jak, u výpočtu s částkou. I „žádný, cíl je zřejmý“ je odpověď. |
+| Jak často | Volitelné, mezi poli Dopad a Co s tím. Kolikrát se případ vyskytl ve veřejných datech, se zdrojem a obdobím. Jen když se to opravdu počítalo. |
+| Co s tím | Změna textu předpisu nebo postup, bez adresáta. U nálezu, který skončil, „zpětně nic“ a co má vědět ten, kdo řeší věc z té doby. |
+| Co mluví proti | Nejsilnější námitka proti nálezu a co kontrola neověřila. Povinné u nálezu, který trvá. |
+| Jak se našel | Která kontrola nález našla a kde jsou citáty. |
+
+Jiná pole karta nemá. Příčina, historie a příklady patří do popisu nad kartou. Pozorování (O1, O2, …) kartu nemají, jsou to místa, která vadou být nemusejí.
+
+Karty hlídá `zakony/karty.py`: pořadí a úplnost polí, tvar úrovně, námitku u trvajících nálezů a citát ke každému nálezu. U README, které skládá skript, upravte kartu ve skriptu.
+
 ## Jak spustit kontroly
 
 Potřebujete [elan](https://github.com/leanprover/elan) (verzi Leanu si vezme z `lean-toolchain`) a Python 3.12. Kontrola citátů potřebuje i knihovnu PyMuPDF.
@@ -73,6 +105,7 @@ Potřebujete [elan](https://github.com/leanprover/elan) (verzi Leanu si vezme z 
 ```bash
 lake build --wfail
 python -X utf8 zakony/citaty.py
+python -X utf8 zakony/karty.py
 python -X utf8 nastroje/zkouska.py
 python -X utf8 zakony/<zákon>/P1/nalezy.py
 python -X utf8 zakony/<zákon>/overit.py "$(elan which lean)" <prázdná složka>
@@ -84,6 +117,8 @@ Na konci musí být v `overeni.json` hodnota `"vse_ok": true`. Seznam `preskocen
 Totéž dělá po každém nahrání [`lean.yml`](.github/workflows/lean.yml) pro všechny složky v `zakony/` a `situace/`, které tyto skripty mají. Navíc hlídá, že uložená README odpovídají výsledkům.
 
 ## Jak přidat další zákon
+
+Pracovní postup s příkazy a známými pastmi je ve skillu [`novy-zakon`](.agents/skills/novy-zakon/SKILL.md). Tady je závazný přehled úrovní.
 
 Úrovně jdou po sobě a každá má podmínku, kdy je hotová. Můžete skončit dřív, stav potom uveďte v hlavním README.
 
@@ -107,7 +142,7 @@ Text po částech vrací adresa podle čísla předpisu a data znění, napřík
 https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F1992%2F338%2F2027-01-01/fragmenty?cisloStranky=0
 ```
 
-Bez `/fragmenty` vrátí údaje o předpisu. Delší předpisy mají víc stránek, projděte je všechny. Ověřte, že text odpovídá požadovanému datu: e-Sbírka 29. 12. 2026 u jedné vyhlášky vydávala pod novým datem starou přílohu.
+Bez `/fragmenty` vrátí údaje o předpisu. Delší předpisy mají víc stránek, projděte je všechny. Obojí udělá `nastroje/stahni.py`, který navíc ověří datum znění, upozorní na novější znění a vypíše řádky do manifestu. Ověřte, že text odpovídá požadovanému datu: e-Sbírka 29. 12. 2026 u jedné vyhlášky vydávala pod novým datem starou přílohu.
 
 ### Zapojení do repozitáře
 
@@ -125,6 +160,8 @@ Bez `/fragmenty` vrátí údaje o předpisu. Delší předpisy mají víc strán
 | Soubor ze vzorového zákona | Co upravit |
 |---|---|
 | `P1/odkazy.py` | cestu ke zdroji, cesty k modelu, vynechaná písmena v označení |
+| `P1/odkazy.py` ze stavebního zákona (zákon bez modelu) | skript běží beze změny, číslo předpisu čte z názvu složky; znění vyjmenujte v `P1/zneni.txt` a závěry pište do `P1/posouzeni.csv`. Na jiném zákoně označí i zvláštnosti, které je potřeba posoudit nebo ve skriptu ošetřit |
+| `P1/novela.py`, `P1/precislovani.py` ze stavebního zákona | cestu k novele, článek s body, čtení článku o účinnosti a seznam znění |
 | `P4/over.py` | názvy souborů jádra a jméno první věty mezi protipříklady |
 | `P3/proces.py` | tabulku přechodů |
 | `overit.py` | otisk jádra a seznam kontrol; část, která pouští původní `verify.py`, patří jen ke vzorovému zákonu |
@@ -137,7 +174,7 @@ Výpočty v `P2` a model v `jadro/` nepřebírejte, patří k jednomu zákonu.
 - [ ] `lake build --wfail` prošel.
 - [ ] `overit.py` skončil s `"vse_ok": true` a `"nevysvetlene": []`.
 - [ ] README jsou znovu složená a odkazy v nich vedou na existující soubory.
-- [ ] Každý nový nález má citát, dopad a návrh řešení.
+- [ ] Každý nový nález má citát a úplnou kartu, `zakony/karty.py` prošel.
 - [ ] Popisek commitu je obecný a říká, co se změnilo.
 
 Repozitář je veřejný. Nahrání, zveřejnění a podání úřadům schvaluje člověk.

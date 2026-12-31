@@ -14,17 +14,19 @@ Repozitář má dvě části. [`zakony/`](zakony/) hodnotí jednotlivé předpis
 |---|---|---|---|
 | [Daň z nemovitých věcí](zakony/338-1992-dan-z-nemovitych-veci/) | od 1. 1. 2027 | P0 až P5 hotové, P6 návrh | Vzor přiznání pro rok 2027 stále započítává arkýře do zastavěné plochy, stavební zákon už ne |
 | [Sítě s velmi vysokou kapacitou](zakony/218-2026-site-s-velmi-vysokou-kapacitou/), č. 218/2026 Sb. | od 3. 12. 2026 | P0 až P4 hotové | Lhůta k přezkumu povolení může skončit dřív než lhůta pro podnět |
-| [Stavební zákon](zakony/283-2021-stavebni-zakon/), č. 283/2021 Sb. | od 1. 12. 2026 a od 1. 1. 2027 | P1 celý zákon, P2 až P4 část | Prosincové znění odkazuje na paragraf, který ještě neplatí, a na jiný už zrušený |
-| [Novela stavebního zákona](zakony/215-2026-novela-stavebniho-zakona/), č. 215/2026 Sb. | vyhlášené a od 1. 1. 2027 | P1 část | Dělená účinnost rozpojila čtyři dvojice souvisejících změn |
+| [Stavební zákon](zakony/283-2021-stavebni-zakon/), č. 283/2021 Sb. | od 1. 12. 2026, od 1. 1. 2027 a od 1. 1. 2028 | P0 a P1 celý zákon, P2 a P3 soupis, porovnání a P4 jen část | Nový § 193 odst. 2 odkazuje na § 91, který tatáž novela zrušila; výjimka v § 277 odst. 2 míří po přečíslování na jiné podmínky; v úplném znění § 230 odst. 2 chybějí slova z novely |
+| [Novela stavebního zákona](zakony/215-2026-novela-stavebniho-zakona/), č. 215/2026 Sb. | vyhlášené a od 1. 1. 2027 | P1 čl. I a část | Dělená účinnost rozpojila šest dvojic souvisejících změn, jeden bod odkazuje na paragraf, který jiný bod ruší, jedno přečíslování zůstalo bez opravy odkazu |
 | [Strategicky významná infrastruktura](zakony/416-2009-strategicky-vyznamna-infrastruktura/), č. 416/2009 Sb. | od 1. 12. 2026 | P1, část P2 | § 2n má v prosinci 2026 dva odstavce 4 |
 | [Elektronické komunikace](zakony/127-2005-elektronicke-komunikace/), č. 127/2005 Sb. | od 3. 12. 2026 | P1 | Přestupek trestá porušení povinnosti, která byla zrušena |
 | [Správní řád](zakony/500-2004-spravni-rad/), č. 500/2004 Sb. | od 1. 7. 2025 | P1 | Jeden odkaz na neexistující odstavec, bez dopadu |
-| [Rozpočtová odpovědnost](zakony/23-2017-rozpoctova-odpovednost/), č. 23/2017 Sb. | od 29. 8. 2026 | P1, § 17 i P2 a P4 | Obec může překročit dluhový limit bez nového dluhu a povinné tempo splácení ji pod něj nevrátí |
-| [Rozpočtové určení daní](zakony/243-2000-rozpoctove-urceni-dani/), č. 243/2000 Sb. | od 29. 8. 2026 | P1, část P2 a P4 | Kdo v povinné splátce chybuje o korunu, tomu se pozastaví převod daní ve výši plných 5 % překročení |
+| [Rozpočtová odpovědnost](zakony/23-2017-rozpoctova-odpovednost/), č. 23/2017 Sb. | od 29. 8. 2026 | P1, § 17 i P2, P4 a P6 | Zákon chce, aby obec nad limitem dluh snížila, ministerstvo podle všeho posuzuje zaplacené splátky |
+| [Rozpočtové určení daní](zakony/243-2000-rozpoctove-urceni-dani/), č. 243/2000 Sb. | od 29. 8. 2026 | P1, část P2 a P4 | Komu ke splnění dluhového pravidla chybí koruna, tomu se má pozastavit převod daní ve výši plných 5 % překročení |
 | [Rozpočtová pravidla](zakony/218-2000-rozpoctova-pravidla/), č. 218/2000 Sb. | od 1. 1. 2027 | P1 | Není jasné, z čeho se v provizoriu počítá překročení výdajů o 10 % |
+| [Zadávání veřejných zakázek](zakony/134-2016-zadavani-verejnych-zakazek/), č. 134/2016 Sb. | od 1. 1. 2027 | P1 celý zákon, P2 a P4 část | Strop 30 % na vícepráce omezuje cenu, ne rozsah výměny |
+| [Finanční limity pro veřejné zakázky](zakony/172-2016-financni-limity-verejnych-zakazek/), č. 172/2016 Sb. | od 1. 1. 2026 | P1, P2 | Sociální služby v oblasti obrany mají podle textu dva limity |
 | [Hlavní město Praha](zakony/131-2000-hlavni-mesto-praha/), č. 131/2000 Sb. | od 1. 1. 2027 | P1, část P2 a P4 | § 119 odkazuje na § 29 a 30, které zákon nemá; rada městské části se sudým počtem členů se s polovinou členů nemusí usnést (závisí na výkladu) |
 
-Jako podklad jsou uložené i [nařízení o gigabitové infrastruktuře](zakony/eu-2024-1309-gigabitova-infrastruktura/), [zeměměřictví](zakony/200-1994-zememerictvi/), [doprovodný zákon č. 219/2026 Sb.](zakony/219-2026-doprovodny-zakon-k-218-2026/), [koordinace staveb infrastruktury](zakony/194-2017-koordinace-staveb-infrastruktury/), [státní svátky](zakony/245-2000-statni-svatky/), [územní rozpočty](zakony/250-2000-uzemni-rozpocty/), [jednací řád Sněmovny](zakony/90-1995-jednaci-rad-snemovny/), [novela zákonů o veřejných rozpočtech](zakony/155-2026-novela-verejnych-rozpoctu/) a [pravidla EU pro lhůty](zakony/eu-1182-1971-lhuty-a-terminy/).
+Jako podklad jsou uložené i [novela zákona o veřejných zakázkách č. 166/2023 Sb.](zakony/166-2023-novela-zadavani-verejnych-zakazek/), čtyři vyhlášky k veřejným zakázkám ([formuláře](zakony/345-2023-uverejnovani-formularu-zakazek/), [stavební dokumentace](zakony/169-2016-dokumentace-stavebnich-praci/), [náklady řízení](zakony/170-2016-naklady-rizeni-o-prezkoumani/), [elektronické nástroje](zakony/260-2016-elektronicke-nastroje-zakazek/)), [nařízení o gigabitové infrastruktuře](zakony/eu-2024-1309-gigabitova-infrastruktura/), [zeměměřictví](zakony/200-1994-zememerictvi/), [doprovodný zákon č. 219/2026 Sb.](zakony/219-2026-doprovodny-zakon-k-218-2026/), [koordinace staveb infrastruktury](zakony/194-2017-koordinace-staveb-infrastruktury/), [státní svátky](zakony/245-2000-statni-svatky/), [územní rozpočty](zakony/250-2000-uzemni-rozpocty/), [jednací řád Sněmovny](zakony/90-1995-jednaci-rad-snemovny/), [novela zákonů o veřejných rozpočtech](zakony/155-2026-novela-verejnych-rozpoctu/) a [pravidla EU pro lhůty](zakony/eu-1182-1971-lhuty-a-terminy/).
 
 Všechny nálezy, počty kontrol a omezení jsou v README každého zákona. U daně z nemovitých věcí mají složky P0 až P6 i vlastní přehled problémů a výsledků.
 
@@ -33,7 +35,8 @@ Všechny nálezy, počty kontrol a omezení jsou v README každého zákona. U d
 | Situace | Stav |
 |---|---|
 | [Výstavba sítě s velmi vysokou kapacitou](situace/vystavba-vhcn/) | P1 až P4 hotové, spojuje dvanáct předpisů |
-| [Hospodaření obce](situace/hospodareni-obce/) | dluhové pravidlo a rozdělení daní, P1, P2 a P4 hotové |
+| [Hospodaření obce](situace/hospodareni-obce/) | dluhové pravidlo a rozdělení daní, P1, P2, P4 a P6 hotové |
+| [Zadání veřejné zakázky](situace/zadani-verejne-zakazky/) | režim podle hodnoty a změny smlouvy, P1, P2 a P4 hotové |
 | [Osobní daně](situace/osobni-dane/) | hotová jen daň z nemovitých věcí |
 | [Podnikání](situace/podnikani/) | záměr |
 

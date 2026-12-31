@@ -27,6 +27,7 @@ jobs:
           pip install pymupdf==1.26.6
           for f in zakony/*/P1/nalezy.py; do python -X utf8 "$f"; done
           python -X utf8 zakony/citaty.py
+          python -X utf8 zakony/karty.py
       - name: Nástroje pro dotazy
         run: python -X utf8 nastroje/zkouska.py
       - name: Porovnávací kontroly

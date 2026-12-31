@@ -1,0 +1,42 @@
+{
+ "cisloCastky": "124",
+ "datumCasVyhlaseni": "2021-07-29T00:00:00.000+02:00",
+ "datumUcinnostiOd": "2024-01-01",
+ "datumUcinnostiZneniOd": "2028-01-01",
+ "dokumentBaseId": 57441,
+ "druhPravnihoAktuKod": "NOPRAKT",
+ "eli": "/eli/cz/sb/2021/283/2028-01-01",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "283/2021 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Zákon stavební zákon",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "215/2026 Sb.",
+   "staleUrl": "/sb/2026/215"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2021,
+ "sablonaHierarchieKod": "SABL_NOVY_PA_ZAKON",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2021/283/2028-01-01",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "BUDOUCI",
+ "uplnaCitace": "Zákon č. 283/2021 Sb., stavební zákon",
+ "uplnaCitaceSNovelami": "Zákon č. 283/2021 Sb., stavební zákon ve znění zákona č. 195/2022 Sb., zákona č. 152/2023 Sb., zákona č. 465/2023 Sb., zákona č. 126/2024 Sb., zákona č. 183/2024 Sb., zákona č. 437/2024 Sb., zákona č. 23/2025 Sb., zákona č. 39/2025 Sb., zákona č. 87/2025 Sb., zákona č. 223/2025 Sb., zákona č. 249/2025 Sb., zákona č. 330/2025 Sb., zákona č. 91/2026 Sb. a zákona č. 215/2026 Sb.",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Zákon č. 283/2021 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": false,
+ "zobrazitRegistrPravAPovinnosti": true,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}
