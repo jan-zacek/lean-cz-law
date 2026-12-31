@@ -1,0 +1,28 @@
+{
+ "radku": 24,
+ "zavery": {
+  "nález": 4,
+  "pozorování": 3,
+  "shoda": 17
+ },
+ "koeficient_pripadu": 20072,
+ "koeficient_rozdilu": 0,
+ "neurceno": 2,
+ "s_plnenim_pred_registraci": 5072,
+ "z_toho_na_vykladu_zalezi": 2289,
+ "roku": 2000,
+ "priklad": {
+  "pred_registraci": 1900000,
+  "zdanitelna": 1000000,
+  "osvobozena": 100000,
+  "kraceny": 100000,
+  "koef_vzor": 91,
+  "koef_se_zapoctenim": 34,
+  "odpocet_vzor": 91000,
+  "odpocet_se_zapoctenim": 34000
+ },
+ "oprava_porizeni": {
+  "vzor": 67,
+  "zakon": 60
+ }
+}

@@ -1,7 +1,7 @@
 <!-- Tento soubor skládá P5/prehledy.py z výsledků kontrol. Ruční úpravy by se ztratily, měňte skript. -->
 # P2 Význam: co se v zákoně dá počítat a co je porovnané
 
-**Porovnané je aspoň zčásti 13 z 358 ustanovení.** K výpočtu a významu patří N2.
+**Porovnané je aspoň zčásti 13 z 358 ustanovení.** K výpočtu a významu patří N2, N5, N6, N8.
 
 ## Vlastní model
 
@@ -38,7 +38,7 @@ Celkem 6 850 porovnaných případů, rozdílů 0. Případy jsou na hranicích
 - „Porovnáno“ se týká jen uvedených odstavců, ne celého paragrafu.
 - Kontrolní výpočet a model psal tentýž autor nad stejným textem. Společný omyl ve výkladu proto porovnání neodhalí.
 - Hledání podle slov přehlédne mez zapsanou slovy a započítá číslo, které mezí není. „Posuzuje člověk“ znamená jen to, že skript lhůtu ani číslo nenašel.
-- Model se neporovnával s úředním formulářem.
+- S úředními vzory porovnává zákon [`formulare.py`](formulare.py), výsledek po řádcích je v [`formulare.csv`](formulare.csv). Koeficient na řádku 53 se zkoušel v 20 072 případech, rozdílů 0. Závěr ke každému řádku psal jazykový model, skript ověřuje jen citáty a výpočet.
 - Do modelu vstupuje obrat, sazba i součty plnění jako hotová čísla. Co do nich patří, posuzuje člověk.
 
 ---

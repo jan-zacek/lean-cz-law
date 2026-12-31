@@ -1,0 +1,42 @@
+{
+ "cisloCastky": "387",
+ "datumCasVyhlaseni": "2025-10-09T13:10:27.976+02:00",
+ "datumUcinnostiOd": "2026-01-01",
+ "datumUcinnostiZneniOd": "2027-01-01",
+ "dokumentBaseId": 2057135,
+ "druhPravnihoAktuKod": "SMISNOV",
+ "eli": "/eli/cz/sb/2025/387/2027-01-01",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "387/2025 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Vyhláška o formulářových podáních pro daň z přidané hodnoty",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "254/2026 Sb.",
+   "staleUrl": "/sb/2026/254"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2025,
+ "sablonaHierarchieKod": "SABL_SMIS_NOVELA_VYHLASKA",
+ "sadaDokumentuKod": "sb9",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2025/387/2027-01-01",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "BUDOUCI",
+ "uplnaCitace": "Vyhláška č. 387/2025 Sb., o formulářových podáních pro daň z přidané hodnoty",
+ "uplnaCitaceSNovelami": "Vyhláška č. 387/2025 Sb., o formulářových podáních pro daň z přidané hodnoty",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Vyhláška č. 387/2025 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": false,
+ "zobrazitRegistrPravAPovinnosti": false,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}
