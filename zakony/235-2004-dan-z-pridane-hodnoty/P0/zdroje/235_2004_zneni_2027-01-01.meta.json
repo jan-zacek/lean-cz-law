@@ -1,0 +1,46 @@
+{
+ "cisloCastky": "78",
+ "datumCasVyhlaseni": "2004-04-23T00:00:00.000+02:00",
+ "datumUcinnostiOd": "2004-05-01",
+ "datumUcinnostiZneniOd": "2027-01-01",
+ "dokumentBaseId": 40831,
+ "druhPravnihoAktuKod": "NOPRAKT",
+ "eli": "/eli/cz/sb/2004/235/2027-01-01",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "235/2004 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Zákon o dani z přidané hodnoty",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "180/2026 Sb.",
+   "staleUrl": "/sb/2026/180"
+  },
+  {
+   "kodDokumentuSbirky": "215/2026 Sb.",
+   "staleUrl": "/sb/2026/215"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2004,
+ "sablonaHierarchieKod": "SABL_NOVY_PA_ZAKON",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2004/235/2027-01-01",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "BUDOUCI",
+ "uplnaCitace": "Zákon č. 235/2004 Sb., o dani z přidané hodnoty",
+ "uplnaCitaceSNovelami": "Zákon č. 235/2004 Sb., o dani z přidané hodnoty ve znění zákona č. 635/2004 Sb., zákona č. 669/2004 Sb., zákona č. 124/2005 Sb., zákona č. 215/2005 Sb., zákona č. 217/2005 Sb., zákona č. 377/2005 Sb., zákona č. 441/2005 Sb., zákona č. 545/2005 Sb., zákona č. 109/2006 Sb., zákona č. 230/2006 Sb., zákona č. 319/2006 Sb., zákona č. 172/2007 Sb., zákona č. 261/2007 Sb., zákona č. 270/2007 Sb., zákona č. 296/2007 Sb., zákona č. 124/2008 Sb., zákona č. 126/2008 Sb., zákona č. 302/2008 Sb., zákona č. 87/2009 Sb., zákona č. 281/2009 Sb., zákona č. 362/2009 Sb., zákona č. 489/2009 Sb., zákona č. 120/2010 Sb., zákona č. 199/2010 Sb., zákona č. 47/2011 Sb., zákona č. 370/2011 Sb., zákona č. 375/2011 Sb., zákona č. 457/2011 Sb., zákona č. 18/2012 Sb., zákona č. 167/2012 Sb., zákona č. 333/2012 Sb., zákona č. 500/2012 Sb., zákona č. 502/2012 Sb., zákona č. 241/2013 Sb., zákonného opatření senátu č. 344/2013 Sb., zákona č. 196/2014 Sb., zákona č. 262/2014 Sb., zákona č. 360/2014 Sb., zákona č. 377/2015 Sb., zákona č. 113/2016 Sb., zákona č. 188/2016 Sb., zákona č. 243/2016 Sb., zákona č. 298/2016 Sb., zákona č. 33/2017 Sb., nálezu Ústavního soudu, vyhlášeného pod č. 40/2017 Sb., zákona č. 170/2017 Sb., zákona č. 225/2017 Sb., zákona č. 371/2017 Sb., zákona č. 283/2018 Sb., zákona č. 6/2019 Sb., zákona č. 80/2019 Sb., zákona č. 256/2019 Sb., zákona č. 283/2020 Sb., zákona č. 299/2020 Sb., zákona č. 343/2020 Sb., zákona č. 527/2020 Sb., zákona č. 609/2020 Sb., zákona č. 284/2021 Sb., zákona č. 355/2021 Sb., zákona č. 363/2021 Sb., zákona č. 371/2021 Sb., zákona č. 93/2022 Sb., zákona č. 366/2022 Sb., zákona č. 432/2022 Sb., zákona č. 251/2023 Sb., zákona č. 285/2023 Sb., zákona č. 349/2023 Sb., zákona č. 417/2023 Sb., zákona č. 469/2023 Sb., zákona č. 461/2024 Sb., zákona č. 126/2025 Sb., zákona č. 180/2026 Sb. a zákona č. 215/2026 Sb.",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Zákon č. 235/2004 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": true,
+ "zobrazitRegistrPravAPovinnosti": true,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}

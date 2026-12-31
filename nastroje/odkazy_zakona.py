@@ -77,7 +77,7 @@ def poznamky(z):
             if not m[0].startswith('<a') and re.search(r'(?:m|km|cm)\s*$',holy(f['xhtml'][:m.start()])): continue   # m2), ne poznámka
             uzito[m[1]]+=1
             if m[1] not in je: v.append((z.datum,'značka bez poznámky',nazev(f['misto']),m[1]))
-    for c in sorted(je-set(uzito),key=lambda c:int(re.match(r'\d+',c)[0])): v.append((z.datum,'poznámka bez značky v textu','poznámka pod čarou č. '+c,z.mista['ppc_'+c]['text'][:120]))
+    for c in sorted(je-set(uzito),key=lambda c:(int(re.match(r'\d+',c)[0]),c)): v.append((z.datum,'poznámka bez značky v textu','poznámka pod čarou č. '+c,z.mista['ppc_'+c]['text'][:120]))
     return v,len(je),sum(uzito.values())
 
 def kotvy_esbirky(z):

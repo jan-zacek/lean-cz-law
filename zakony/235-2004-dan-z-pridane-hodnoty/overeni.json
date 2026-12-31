@@ -1,0 +1,50 @@
+{
+ "vse_ok": true,
+ "chyby": [],
+ "lisi_se_od_ulozenych": [],
+ "nevysvetlene": [],
+ "preskoceno": [],
+ "vet": 11,
+ "porovnano": {
+  "B": 72,
+  "D": 412,
+  "H": 16,
+  "J": 500,
+  "K": 874,
+  "N": 816,
+  "O": 2121,
+  "P": 400,
+  "R": 316,
+  "U": 412,
+  "Z": 911
+ },
+ "porovnanych_radku": 6850,
+ "rozdilu": 0,
+ "cisla": {
+  "umrti_20_3": [
+   "20. 6. 2027",
+   "25. 4. 2027"
+  ],
+  "umrti_10_1": [
+   "10. 4. 2027",
+   "25. 4. 2027"
+  ],
+  "nejvetsi_rozdil": 24,
+  "dnu_b_delsi": 96,
+  "dnu_b_kratsi": 265,
+  "lhuta_94": "15. 2. 2027"
+ },
+ "proces": {
+  "procesu": 3,
+  "stavu": 30,
+  "prechodu": 39,
+  "citatu": 56,
+  "lhut": 16,
+  "pruchodu": 32
+ },
+ "posouzeno": {
+  "nález": 2,
+  "pozorování": 26,
+  "v pořádku": 2
+ }
+}

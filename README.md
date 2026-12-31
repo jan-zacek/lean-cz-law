@@ -13,6 +13,7 @@ Repozitář má dvě části. [`zakony/`](zakony/) hodnotí jednotlivé předpis
 | Zákon | Znění | Stav | Hlavní nález |
 |---|---|---|---|
 | [Daň z nemovitých věcí](zakony/338-1992-dan-z-nemovitych-veci/) | od 1. 1. 2027 | P0 až P5 hotové, P6 návrh | Vzor přiznání pro rok 2027 stále započítává arkýře do zastavěné plochy, stavební zákon už ne |
+| [Daň z přidané hodnoty](zakony/235-2004-dan-z-pridane-hodnoty/), č. 235/2004 Sb. | od 1. 1. 2026 a od 1. 1. 2027 | P0 až P5 hotové, model bez porovnání s formulářem | Koeficient pro krácení odpočtu není určen při záporném čitateli a nulovém jmenovateli; podmínka lhůty u přiznání za zemřelého je splněná vždy; odkaz na neexistující písmeno v § 106 |
 | [Sítě s velmi vysokou kapacitou](zakony/218-2026-site-s-velmi-vysokou-kapacitou/), č. 218/2026 Sb. | od 3. 12. 2026 | P0 až P5 hotové, model v situaci výstavba sítě | Lhůta k přezkumu povolení může skončit dřív než lhůta pro podnět |
 | [Stavební zákon](zakony/283-2021-stavebni-zakon/), č. 283/2021 Sb. | od 1. 12. 2026, od 1. 1. 2027 a od 1. 1. 2028 | P0 až P5 hotové, model druhu stavby a lhůt | Nový § 193 odst. 2 odkazuje na § 91, který tatáž novela zrušila; výjimka v § 277 odst. 2 míří po přečíslování na jiné podmínky; v úplném znění § 230 odst. 2 chybějí slova z novely |
 | [Novela stavebního zákona](zakony/215-2026-novela-stavebniho-zakona/), č. 215/2026 Sb. | vyhlášené a od 1. 1. 2027 | P1 čl. I a část | Dělená účinnost rozpojila šest dvojic souvisejících změn, jeden bod odkazuje na paragraf, který jiný bod ruší, jedno přečíslování zůstalo bez opravy odkazu |

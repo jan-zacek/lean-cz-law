@@ -3,7 +3,8 @@ version = "0.1.0"
 defaultTargets = ["CzechPropertyTax", "Audit", "Overeni", "VystavbaVhcn", "HospodareniObce", "VerejneZakazky", "HlavniMestoPraha", "VetyPraha",
   "Zakon127", "Vety127", "Zakon134", "Vety134",
   "Zakon200", "Vety200", "Zakon218", "Vety218",
-  "Zakon23", "Vety23", "Zakon245", "Vety245",
+  "Zakon23", "Vety23", "Zakon235", "Vety235",
+  "Zakon245", "Vety245",
   "Zakon250", "Vety250", "Zakon283", "Vety283",
   "Zakon416", "Vety416", "Zakon500", "Vety500",
   "Zakon90", "Vety90"]
@@ -70,6 +71,14 @@ srcDir = "zakony/23-2017-rozpoctova-odpovednost/jadro"
 [[lean_lib]]
 name = "Vety23"
 srcDir = "zakony/23-2017-rozpoctova-odpovednost/P4"
+
+[[lean_lib]]
+name = "Zakon235"
+srcDir = "zakony/235-2004-dan-z-pridane-hodnoty/jadro"
+
+[[lean_lib]]
+name = "Vety235"
+srcDir = "zakony/235-2004-dan-z-pridane-hodnoty/P4"
 
 [[lean_lib]]
 name = "Zakon245"

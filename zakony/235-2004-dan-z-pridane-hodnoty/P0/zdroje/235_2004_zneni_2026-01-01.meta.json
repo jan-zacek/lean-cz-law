@@ -1,0 +1,43 @@
+{
+ "cisloCastky": "78",
+ "datumCasVyhlaseni": "2004-04-23T00:00:00.000+02:00",
+ "datumUcinnostiOd": "2004-05-01",
+ "datumUcinnostiZneniDo": "2026-12-31",
+ "datumUcinnostiZneniOd": "2026-01-01",
+ "dokumentBaseId": 40831,
+ "druhPravnihoAktuKod": "NOPRAKT",
+ "eli": "/eli/cz/sb/2004/235/2026-01-01",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "235/2004 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Zákon o dani z přidané hodnoty",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "461/2024 Sb.",
+   "staleUrl": "/sb/2024/461"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2004,
+ "sablonaHierarchieKod": "SABL_NOVY_PA_ZAKON",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2004/235/2026-01-01",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "AKTUALNI",
+ "uplnaCitace": "Zákon č. 235/2004 Sb., o dani z přidané hodnoty",
+ "uplnaCitaceSNovelami": "Zákon č. 235/2004 Sb., o dani z přidané hodnoty",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Zákon č. 235/2004 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": true,
+ "zobrazitRegistrPravAPovinnosti": true,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}
