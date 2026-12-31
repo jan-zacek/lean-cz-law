@@ -96,7 +96,7 @@ Lhůta pro přihlášku ale běží vždy od plnění: „do 10 pracovních dnů
 
 Kdo se stane plátcem během roku, uvede v prvním přiznání „rovněž hodnoty plnění podle § 76 odst. 1 písm. b), která uskutečnil v příslušném kalendářním roce“ (§ 79 odst. 7). Jde o plnění v režimu pro malé podniky a o další osvobozená plnění. Co z toho údaje plyne pro výpočet, zákon neříká. Koeficient v § 76 odst. 3 počítá plnění „plátcem uskutečněných“, a tehdy ještě plátcem nebyl.
 
-Pokyny k přiznání tato plnění přičtou na řádku 50 a na řádku 51 zase odečtou. Odvolávají se na „výpočet koeficientu podle § 76 odst. 4“. Odstavec 4 je ale mezi vyloučenými plněními nemá.
+Pokyny k přiznání tato plnění přičtou na řádku 50 a na řádku 51 zase odečtou. Píšou, že „do výpočtu koeficientu podle § 76 odst. 4 se nezahrnují“. Odstavec 4 je ale mezi vyloučenými plněními nemá.
 
 Příklad: podnikatel měl od ledna osvobozená plnění za 1 900 000 Kč a pak se dobrovolně registroval. Do konce roku měl zdanitelná plnění za 1 000 000 Kč a osvobozená za 100 000 Kč. Daň, kterou musí krátit koeficientem, je 100 000 Kč.
 
@@ -161,9 +161,9 @@ Vzor s ní nepočítá. Podle pokynů hlášení podávají plátce a skupina. P
 
 ## Co ve vzorech sedí
 
-- **Koeficient na řádku 53 vychází stejně jako podle § 76**, když se plnění před registrací nepočítají. Zkoušelo se 20 072 případů bez rozdílu.
-- **Součet odpočtů za rok odpovídá § 76 odst. 7.** Zkoušelo se 2 000 modelových let.
-- **Přečíslovaný § 72 je ve vzorech pro rok 2027 opravený** a starší pravidla pro automobily citují s datem, do kdy platila.
+- **Vzorec pro koeficient na řádku 53 odpovídá § 76 odst. 3 a 4**, pokud se plnění zapíší do řádků tak, jak říkají pokyny, a plnění před registrací se nepočítají. Výjimkou je O6.
+- **Vzorec pro odpočet na řádku 63 odpovídá ročnímu vypořádání podle § 76 odst. 7.**
+- **Přečíslovaný § 72 je ve vzorech pro rok 2027 opravený.** Pokyny u starších pravidel pro automobily uvádějí, do kdy platila. Jen název řádku 45 cituje zrušený § 77a bez data.
 
 ## Vlastnosti, které plynou ze zákona
 
@@ -199,13 +199,15 @@ Vzor s ní nepočítá. Podle pokynů hlášení podávají plátce a skupina. P
 | [P2 Význam](P2/) | 6 850 případů modelu proti výpočtu z textu, 13 z 358 ustanovení aspoň zčásti | N2, N5, N6, N8 |
 | [P3 Proces](P3/) | 39 přechodů v 3 řízeních, soupis 136 lhůt | N3, N4 |
 | [P4 Důkazy](P4/) | 11 vět o modelu | N2, N3 |
+| [Úřední vzory](P2/formulare.csv) | přiznání a kontrolní hlášení pro rok 2027: 185 odkazovaných ustanovení a 24 porovnaných míst, z toho 17 se zákonem souhlasí | N5, N6, N7, N8 |
 
 ## Meze
 
 - Porovnaly se vzory pro rok 2027. Pokyny pro rok 2026 se četly jen u nálezů, které je citují. Přihláška k registraci, souhrnné hlášení a další přílohy vyhlášky se neporovnávaly.
-- Zda řádek vzoru odpovídá zákonu, posoudil jazykový model po přečtení obou textů, ne daňový odborník. Skript hlídá, že citovaná slova na obou místech stojí, a počítá koeficient a roční odpočet.
+- Zda řádek vzoru odpovídá zákonu, posoudil jazykový model po přečtení obou textů, ne daňový odborník. Skript hlídá, že citovaná slova na obou místech stojí.
+- Kontrola vzorců na řádcích 53 a 63 potvrzuje jen to, že vzorce dávají při daném zařazení plnění do řádků stejný výsledek jako zákon. Samotné zařazení je přečtené z pokynů a chybu v něm by výpočet neodhalil.
 - Vzorec na řádku 53 je v kontrole zapsaný podle pokynů. Zaokrouhlení, hranici 95 % a § 76 odst. 5 pokyny neopakují, kontrola je bere ze zákona.
 - Elektronická podoba vzorů a její automatické kontroly se nezkoušely.
-- Soulad se směrnicí EU, daňový řád a judikatura se nečetly. Z pokynů finanční správy se četla jen informace k § 79 odst. 7, z důvodové zprávy jen části k § 42a a § 79.
+- Soulad se směrnicí EU, daňový řád a judikatura se nečetly. Z pokynů finanční správy se četly jen informace k § 79 odst. 7 a [informace ke změnám v kontrolním hlášení](https://financnisprava.gov.cz/cs/dane/dane/dan-z-pridane-hodnoty/kontrolni-hlaseni-dph/aktuality/2026/informace-ke-zmenam-ve-vykazovani-udaju) z 11. 12. 2026, z důvodové zprávy jen části k § 42a a § 79.
 - Zákon se nečetl celý se stejnou pozorností. Podrobně se četla hlavně ustanovení, která jsou v modelu a v tabulkách řízení, a jejich okolí. Místo plnění (§ 7 až 20), většinu osvobození (§ 49 až 71l) a zvláštní režimy (§ 89 až 92f a § 109b až 110zzj) prošla jen kontrola odkazů a stavby textu.
 - Přechodná ustanovení novely (§ 33 zákona č. 180/2026 Sb.) model nepočítá. U starších pohledávek a automobilů pořízených před rokem 2027 rozhodují ona.

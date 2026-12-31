@@ -4,7 +4,8 @@ python -X utf8 formulare.py [výstupní složka]
 
 1. Tabulka řádků a částí: ke každé patří ustanovení, slova ze zákona a slova ze vzoru. Skript ověří, že obojí doslova stojí na svém místě.
    Závěr, zda se shodují, psal jazykový model po přečtení obou textů, skript ho nepočítá.
-2. Koeficient na řádku 53: náhodná plnění se zapíší do řádků podle pokynů a vzorec z pokynů se porovná s výpočtem z § 76 odst. 3 až 5.
+2. Koeficient na řádku 53: plnění se zapíší do řádků podle pokynů a vzorec z pokynů se porovná s výpočtem z § 76 odst. 3 až 5.
+   Zařazení do řádků (DRUHY, do_radku) je přepsané z pokynů ručně. Kontrola proto hlídá vzorec a jeho zápis, ne správnost zařazení.
 3. Roční odpočet: součet řádků 63 za rok proti § 76 odst. 7.
 Řádky a vzorec jsou z pokynů, výpočet podle zákona je z ../P2/kontrola.py. Potřebuje PyMuPDF."""
 import collections, csv, json, random, re, sys

@@ -38,7 +38,8 @@ Celkem 6 850 porovnaných případů, rozdílů 0. Případy jsou na hranicích
 - „Porovnáno“ se týká jen uvedených odstavců, ne celého paragrafu.
 - Kontrolní výpočet a model psal tentýž autor nad stejným textem. Společný omyl ve výkladu proto porovnání neodhalí.
 - Hledání podle slov přehlédne mez zapsanou slovy a započítá číslo, které mezí není. „Posuzuje člověk“ znamená jen to, že skript lhůtu ani číslo nenašel.
-- S úředními vzory porovnává zákon [`formulare.py`](formulare.py), výsledek po řádcích je v [`formulare.csv`](formulare.csv). Koeficient na řádku 53 se zkoušel v 20 072 případech, rozdílů 0. Závěr ke každému řádku psal jazykový model, skript ověřuje jen citáty a výpočet.
+- S úředními vzory porovnává zákon [`formulare.py`](formulare.py), výsledek po řádcích je v [`formulare.csv`](formulare.csv). Závěr ke každému řádku a zařazení plnění do řádků psal jazykový model podle pokynů. Skript ověřuje citáty a to, že vzorce na řádcích 53 a 63 dávají při tomto zařazení totéž co § 76. Chybu v zařazení by neodhalil.
+- Počet porovnaných ustanovení se týká jen modelu, porovnání se vzory v něm není.
 - Do modelu vstupuje obrat, sazba i součty plnění jako hotová čísla. Co do nich patří, posuzuje člověk.
 
 ---
