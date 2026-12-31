@@ -16,37 +16,45 @@ Model přepisuje do Leanu dvě části zákona: kolik členů mají orgány mít
 
 ## Nálezy
 
-### N1 Rada městské části s polovinou členů trvá, ale neusnese se (závisí na výkladu)
+### N1: Rada městské části s polovinou členů trvá, ale neusnese se (závisí na výkladu)
 
-**Problém.** Podle § 96 odst. 1 přebírá funkce rady zastupitelstvo, až když počet radních klesne „pod polovinu stanoveného počtu“ a není doplněn „alespoň na polovinu stanoveného počtu“. K usnesení rady je ale podle § 70 odst. 2, který se na radu městské části použije přes § 94 odst. 1, potřeba „nadpoloviční většiny všech jejích členů“. Polovina není nadpoloviční většina.
+Podle § 96 odst. 1 přebírá funkce rady zastupitelstvo, až když počet radních klesne „pod polovinu stanoveného počtu“ a není doplněn „alespoň na polovinu stanoveného počtu“. K usnesení rady je ale podle § 70 odst. 2, který se na radu městské části použije přes § 94 odst. 1, potřeba „nadpoloviční většiny všech jejích členů“. Polovina není nadpoloviční většina.
 
-**Příklad.** Zastupitelstvo má 18 členů a stanoví šestičlennou radu, což § 95 odst. 1 dovoluje. Tři radní odstoupí. Rada má tři členy, tedy právě polovinu, takže § 96 odst. 1 nenastane a rada zůstává ve funkci. K usnesení potřebuje čtyři hlasy a má tři. Totéž platí pro osmičlennou radu se čtyřmi členy.
+Příklad: zastupitelstvo má 18 členů a stanoví šestičlennou radu, což § 95 odst. 1 dovoluje. Tři radní odstoupí. Rada má tři členy, tedy právě polovinu, takže § 96 odst. 1 nenastane a rada zůstává ve funkci. K usnesení potřebuje čtyři hlasy a má tři. Totéž platí pro osmičlennou radu se čtyřmi členy.
 
-**Dopad.** Městská část má radu, která nemůže rozhodnout, a zastupitelstvo její funkce ze zákona nepřebírá. Záležitosti vyhrazené radě (§ 94 odst. 2) stojí, dokud zastupitelstvo radu nedoplní nebo neodvolá. U lichého počtu radních (5, 7, 9) problém nevzniká a nevzniká ani u rady hlavního města: § 71 žádá doplnění „alespoň na 6“ z 11, což je většina.
+U lichého počtu radních (5, 7, 9) problém nevzniká a nevzniká ani u rady hlavního města: § 71 žádá doplnění „alespoň na 6“ z 11, což je většina.
 
-**Co s tím.** V § 96 odst. 1 nahradit slova „alespoň na polovinu stanoveného počtu“ slovy „alespoň na nadpoloviční většinu stanoveného počtu“ a stejně upravit podmínku poklesu.
+- **Úroveň:** P2 a P4
+- **Ustanovení a znění:** § 96 odst. 1, § 70 odst. 2 a § 94 odst. 1, znění od 1. 1. 2027
+- **Trvání:** zjištěno ve znění od 1. 1. 2027, trvá
+- **Dopad:** Městská část má radu, která nemůže rozhodnout, a zastupitelstvo její funkce ze zákona nepřebírá. Záležitosti vyhrazené radě (§ 94 odst. 2) stojí, dokud zastupitelstvo radu nedoplní nebo neodvolá.
+- **Co s tím:** V § 96 odst. 1 nahradit slova „alespoň na polovinu stanoveného počtu“ slovy „alespoň na nadpoloviční většinu stanoveného počtu“ a stejně upravit podmínku poklesu.
+- **Co mluví proti:** Nález je hypotéza. Stojí na výkladu, že „všemi členy“ rady je stanovený počet, ne počet právě obsazených míst. Kdyby se většina počítala z obsazených míst, nález odpadá. Zákon to výslovně neříká a výklad nebyl ověřen v judikatuře, metodikách ani komentářích. Dokázané je jen to, že při tomto výkladu mezera u sudého počtu vzniká a u lichého ne.
+- **Jak se našel:** Kontrolní výpočet v `P2/kontrola.py` a věty `rada_mc_suda`, `n1_prave_suda` a `n1_priklad` v [`P4/VetyPraha.lean`](P4/VetyPraha.lean), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
 
-**Na čem nález stojí.** Na výkladu, že „všemi členy“ rady je stanovený počet, ne počet právě obsazených míst. Kdyby se většina počítala z obsazených míst, nález odpadá. Zákon to výslovně neříká a výklad nebyl ověřen v judikatuře, metodikách ani komentářích. Dokázané je jen to, že při tomto výkladu mezera u sudého počtu vzniká a u lichého ne.
+### N2: Majetková účast za přesně 25 000 000 Kč není vyhrazena nikomu
 
-Doklad: věty `rada_mc_suda`, `n1_prave_suda` a `n1_priklad` ve [`P4/VetyPraha.lean`](P4/VetyPraha.lean), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
+Zastupitelstvu hlavního města je vyhrazena majetková účast „o hodnotě vyšší než 25 000 000 Kč“ (§ 59 odst. 3 písm. b), radě „o hodnotě nižší než 25 000 000 Kč“ (§ 68 odst. 2 písm. m). Částka přesně 25 000 000 Kč nepatří ani do jednoho ustanovení. U ostatních sedmi dvojic zákon hranici radě přiznává včetně, například u vkladů „v hodnotě nepřevyšující 25 000 000 Kč“.
 
-### N2 Majetková účast za přesně 25 000 000 Kč není vyhrazena nikomu
+- **Úroveň:** P2 a P4
+- **Ustanovení a znění:** § 59 odst. 3 písm. b) a § 68 odst. 2 písm. m), znění od 1. 1. 2027
+- **Trvání:** zjištěno ve znění od 1. 1. 2027, trvá
+- **Dopad:** Malý. O účasti za přesně 25 000 000 Kč rozhodne rada podle zbytkové působnosti v § 68 odst. 3. Na rozdíl od vyhrazené pravomoci ji ale může svěřit primátorovi nebo Magistrátu a zastupitelstvo si ji může vyhradit.
+- **Co s tím:** V § 68 odst. 2 písm. m) nahradit slova „nižší než“ slovem „nepřevyšující“.
+- **Co mluví proti:** Jde o nepřesnost v textu, ne o mezeru v rozhodování: o částce vždy někdo rozhodne. Zda je rozdíl proti ostatním dvojicím záměr, kontrola neověřovala.
+- **Jak se našel:** Kontrolní výpočet v `P2/kontrola.py` a věty `n2_ucast` a `pary_bez_mezery` v [`P4/VetyPraha.lean`](P4/VetyPraha.lean), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
 
-**Problém.** Zastupitelstvu hlavního města je vyhrazena majetková účast „o hodnotě vyšší než 25 000 000 Kč“ (§ 59 odst. 3 písm. b), radě „o hodnotě nižší než 25 000 000 Kč“ (§ 68 odst. 2 písm. m). Částka přesně 25 000 000 Kč nepatří ani do jednoho ustanovení. U ostatních sedmi dvojic zákon hranici radě přiznává včetně, například u vkladů „v hodnotě nepřevyšující 25 000 000 Kč“.
+### N3: Odkaz na § 29 a 30, které zákon nemá
 
-**Dopad.** Malý. O účasti za přesně 25 000 000 Kč rozhodne rada podle zbytkové působnosti v § 68 odst. 3. Na rozdíl od vyhrazené pravomoci ji ale může svěřit primátorovi nebo Magistrátu a zastupitelstvo si ji může vyhradit. Jde o nepřesnost v textu, ne o mezeru v rozhodování.
+Podle § 119 odst. 1 písm. a) se zákon o správním řízení vztahuje na rozhodování „hlavního města Prahy a městských částí podle § 29 a 30“. Zákon v archivovaných zněních § 29 ani § 30 nemá.
 
-**Co s tím.** V § 68 odst. 2 písm. m) nahradit slova „nižší než“ slovem „nepřevyšující“.
-
-Doklad: věty `n2_ucast` a `pary_bez_mezery`.
-
-### N3 Odkaz na § 29 a 30, které zákon nemá
-
-**Problém.** Podle § 119 odst. 1 písm. a) se zákon o správním řízení vztahuje na rozhodování „hlavního města Prahy a městských částí podle § 29 a 30“. Zákon v archivovaných zněních § 29 ani § 30 nemá.
-
-**Dopad.** Písmeno a) nemá na co dopadnout. Správní řízení v přenesené působnosti pokrývá písmeno b) téhož odstavce.
-
-**Co s tím.** Písmeno a) zrušit, nebo odkaz nahradit ustanovením, na které má mířit. Kdy a čím § 29 a 30 zanikly, archiv nedokládá, starší znění v něm nejsou.
+- **Úroveň:** P1
+- **Ustanovení a znění:** § 119 odst. 1 písm. a), znění od 1. 11. 2026 a od 1. 1. 2027
+- **Trvání:** zjištěno ve znění od 1. 11. 2026, trvá
+- **Dopad:** Písmeno a) nemá na co dopadnout. Správní řízení v přenesené působnosti pokrývá písmeno b) téhož odstavce.
+- **Co s tím:** Písmeno a) zrušit, nebo odkaz nahradit ustanovením, na které má mířit.
+- **Co mluví proti:** Praktický dopad je malý, řízení pokrývá písmeno b). Kdy a čím § 29 a 30 zanikly, archiv nedokládá, starší znění v něm nejsou.
+- **Jak se našel:** Vlastní čtení textu v `P1/odkazy.py`, výpis v [`P1/bez_cile.csv`](P1/bez_cile.csv), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ## Co se ověřilo
 
