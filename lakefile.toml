@@ -1,6 +1,6 @@
 name = "lean-cz-law"
 version = "0.1.0"
-defaultTargets = ["CzechPropertyTax", "Audit", "Overeni", "VystavbaVhcn", "HospodareniObce"]
+defaultTargets = ["CzechPropertyTax", "Audit", "Overeni", "VystavbaVhcn", "HospodareniObce", "HlavniMestoPraha", "VetyPraha"]
 
 # Každý zákon má modely a důkazy ve vlastní složce pod zakony/.
 [[lean_lib]]
@@ -16,6 +16,14 @@ srcDir = "zakony/338-1992-dan-z-nemovitych-veci/jadro"
 [[lean_lib]]
 name = "Overeni"
 srcDir = "zakony/338-1992-dan-z-nemovitych-veci/P4"
+
+[[lean_lib]]
+name = "HlavniMestoPraha"
+srcDir = "zakony/131-2000-hlavni-mesto-praha/jadro"
+
+[[lean_lib]]
+name = "VetyPraha"
+srcDir = "zakony/131-2000-hlavni-mesto-praha/P4"
 
 # Životní situace mají důkazy ve vlastní složce pod situace/.
 [[lean_lib]]
