@@ -1,0 +1,22 @@
+{
+ "ciselnych_mezi": 6,
+ "da_se_pocitat": 17,
+ "lhut": 23,
+ "lhuty_podle_delky": {
+  "1 roku": 2,
+  "10 pracovních dnů": 3,
+  "11 let": 2,
+  "12 měsíců": 2,
+  "15 dnů": 1,
+  "2 let": 1,
+  "30 dnů": 4,
+  "60 dnů": 2
+ },
+ "porovnano": 4,
+ "posuzuje_clovek": 91,
+ "ustanoveni": 112,
+ "ustanoveni_s_lhutou": 16,
+ "ustanoveni_s_prestupkem": 0,
+ "zmocneni": 1,
+ "zneni": "2027-01-01"
+}

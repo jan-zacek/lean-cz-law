@@ -1,0 +1,32 @@
+{
+ "vse_ok": true,
+ "chyby": [],
+ "lisi_se_od_ulozenych": [],
+ "nevysvetlene": [],
+ "preskoceno": [],
+ "vet": 5,
+ "porovnano": {
+  "B": 1,
+  "C": 600,
+  "Z": 600
+ },
+ "porovnanych_radku": 1201,
+ "rozdilu": 0,
+ "cisla": {
+  "koeficient_pozemek": "8",
+  "koeficient_stavebni": "3/2"
+ },
+ "proces": {
+  "procesu": 2,
+  "stavu": 13,
+  "prechodu": 12,
+  "citatu": 16,
+  "lhut": 8,
+  "pruchodu": 8
+ },
+ "posouzeno": {
+  "nález": 1,
+  "pozorování": 20,
+  "v pořádku": 1
+ }
+}

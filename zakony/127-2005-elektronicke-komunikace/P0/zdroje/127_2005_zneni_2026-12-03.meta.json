@@ -1,0 +1,43 @@
+{
+ "cisloCastky": "43",
+ "datumCasVyhlaseni": "2005-03-31T00:00:00.000+02:00",
+ "datumUcinnostiOd": "2005-05-01",
+ "datumUcinnostiZneniOd": "2026-12-03",
+ "dokumentBaseId": 42033,
+ "druhPravnihoAktuKod": "SMISNOV",
+ "eli": "/eli/cz/sb/2005/127/2026-12-03",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "127/2005 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Zákon o elektronických komunikacích a o změně některých souvisejících zákonů (zákon o elektronických komunikacích)",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "219/2026 Sb.",
+   "staleUrl": "/sb/2026/219"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2005,
+ "sablonaHierarchieKod": "SABL_SMIS_NOVELA_ZAKON",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2005/127/2026-12-03",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "AKTUALNI",
+ "uplnaCitace": "Zákon č. 127/2005 Sb., o elektronických komunikacích a o změně některých souvisejících zákonů (zákon o elektronických komunikacích)",
+ "uplnaCitaceSNovelami": "Zákon č. 127/2005 Sb., o elektronických komunikacích a o změně některých souvisejících zákonů (zákon o elektronických komunikacích) ve znění zákona č. 290/2005 Sb., zákona č. 361/2005 Sb., zákona č. 186/2006 Sb., zákona č. 235/2006 Sb., zákona č. 310/2006 Sb., zákona č. 110/2007 Sb., zákona č. 261/2007 Sb., zákona č. 304/2007 Sb., zákona č. 124/2008 Sb., zákona č. 177/2008 Sb., zákona č. 189/2008 Sb., zákona č. 247/2008 Sb., zákona č. 384/2008 Sb., zákona č. 227/2009 Sb., zákona č. 281/2009 Sb., zákona č. 153/2010 Sb., nálezu Ústavního soudu, vyhlášeného pod č. 94/2011 Sb., zákona č. 137/2011 Sb., zákona č. 341/2011 Sb., zákona č. 375/2011 Sb., zákona č. 420/2011 Sb., zákona č. 457/2011 Sb., zákona č. 468/2011 Sb., zákona č. 18/2012 Sb., zákona č. 19/2012 Sb., zákona č. 142/2012 Sb., zákona č. 167/2012 Sb., zákona č. 273/2012 Sb., zákona č. 214/2013 Sb., zákona č. 303/2013 Sb., zákona č. 181/2014 Sb., zákona č. 234/2014 Sb., zákona č. 250/2014 Sb., zákona č. 258/2014 Sb., zákona č. 318/2015 Sb., zákona č. 378/2015 Sb., zákona č. 222/2016 Sb., zákona č. 298/2016 Sb., zákona č. 183/2017 Sb., zákona č. 194/2017 Sb., zákona č. 225/2017 Sb., zákona č. 252/2017 Sb., zákona č. 287/2018 Sb., zákona č. 277/2019 Sb., zákona č. 311/2019 Sb., zákona č. 403/2020 Sb., zákona č. 150/2021 Sb., zákona č. 261/2021 Sb., zákona č. 270/2021 Sb., zákona č. 284/2021 Sb., zákona č. 374/2021 Sb., zákona č. 152/2023 Sb., zákona č. 202/2023 Sb., zákona č. 349/2023 Sb., zákona č. 265/2024 Sb., zákona č. 23/2025 Sb., zákona č. 152/2025 Sb., zákona č. 218/2025 Sb., zákona č. 230/2025 Sb., zákona č. 265/2025 Sb., zákona č. 197/2026 Sb. a zákona č. 219/2026 Sb.",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Zákon č. 127/2005 Sb.",
+ "zkracenyNazev": "zákon o elektronických komunikacích",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": true,
+ "zobrazitRegistrPravAPovinnosti": true,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}

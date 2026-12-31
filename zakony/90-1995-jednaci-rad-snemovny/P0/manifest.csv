@@ -1,3 +1,5 @@
 ﻿soubor;predpis;zneni;status;role;bajtu;sha256;stazeno;zdroj
 90_1995_zneni_2026-01-15.jsonl;90/1995 Sb.;2026-01-15;informativní znění;text po fragmentech;495454;803e11126abeab38d9bb5f9502dc77f1671ca3d9efb2731ed9d24e74f9f3179a;2026-12-29;https://e-sbirka.gov.cz/sb/1995/90/2026-01-15
 90_1995_zneni_2026-09-15.jsonl;90/1995 Sb.;2026-09-15;informativní znění;text po fragmentech;507031;d9fcbe393a625e52c5dc40b10e8db20ad73d80d36a34e5b0ab41d4762f2e068e;2026-12-29;https://e-sbirka.gov.cz/sb/1995/90/2026-09-15
+90_1995_zneni_2026-09-15.meta.json;90/1995 Sb.;2026-09-15;informativní znění;údaje o znění;2093;e643c7d96b747a4365f956d77fd831a123fd0b8dfb388eba5754e2ae3d9f634a;2026-12-31;https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F1995%2F90%2F2026-09-15
+90_1995_zneni_2026-09-15.fragmenty.json;90/1995 Sb.;2026-09-15;informativní znění;text po fragmentech;1941087;c867cb51f711f29764fed110ffac8122ddf1983b615309756d052463ca198410;2026-12-31;https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F1995%2F90%2F2026-09-15/fragmenty

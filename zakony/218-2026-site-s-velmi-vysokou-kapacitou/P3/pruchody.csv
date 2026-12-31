@@ -1,0 +1,10 @@
+﻿č.;proces;cesta;ustanovení
+1;povolení uplynutím lhůty;žádost podaná → výzva k odstranění vad → bezvadná žádost → [konec] úřad rozhodl;§ 9 odst. 1 | § 9 odst. 1 + § 10 odst. 1 | § 10
+2;povolení uplynutím lhůty;žádost podaná → výzva k odstranění vad → bezvadná žádost → záměr povolen uplynutím lhůty → osvědčení zveřejněno → [konec] povolení trvá;§ 9 odst. 1 | § 9 odst. 1 + § 10 odst. 1 | § 11 odst. 1 | § 11 odst. 2 | § 11 odst. 3
+3;povolení uplynutím lhůty;žádost podaná → výzva k odstranění vad → bezvadná žádost → záměr povolen uplynutím lhůty → osvědčení zveřejněno → podnět k přezkumu → [konec] povolení trvá;§ 9 odst. 1 | § 9 odst. 1 + § 10 odst. 1 | § 11 odst. 1 | § 11 odst. 2 | § 11 odst. 4 | § 11 odst. 5
+4;povolení uplynutím lhůty;žádost podaná → výzva k odstranění vad → bezvadná žádost → záměr povolen uplynutím lhůty → osvědčení zveřejněno → podnět k přezkumu → [konec] záměr se nepovažuje za povolený, věc se vrací;§ 9 odst. 1 | § 9 odst. 1 + § 10 odst. 1 | § 11 odst. 1 | § 11 odst. 2 | § 11 odst. 4 | § 11 odst. 3
+5;povolení uplynutím lhůty;žádost podaná → výzva k odstranění vad → [konec] řízení zastaveno podle správního řádu;§ 9 odst. 1 | § 9 odst. 1
+6;povolení uplynutím lhůty;žádost podaná → bezvadná žádost → [konec] úřad rozhodl;§ 9 odst. 2 | § 10
+7;povolení uplynutím lhůty;žádost podaná → bezvadná žádost → záměr povolen uplynutím lhůty → osvědčení zveřejněno → [konec] povolení trvá;§ 9 odst. 2 | § 11 odst. 1 | § 11 odst. 2 | § 11 odst. 3
+8;povolení uplynutím lhůty;žádost podaná → bezvadná žádost → záměr povolen uplynutím lhůty → osvědčení zveřejněno → podnět k přezkumu → [konec] povolení trvá;§ 9 odst. 2 | § 11 odst. 1 | § 11 odst. 2 | § 11 odst. 4 | § 11 odst. 5
+9;povolení uplynutím lhůty;žádost podaná → bezvadná žádost → záměr povolen uplynutím lhůty → osvědčení zveřejněno → podnět k přezkumu → [konec] záměr se nepovažuje za povolený, věc se vrací;§ 9 odst. 2 | § 11 odst. 1 | § 11 odst. 2 | § 11 odst. 4 | § 11 odst. 3

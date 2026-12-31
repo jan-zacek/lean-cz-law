@@ -1,0 +1,13 @@
+﻿proces;z;do;podmínka;lhůta;ustanovení;citát
+získání pozemku;cena podle posudku;návrh smlouvy doručen;posudek platí 3 roky, u stavebních pozemků 1 rok;do 3 let, nebo do 1 roku;§ 3b odst. 4 + § 3 odst. 2;3 let ode dne, ke kterému byla ve znaleckém posudku určena | 1 roku ode dne, ke kterému byla ve znaleckém posudku určena | postačí doručení návrhu smlouvy
+získání pozemku;návrh smlouvy doručen;smlouva uzavřena;;;§ 3a;Smlouva o získání potřebných práv k pozemku
+získání pozemku;smlouva uzavřena;[konec] stavba zahájena;;do 5 let;§ 3a;do 5 let od uzavření smlouvy
+získání pozemku;smlouva uzavřena;[konec] právo na vrácení;stavba nezačala včas;do 5 let;§ 3a;na vrácení převedených práv, pokud nebude zahájeno uskutečňování účelu převodu do 5 let
+získání pozemku;návrh smlouvy doručen;žádost o vyvlastnění;smlouva nebyla uzavřena, přestože se o ní jednalo;60 dnů od doručení, jednat nejméně 30 dnů předem;§ 3 odst. 6;ve lhůtě 60 dnů ode dne doručení návrhu uzavřena | nejméně 30 dnů před podáním žádosti o vyvlastnění
+získání pozemku;cena podle posudku;žádost o vyvlastnění;vlastníkovi se nedaří doručit;;§ 3 odst. 4;pokud doručení na adresy podle odstavce 2 není možné
+získání pozemku;žádost o vyvlastnění;[konec] vyvlastněno;stavba musí začít včas;nejvýš 4 roky od právní moci;§ 3c;delší než 4 roky od právní moci rozhodnutí
+získání pozemku;žádost o vyvlastnění;[konec] žaloba proti vyvlastnění;soud může přiznat odkladný účinek;;§ 4;přizná soud na návrh žalobce po vyjádření žalovaného usnesením žalobě odkladný účinek
+projekt společného zájmu;oznámení projektu;společné jednání;oznámení je úplné;do 30 dnů;§ 5b odst. 1;nařídí úřad do 30 dnů ode dne jeho podání společné jednání
+projekt společného zájmu;společné jednání;posouzení zralosti;dotčené orgány se vyjádřily, nebo se má za to, že souhlasí;do 15 dnů;§ 5b odst. 2;nejpozději do 15 dnů ode dne konání společného jednání | má se za to, že s oznámením a zralostí projektu souhlasí
+projekt společného zájmu;posouzení zralosti;[konec] projekt je zralý, následuje žádost;;do 3 měsíců od oznámení;§ 5b odst. 3;nejpozději do 3 měsíců ode dne podání oznámení předkladateli
+projekt společného zájmu;posouzení zralosti;[konec] projekt nelze přijmout;;;§ 5b odst. 3;oznámený projekt nelze přijmout a povolovací postup nelze zahájit

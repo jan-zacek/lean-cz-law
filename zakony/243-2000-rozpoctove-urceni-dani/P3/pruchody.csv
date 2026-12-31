@@ -1,0 +1,7 @@
+﻿č.;proces;cesta;ustanovení
+1;pozastavení převodu daní;dluh nesnížen a dál nad 60 % → výjimka nebo dodatečné snížení → [konec] převod se nepozastaví;§ 6a odst. 1 | § 6a odst. 1
+2;pozastavení převodu daní;dluh nesnížen a dál nad 60 % → převod pozastaven → pozastavení zrušeno z moci úřední → [konec] peníze převedeny;§ 6a odst. 1 + § 6a odst. 3 | § 6b odst. 1 | § 6b odst. 2
+3;pozastavení převodu daní;dluh nesnížen a dál nad 60 % → převod pozastaven → žádost o zrušení k úhradě dluhu → [konec] pozastavení zrušeno, peníze jdou na dluh;§ 6a odst. 1 + § 6a odst. 3 | § 6c odst. 1 | § 6c odst. 3
+4;pozastavení převodu daní;dluh nesnížen a dál nad 60 % → převod pozastaven → žádost o zrušení k úhradě dluhu → [konec] pozastavení trvá;§ 6a odst. 1 + § 6a odst. 3 | § 6c odst. 1 | § 6c odst. 1
+5;převod daní;daňový příjem určený příjemci → [konec] převedeno;§ 6 odst. 1
+6;převod daní;daňový příjem určený příjemci → čeká na další měsíc → [konec] převedeno;§ 6 odst. 1 | § 6 odst. 2

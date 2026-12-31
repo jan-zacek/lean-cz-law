@@ -1,3 +1,5 @@
 ﻿soubor;predpis;zneni;status;role;bajtu;sha256;stazeno;zdroj
 23_2017_zneni_2025-01-01.jsonl;23/2017 Sb.;2025-01-01;informativní znění;text po fragmentech;117751;30ac2c585567e8d1d8a77a62e334c17c42f79bbbb014bfae67b2cc28a67aa450;2026-12-29;https://e-sbirka.gov.cz/sb/2017/23/2025-01-01
 23_2017_zneni_2026-08-29.jsonl;23/2017 Sb.;2026-08-29;informativní znění;text po fragmentech;124203;95af068afda7cf02d464cafdab6913b6a7c7982fd567e5f84c174656ede132db;2026-12-29;https://e-sbirka.gov.cz/sb/2017/23/2026-08-29
+23_2017_zneni_2026-08-29.meta.json;23/2017 Sb.;2026-08-29;informativní znění;údaje o znění;1673;86d6558b7cee5297014957ced47c96cc2e5f35d1a25d238e515873036b16b87a;2026-12-31;https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2017%2F23%2F2026-08-29
+23_2017_zneni_2026-08-29.fragmenty.json;23/2017 Sb.;2026-08-29;informativní znění;text po fragmentech;357737;cf21505ca782fbd0ac283f734e887ce35ba81727eb2cb18dde3bbff1aa7c254a;2026-12-31;https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2017%2F23%2F2026-08-29/fragmenty

@@ -4,6 +4,29 @@
  "lisi_se_od_ulozenych": [],
  "nevysvetlene": [],
  "preskoceno": [],
+ "vet": 8,
+ "porovnano": {
+  "K": 2,
+  "L": 6,
+  "P": 26,
+  "R": 2,
+  "S": 2856
+ },
+ "porovnanych_radku": 2892,
+ "rozdilu": 0,
+ "cisla": {
+  "drobna_m2": 60,
+  "bydleni_m2": 80,
+  "lhuta_nejdelsi": 120
+ },
+ "proces": {
+  "procesu": 3,
+  "stavu": 21,
+  "prechodu": 23,
+  "citatu": 32,
+  "lhut": 11,
+  "pruchodu": 18
+ },
  "posouzeno": {
   "nález": 13,
   "pozorování": 17,

@@ -1,0 +1,26 @@
+{
+ "2026-12-03": {
+  "casti": 102,
+  "esbirka_bez_cile": 0,
+  "kotev_esbirky": 257,
+  "kotev_na_jine_predpisy": 256,
+  "kotev_vnitrnich": 1,
+  "novelizacnich_paragrafu": 3,
+  "paragrafu": 4,
+  "poznamek": 20,
+  "poznamky": 20,
+  "priloh": 0,
+  "prilohy": 0,
+  "stavba": 0,
+  "vlastni_cteni_bez_cile": 0,
+  "vlastni_cteni_jiny_predpis": 0,
+  "vlastni_cteni_vnitrnich": 0,
+  "znacek_bez_udaje_o_cili": 0,
+  "znacek_poznamek": 0,
+  "znacek_vnitrnich": 1
+ },
+ "neposouzeno": 0,
+ "posouzeno": {
+  "pozorování": 20
+ }
+}

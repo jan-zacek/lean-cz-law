@@ -1,0 +1,31 @@
+﻿proces;z;do;podmínka;lhůta;ustanovení;citát
+porušení rozpočtové kázně;kontrolní zjištění;výzva k nápravě;méně závažná podmínka, náprava je možná;;§ 22 odst. 6;písemně vyzve příjemce dotace k provedení opatření k nápravě v jím stanovené lhůtě
+porušení rozpočtové kázně;kontrolní zjištění;výzva k vrácení;náprava není možná;;§ 22 odst. 6;písemně vyzve příjemce dotace k vrácení dotace nebo její části ve stanovené lhůtě
+porušení rozpočtové kázně;výzva k nápravě;[konec] kázeň porušena není;příjemce nápravu provedl;;§ 22 odst. 6;V rozsahu, v jakém příjemce dotace provedl opatření k nápravě, platí, že nedošlo k porušení rozpočtové kázně
+porušení rozpočtové kázně;výzva k nápravě;řízení o odvodu;příjemce výzvě nevyhověl;;§ 22 odst. 6 + § 22 odst. 9;není pro příjemce dotace závazná | O uložení odvodu a penále podle odstavců 4 až 8
+porušení rozpočtové kázně;výzva k vrácení;[konec] kázeň porušena není;příjemce peníze vrátil;;§ 22 odst. 6;V rozsahu, v jakém příjemce dotace vrátil dotaci nebo její část, platí, že nedošlo k porušení rozpočtové kázně
+porušení rozpočtové kázně;výzva k vrácení;řízení o odvodu;příjemce výzvě nevyhověl;;§ 22 odst. 6 + § 22 odst. 9;není pro příjemce dotace závazná | O uložení odvodu a penále podle odstavců 4 až 8
+porušení rozpočtové kázně;řízení o odvodu;[konec] odvod se neuloží;odvody u téže dotace do 1 000 Kč;;§ 22 odst. 7;nepřesáhne 1 000 Kč
+porušení rozpočtové kázně;řízení o odvodu;[konec] odvod už nelze uložit;uplynula lhůta;do 10 let od 1. ledna roku po porušení;§ 22 odst. 13;lze uložit do 10 let počítaných od 1. ledna roku následujícího po roce
+porušení rozpočtové kázně;řízení o odvodu;platební výměr;úřad odvod uloží;;§ 22 odst. 9;rozhoduje v samostatné působnosti
+porušení rozpočtové kázně;platební výměr;odvolání;porušitel nesouhlasí;;§ 22 odst. 10;Správní orgán v řízení o odvolání přezkoumává rozhodnutí podle odstavce 9
+porušení rozpočtové kázně;odvolání;[konec] řízení zastaveno;rozhodnutí je v rozporu s předpisy;;§ 22 odst. 10;může pouze zrušit a řízení zastavit
+porušení rozpočtové kázně;odvolání;řízení o odvodu;věc se vrací úřadu;;§ 22 odst. 10;zrušit a věc vrátit k novému projednání úřadu
+porušení rozpočtové kázně;odvolání;pravomocný odvod;odvolání zamítnuto;;§ 22 odst. 10;odvolání zamítnout a rozhodnutí potvrdit
+porušení rozpočtové kázně;platební výměr;pravomocný odvod;odvolání nepodáno;;§ 22 odst. 15;nabytí právní moci platebního výměru
+porušení rozpočtové kázně;pravomocný odvod;žádost o prominutí;důvody hodné zvláštního zřetele;nejpozději do 1 roku od právní moci;§ 22 odst. 14 + § 22 odst. 15;z důvodů hodných zvláštního zřetele povolit na základě písemné žádosti | nejpozději do 1 roku ode dne nabytí právní moci platebního výměru
+porušení rozpočtové kázně;pravomocný odvod;[konec] odvod a penále se platí;žádost nepodána;;§ 22 odst. 4 + § 22 odst. 8;je povinna provést odvod | povinen zaplatit penále
+porušení rozpočtové kázně;žádost o prominutí;[konec] prominuto zcela nebo zčásti;poskytovatel vyhoví;;§ 22 odst. 14;Prominutí nebo částečné prominutí povinnosti odvodu a penále
+porušení rozpočtové kázně;žádost o prominutí;[konec] odvod a penále se platí;poskytovatel nevyhoví;;§ 22 odst. 4 + § 22 odst. 14;je povinna provést odvod | rozhoduje poskytovatel stejným postupem
+dotace z programu;zveřejnění programu;podání žádosti;začala běžet lhůta pro žádosti;nejpozději 30 dnů před jejím počátkem;§ 10c odst. 1 + § 10c odst. 2 písm. f);nejpozději 30 dnů před počátkem lhůty | lhůtu pro podání žádosti
+dotace z programu;podání žádosti;[konec] žádosti nevyhověno;poskytovatel nevyhoví;;§ 10a odst. 4;sdělí bez zbytečného odkladu žadateli, že jeho žádosti nebylo vyhověno a důvod nevyhovění žádosti
+dotace z programu;podání žádosti;uzavřená smlouva;poskytovatel vyhoví;;§ 10a odst. 3;prostřednictvím veřejnoprávní smlouvy
+dotace z programu;uzavřená smlouva;[konec] smlouva zveřejněna;dotace nad 50 000 Kč;do 30 dnů od uzavření, nejméně po dobu 3 let;§ 10d odst. 1;do 30 dnů ode dne uzavření smlouvy | nejméně po dobu 3 let ode dne zveřejnění
+dotace z programu;uzavřená smlouva;[konec] smlouva se nezveřejňuje;dotace do 50 000 Kč;;§ 10d odst. 1;do výše 50 000 Kč se nezveřejňuje
+rozpočet;návrh rozpočtu zveřejněn;projednání v zastupitelstvu;;nejméně 15 dnů před projednáváním;§ 11 odst. 3;nejméně 15 dnů přede dnem zahájení jeho projednávání na zasedání zastupitelstva
+rozpočet;projednání v zastupitelstvu;rozpočet schválen;;;§ 11 odst. 4;ode dne jeho schválení
+rozpočet;projednání v zastupitelstvu;rozpočtové provizorium;rozpočet neschválen před 1. lednem;;§ 13 odst. 1;Nebude-li rozpočet schválen před 1. lednem rozpočtového roku
+rozpočet;rozpočtové provizorium;rozpočet schválen;;;§ 13 odst. 5;se stávají příjmy a výdaji rozpočtu po jeho schválení
+rozpočet;rozpočet schválen;návrh závěrečného účtu zveřejněn;rozpočet zveřejněn, rok skončil, hospodaření přezkoumáno;rozpočet zveřejnit do 30 dnů, závěrečný účet nejméně 15 dnů předem;§ 11 odst. 4 + § 17 odst. 4 + § 17 odst. 6;do 30 dnů ode dne jeho schválení | povinny dát si přezkoumat své hospodaření za uplynulý kalendářní rok | nejméně 15 dnů přede dnem zahájení jeho projednávání
+rozpočet;návrh závěrečného účtu zveřejněn;[konec] souhlas bez výhrad;;;§ 17 odst. 7 písm. a);souhlasu s celoročním hospodařením, a to bez výhrad
+rozpočet;návrh závěrečného účtu zveřejněn;[konec] souhlas s výhradami a opatření k nápravě;;;§ 17 odst. 7 písm. b);přijme územní samosprávný celek a svazek obcí opatření potřebná k nápravě

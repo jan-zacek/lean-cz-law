@@ -1,6 +1,6 @@
-# Zákon č. 243/2000 Sb., o rozpočtovém určení daní: hodnocení
+# Zákon č. 243/2000 Sb., o rozpočtovém určení daní: hodnocení P0 až P5
 
-Znění od 29. 8. 2026, stav k 30. 12. 2026.
+Znění od 29. 8. 2026 a od 1. 1. 2028, stav k 31. 12. 2026.
 
 > Pracovní materiál. Neprošel právní kontrolou, není to úřední výklad.
 
@@ -48,13 +48,24 @@ Nadpis mluví o výnosu „podle odstavce 1 písm. g)“. Příloha žádný ods
 - Procenta čtrnácti krajů v příloze č. 1 dávají přesně 100.
 - Pásma v příloze č. 2 na sebe navazují. Jeden obyvatel navíc zvýší násobek vždy o 1,0000 až 1,3663, ani na hranici 2 000 nebo 30 000 obyvatel nevzniká skok.
 
+## Pozorování
+
+**O1: Poznámky pod čarou bez značky.** Na poznámky č. 2, 5, 6, 8 a 9 už žádné ustanovení neodkazuje.
+
+**O2: Od roku 2028 se zaměstnanci počítají z jiných údajů.** Podíl obce na dani podle § 4 odst. 1 písm. h) závisí na počtu zaměstnanců. Dnes se bere stav k 1. prosinci předchozího roku z přílohy k vyúčtování daně, od 1. 1. 2028 měsíční hlášení za celý předchozí rok (§ 4 odst. 12 písm. c). Obcím se sezónní prací se tím podíl může změnit. O kolik, model nepočítá.
+
 ## Výsledky podle úrovní
+
+<!-- Tabulku skládá P5/prehledy.py z výsledků kontrol. -->
 
 | Úroveň | Co se kontrolovalo | Výsledek |
 | --- | --- | --- |
-| [P0 Archiv](P0/) | znění od 1. 1. 2026 a od 29. 8. 2026 | staženo z e-Sbírky 29. 12. 2026 |
-| [P1 Odkazy](P1/) | 58 odkazů uvnitř zákona, 6 program neurčil | N2 |
-| P2 a P4 | § 6a odst. 1, váhy a přílohy č. 1 a 2 | model a důkazy jsou v situaci [hospodaření obce](../../situace/hospodareni-obce/) |
+| [P0 Archiv](P0/) | 6 souborů, znění: 1. 1. 2026, 29. 8. 2026, 1. 1. 2028 | otisky v manifestu |
+| [P1 Odkazy](P1/) | stavba textu a 90 vnitřních odkazů ve znění od 1. 1. 2028, čtené dvakrát | N2 |
+| [P2 Význam](P2/) | 5 z 15 ustanovení aspoň zčásti v situaci [hospodaření obce](../../situace/hospodareni-obce/) | N1 |
+| [P3 Proces](P3/) | 11 přechodů v 2 řízeních, soupis 6 lhůt | žádná slepá ulička |
+| P4 Důkazy | věty v situaci [hospodaření obce](../../situace/hospodareni-obce/P4/) | N1 |
+| P6 Dopady | pozastavení převodu na výkazech obcí v [situaci](../../situace/hospodareni-obce/P6/) | bez vlastního nálezu |
 
 ## Meze
 

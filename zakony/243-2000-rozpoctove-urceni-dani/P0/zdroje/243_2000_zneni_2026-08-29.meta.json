@@ -1,0 +1,48 @@
+{
+ "cisloCastky": "73",
+ "datumCasVyhlaseni": "2000-08-09T00:00:00.000+02:00",
+ "datumUcinnostiOd": "2001-01-01",
+ "datumUcinnostiZneniDo": "2027-12-31",
+ "datumUcinnostiZneniOd": "2026-08-29",
+ "dokumentBaseId": 36367,
+ "druhPravnihoAktuKod": "NOPRAKT",
+ "eli": "/eli/cz/sb/2000/243/2026-08-29",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "243/2000 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Zákon o rozpočtovém určení výnosů některých daní územním samosprávným celkům a některým státním fondům (zákon o rozpočtovém určení daní)",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "492/2000 Sb.",
+   "staleUrl": "/sb/2000/492"
+  },
+  {
+   "kodDokumentuSbirky": "155/2026 Sb.",
+   "staleUrl": "/sb/2026/155"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2000,
+ "sablonaHierarchieKod": "SABL_NOVY_PA_ZAKON",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2000/243/2026-08-29",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "AKTUALNI",
+ "uplnaCitace": "Zákon č. 243/2000 Sb., o rozpočtovém určení výnosů některých daní územním samosprávným celkům a některým státním fondům (zákon o rozpočtovém určení daní)",
+ "uplnaCitaceSNovelami": "Zákon č. 243/2000 Sb., o rozpočtovém určení výnosů některých daní územním samosprávným celkům a některým státním fondům (zákon o rozpočtovém určení daní)",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Zákon č. 243/2000 Sb.",
+ "zkracenyNazev": "zákon o rozpočtovém určení daní",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": false,
+ "zobrazitRegistrPravAPovinnosti": true,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}

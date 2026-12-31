@@ -1,0 +1,26 @@
+{
+ "2026-09-15": {
+  "casti": 1208,
+  "esbirka_bez_cile": 0,
+  "kotev_esbirky": 350,
+  "kotev_na_jine_predpisy": 95,
+  "kotev_vnitrnich": 255,
+  "novelizacnich_paragrafu": 1,
+  "paragrafu": 155,
+  "poznamek": 23,
+  "poznamky": 0,
+  "priloh": 2,
+  "prilohy": 0,
+  "stavba": 5,
+  "vlastni_cteni_bez_cile": 0,
+  "vlastni_cteni_jiny_predpis": 5,
+  "vlastni_cteni_vnitrnich": 211,
+  "znacek_bez_udaje_o_cili": 0,
+  "znacek_poznamek": 33,
+  "znacek_vnitrnich": 247
+ },
+ "neposouzeno": 0,
+ "posouzeno": {
+  "pozorování": 5
+ }
+}

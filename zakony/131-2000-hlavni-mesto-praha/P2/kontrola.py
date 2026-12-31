@@ -38,6 +38,11 @@ for k,vz in ((('62','',''),'nadpoloviční většiny všech členů zastupitelst
              (('60','2',''),'alespoň jedné třetiny všech jeho členů'),(('96','1',''),'pod polovinu stanoveného počtu a na nejbližším zasedání zastupitelstva městské části nebude doplněn alespoň na polovinu stanoveného počtu')):
     t=U.get(k) or next(v for (p,o,a),v in U.items() if p==k[0])
     if vz not in t: raise SystemExit(f'§ {k[0]}: chybí „{vz}“')
+VSTUPU={'Z':2,'R':3,'U':3,'T':3,'F':3,'H':2,'K':3,'M':3}   # kolik polí řádku je vstup pro Lean, zbytek je výsledek
+POPIS={'Z':('§ 88 odst. 2','počet obyvatel → rozpětí počtu členů zastupitelstva'),'R':('§ 95 odst. 1','počet zastupitelů a radních → zda je rada přípustná'),
+       'U':('§ 62, § 70 odst. 2 a § 90','všichni členové a hlasy pro → zda je usnesení přijaté'),'T':('§ 60 odst. 2','všichni členové a žadatelé → zda stačí na svolání zasedání'),
+       'F':('§ 96 odst. 1','stanovený a skutečný počet radních → zda rada trvá a zda se může usnést'),'H':('§ 69 odst. 1 a § 71','počet radních hlavního města → totéž'),
+       'K':('§ 59 odst. 3 a § 68 odst. 2 a 3','druh jednání a částka → kdo rozhoduje v hlavním městě'),'M':('§ 89 odst. 2','druh jednání a částka → kdo rozhoduje v městské části')}
 def rada_ok(n,r): return n>=bez_rady and rmin<=r<=rmax and 3*r<=n
 def prijato(n,p): return 2*p>n
 # § 59 odst. 3, § 68 odst. 2, § 89 odst. 2: částky a slova, kterými je hranice vymezena

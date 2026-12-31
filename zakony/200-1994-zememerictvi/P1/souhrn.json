@@ -1,0 +1,48 @@
+{
+ "2026-12-03": {
+  "casti": 649,
+  "esbirka_bez_cile": 3,
+  "kotev_esbirky": 273,
+  "kotev_na_jine_predpisy": 142,
+  "kotev_vnitrnich": 131,
+  "novelizacnich_paragrafu": 2,
+  "paragrafu": 48,
+  "poznamek": 31,
+  "poznamky": 2,
+  "priloh": 0,
+  "prilohy": 0,
+  "stavba": 1,
+  "vlastni_cteni_bez_cile": 7,
+  "vlastni_cteni_jiny_predpis": 6,
+  "vlastni_cteni_vnitrnich": 114,
+  "znacek_bez_udaje_o_cili": 2,
+  "znacek_poznamek": 38,
+  "znacek_vnitrnich": 133
+ },
+ "2027-01-01": {
+  "casti": 649,
+  "esbirka_bez_cile": 3,
+  "kotev_esbirky": 274,
+  "kotev_na_jine_predpisy": 142,
+  "kotev_vnitrnich": 132,
+  "novelizacnich_paragrafu": 2,
+  "paragrafu": 48,
+  "poznamek": 31,
+  "poznamky": 2,
+  "priloh": 0,
+  "prilohy": 0,
+  "stavba": 1,
+  "vlastni_cteni_bez_cile": 7,
+  "vlastni_cteni_jiny_predpis": 6,
+  "vlastni_cteni_vnitrnich": 115,
+  "znacek_bez_udaje_o_cili": 2,
+  "znacek_poznamek": 38,
+  "znacek_vnitrnich": 134
+ },
+ "neposouzeno": 0,
+ "posouzeno": {
+  "nález": 2,
+  "pozorování": 10,
+  "v pořádku": 2
+ }
+}

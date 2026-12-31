@@ -50,8 +50,8 @@ kc=lambda x: f'{x:,.2f}'.replace(',',' ').replace('.',',').replace(',00','')+' K
 pz=kontrola.pozastaveno(65_000_000,400_000_000,65_000_000-249_999,400_000_000,False); po=kontrola.sazba*kontrola.rozdil(65_000_000,400_000_000)
 ZAK={'243-2000-rozpoctove-urceni-dani':[kc(float(pz)),kc(float(po))]+['0'+str(float(x)).replace('.',',')[1:].ljust(5,'0') for x in kontrola.obce_vahy+kontrola.kraje_vahy],'23-2017-rozpoctova-odpovednost':[kc(float(po)),f"za {v['roky_na_polovinu']} let",kc(v['zbytek_po_10_letech'])],'218-2000-rozpoctova-pravidla':[f"{v['nejkratsi_lhuta']} až {v['nejdelsi_lhuta']} dnů"],'250-2000-uzemni-rozpocty':[],'90-1995-jednaci-rad-snemovny':[]}
 for z,texty in ZAK.items():
-    q=(root.parents[1]/'zakony'/z/'README.md').read_text('utf8').replace('\xa0',' '); r=next(r for r in odk if r[0].startswith('_'.join(z.split('-')[:2])+'_'))
-    chybi+=[f'{z}: {x}' for x in [*texty,f'{r[1]} odkaz'] if x not in q]
+    q=(root.parents[1]/'zakony'/z/'README.md').read_text('utf8').replace('\xa0',' ')
+    chybi+=[f'{z}: {x}' for x in texty if x not in q]   # počty odkazů skládá přehled každého zákona sám
 # P6: čísla o skutečných obcích v textech musí odpovídat souhrnům
 Q=json.loads((root/'P6/obce.json').read_text('utf8')); az=lambda x: f'{x[0]} až {x[1]}' if x[0]!=x[1] else str(x[0]); N=Q['nesplnily']; r25=N['2025']
 nespl=lambda y: f"{N[y]['urad']} | {az(N[y]['podle_splatek'])} | {az(N[y]['podle_cisteho_snizeni'])} |"

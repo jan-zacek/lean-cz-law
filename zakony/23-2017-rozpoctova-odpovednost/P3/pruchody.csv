@@ -1,0 +1,8 @@
+﻿č.;proces;cesta;ustanovení
+1;dluh obce nebo kraje;rozvahový den → [konec] dluh v mezi;§ 17 odst. 1
+2;dluh obce nebo kraje;rozvahový den → povinnost snížit dluh → [konec] povinnost splněna;§ 17 odst. 2 | § 17 odst. 2
+3;dluh obce nebo kraje;rozvahový den → povinnost snížit dluh → pozastavení převodu daní → [konec] další postup je v jiném zákoně;§ 17 odst. 2 | § 17 odst. 3 | § 17 odst. 3
+4;dluhová brzda;vyhlášená výše zadlužení → [konec] bez opatření;§ 14 + § 16
+5;dluhová brzda;vyhlášená výše zadlužení → opatření podle § 14 → [konec] opatření se neuplatní;§ 14 | § 15 odst. 1
+6;dluhová brzda;vyhlášená výše zadlužení → opatření podle § 14 → [konec] vyrovnané rozpočty;§ 14 | § 14
+7;dluhová brzda;vyhlášená výše zadlužení → návrh podle pravidel EU → [konec] opatření ke snížení dluhu;§ 16 | § 16

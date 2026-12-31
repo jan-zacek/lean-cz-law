@@ -1,0 +1,16 @@
+{
+ "vse_ok": true,
+ "chyby": [],
+ "lisi_se_od_ulozenych": [],
+ "nevysvetlene": [],
+ "preskoceno": [],
+ "proces": {
+  "procesu": 1,
+  "stavu": 10,
+  "prechodu": 11,
+  "citatu": 14,
+  "lhut": 6,
+  "pruchodu": 9
+ },
+ "posouzeno": {}
+}

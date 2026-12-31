@@ -1,0 +1,16 @@
+﻿č.;proces;cesta;ustanovení
+1;obrana dodavatele;úkon zadavatele → námitky → [konec] námitkám vyhověno;§ 242 odst. 1 + § 242 odst. 2 | § 245 odst. 1
+2;obrana dodavatele;úkon zadavatele → námitky → námitky odmítnuty → návrh Úřadu → řízení u Úřadu → [konec] návrh vzat zpět;§ 242 odst. 1 + § 242 odst. 2 | § 245 odst. 1 + § 245 odst. 2 | § 251 odst. 2 | § 255 odst. 1 + § 246 odst. 1 písm. d) | § 255 odst. 4
+3;obrana dodavatele;úkon zadavatele → námitky → námitky odmítnuty → návrh Úřadu → řízení u Úřadu → [konec] návrh zamítnut, kauce propadla;§ 242 odst. 1 + § 242 odst. 2 | § 245 odst. 1 + § 245 odst. 2 | § 251 odst. 2 | § 255 odst. 1 + § 246 odst. 1 písm. d) | § 255 odst. 3 písm. a)
+4;obrana dodavatele;úkon zadavatele → námitky → námitky odmítnuty → návrh Úřadu → řízení u Úřadu → [konec] návrhu vyhověno, kauce se vrací;§ 242 odst. 1 + § 242 odst. 2 | § 245 odst. 1 + § 245 odst. 2 | § 251 odst. 2 | § 255 odst. 1 + § 246 odst. 1 písm. d) | § 255 odst. 6
+5;obrana dodavatele;úkon zadavatele → námitky → námitky odmítnuty → návrh Úřadu → [konec] řízení zastaveno;§ 242 odst. 1 + § 242 odst. 2 | § 245 odst. 1 + § 245 odst. 2 | § 251 odst. 2 | § 257 písm. c)
+6;obrana dodavatele;úkon zadavatele → námitky → námitky odmítnuty → [konec] smlouvu lze uzavřít;§ 242 odst. 1 + § 242 odst. 2 | § 245 odst. 1 + § 245 odst. 2 | § 246 odst. 1 písm. c)
+7;obrana dodavatele;úkon zadavatele → námitky → zadavatel nerozhodl → návrh Úřadu → řízení u Úřadu → [konec] návrh vzat zpět;§ 242 odst. 1 + § 242 odst. 2 | § 245 odst. 5 | § 251 odst. 3 | § 255 odst. 1 + § 246 odst. 1 písm. d) | § 255 odst. 4
+8;obrana dodavatele;úkon zadavatele → námitky → zadavatel nerozhodl → návrh Úřadu → řízení u Úřadu → [konec] návrh zamítnut, kauce propadla;§ 242 odst. 1 + § 242 odst. 2 | § 245 odst. 5 | § 251 odst. 3 | § 255 odst. 1 + § 246 odst. 1 písm. d) | § 255 odst. 3 písm. a)
+9;obrana dodavatele;úkon zadavatele → námitky → zadavatel nerozhodl → návrh Úřadu → řízení u Úřadu → [konec] návrhu vyhověno, kauce se vrací;§ 242 odst. 1 + § 242 odst. 2 | § 245 odst. 5 | § 251 odst. 3 | § 255 odst. 1 + § 246 odst. 1 písm. d) | § 255 odst. 6
+10;obrana dodavatele;úkon zadavatele → námitky → zadavatel nerozhodl → návrh Úřadu → [konec] řízení zastaveno;§ 242 odst. 1 + § 242 odst. 2 | § 245 odst. 5 | § 251 odst. 3 | § 257 písm. c)
+11;obrana dodavatele;úkon zadavatele → námitky → zadavatel nerozhodl → [konec] návrh by byl opožděný;§ 242 odst. 1 + § 242 odst. 2 | § 245 odst. 5 | § 257 písm. e)
+12;obrana dodavatele;úkon zadavatele → [konec] právo podat námitky zaniklo;§ 243 + § 242 odst. 1
+13;zákaz plnění smlouvy;smlouva uzavřená v rozporu se zákonem → návrh na zákaz plnění → řízení o zákazu plnění → [konec] řízení zastaveno;§ 254 odst. 3 | § 254 odst. 5 + § 255 odst. 1 | § 257 písm. l)
+14;zákaz plnění smlouvy;smlouva uzavřená v rozporu se zákonem → návrh na zákaz plnění → řízení o zákazu plnění → [konec] rozhodnutí o zákazu plnění;§ 254 odst. 3 | § 254 odst. 5 + § 255 odst. 1 | § 254 odst. 1
+15;zákaz plnění smlouvy;smlouva uzavřená v rozporu se zákonem → [konec] návrh už nelze podat;§ 254 odst. 3

@@ -1,0 +1,46 @@
+{
+ "cisloCastky": "20",
+ "datumCasVyhlaseni": "1995-06-05T00:00:00.000+02:00",
+ "datumUcinnostiOd": "1995-08-01",
+ "datumUcinnostiZneniOd": "2026-09-15",
+ "dokumentBaseId": 31891,
+ "druhPravnihoAktuKod": "SMISNOV",
+ "eli": "/eli/cz/sb/1995/90/2026-09-15",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "90/1995 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Zákon o jednacím řádu Poslanecké sněmovny",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "47/2000 Sb.",
+   "staleUrl": "/sb/2000/47"
+  },
+  {
+   "kodDokumentuSbirky": "157/2026 Sb.",
+   "staleUrl": "/sb/2026/157"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 1995,
+ "sablonaHierarchieKod": "SABL_SMIS_NOVELA_ZAKON",
+ "sadaDokumentuKod": "sb6",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/1995/90/2026-09-15",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "AKTUALNI",
+ "uplnaCitace": "Zákon č. 90/1995 Sb., o jednacím řádu Poslanecké sněmovny",
+ "uplnaCitaceSNovelami": "Zákon č. 90/1995 Sb., o jednacím řádu Poslanecké sněmovny ve znění zákona č. 47/2000 Sb., zákona č. 39/2001 Sb., zákona č. 78/2002 Sb., zákona č. 192/2002 Sb., zákona č. 282/2004 Sb., zákona č. 359/2004 Sb., zákona č. 482/2004 Sb., zákona č. 167/2005 Sb., zákona č. 205/2006 Sb., zákona č. 573/2006 Sb., zákona č. 162/2009 Sb., zákona č. 402/2009 Sb., zákona č. 265/2011 Sb., zákona č. 375/2011 Sb., zákona č. 275/2012 Sb., zákona č. 265/2014 Sb., zákona č. 300/2017 Sb., zákona č. 277/2019 Sb., zákona č. 167/2020 Sb., zákona č. 484/2020 Sb., zákona č. 225/2023 Sb., zákona č. 346/2023 Sb., zákona č. 169/2025 Sb. a zákona č. 157/2026 Sb.",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Zákon č. 90/1995 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": false,
+ "zobrazitRegistrPravAPovinnosti": false,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}

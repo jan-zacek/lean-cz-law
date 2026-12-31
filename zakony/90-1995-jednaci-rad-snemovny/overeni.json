@@ -1,0 +1,32 @@
+{
+ "vse_ok": true,
+ "chyby": [],
+ "lisi_se_od_ulozenych": [],
+ "nevysvetlene": [],
+ "preskoceno": [],
+ "vet": 14,
+ "porovnano": {
+  "H": 779,
+  "P": 240,
+  "V": 1287,
+  "Z": 126
+ },
+ "porovnanych_radku": 2432,
+ "rozdilu": 0,
+ "cisla": {
+  "rozdeleni": 1287,
+  "prebyva_misto": 65,
+  "z_toho_urci_nejmensi_zbytek": 0
+ },
+ "proces": {
+  "procesu": 2,
+  "stavu": 21,
+  "prechodu": 29,
+  "citatu": 39,
+  "lhut": 10,
+  "pruchodu": 37
+ },
+ "posouzeno": {
+  "pozorování": 5
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "ciselnych_mezi": 0,
+ "da_se_pocitat": 11,
+ "lhut": 19,
+ "lhuty_podle_delky": {
+  "1 měsíce": 1,
+  "10 let": 1,
+  "2 měsíců": 3,
+  "3 let": 1,
+  "5 let": 2,
+  "6 let": 2,
+  "6 měsíců": 2,
+  "60 dnů": 1
+ },
+ "porovnano": 5,
+ "posuzuje_clovek": 21,
+ "ustanoveni": 37,
+ "ustanoveni_s_lhutou": 11,
+ "ustanoveni_s_prestupkem": 0,
+ "zmocneni": 0,
+ "zneni": "2026-08-29"
+}

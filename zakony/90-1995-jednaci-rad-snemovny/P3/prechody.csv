@@ -1,0 +1,30 @@
+﻿proces;z;do;podmínka;lhůta;ustanovení;citát
+návrh zákona;návrh předložen předsedovi;stanovisko vlády;navrhovatelem není vláda;do 30 dnů od doručení žádosti;§ 87 odst. 2;aby se do 30 dnů od doručení žádosti k návrhu svým stanoviskem vyjádřila
+návrh zákona;návrh předložen předsedovi;organizační výbor;navrhovatelem je vláda;;§ 87 odst. 1;Ten jej postoupí organizačnímu výboru
+návrh zákona;stanovisko vlády;organizační výbor;vláda se vyjádřila, nebo lhůta uplynula;;§ 88 odst. 1;nebo nevyjádří-li se vláda k takovému návrhu do 30 dnů od doručení žádosti
+návrh zákona;organizační výbor;první čtení;výbor doporučí zařazení, jinak rozhodne předseda;do 15 dnů;§ 88 odst. 1 + § 88 odst. 3;doporučí do 15 dnů organizační výbor předsedovi Sněmovny | zařadí předseda návrh zákona do návrhu pořadu schůze Sněmovny bez doporučení
+návrh zákona;první čtení;Senát;souhlas už v prvním čtení, bez námitky dvou klubů nebo 50 poslanců;;§ 90 odst. 3 + § 90 odst. 6 + § 97 odst. 1;nejméně 2 poslanecké kluby nebo 50 poslanců | zda s návrhem zákona vyslovuje souhlas | zašle její předseda bez zbytečného odkladu Senátu
+návrh zákona;první čtení;[konec] vráceno navrhovateli;;;§ 90 odst. 7;že vrátí návrh zákona navrhovateli k dopracování
+návrh zákona;první čtení;[konec] návrh zamítnut;;;§ 90 odst. 7;nebo že jej zamítne
+návrh zákona;první čtení;projednání ve výboru;přikázáno výboru;60 dnů, zkrátit až o 30 dnů, prodloužit až o 20 dnů;§ 90 odst. 7 + § 91;přikáže návrh zákona k projednání garančnímu výboru | je 60 dnů od rozhodnutí o jeho přikázání
+návrh zákona;projednání ve výboru;druhé čtení;usnesení výboru doručeno poslancům;nejméně 24 hodin předem;§ 92 odst. 2 + § 93 odst. 1;nejméně 24 hodin před zahájením druhého čtení | V druhém čtení uvede návrh zákona navrhovatel
+návrh zákona;druhé čtení;projednání ve výboru;vráceno garančnímu výboru;;§ 93 odst. 2 + § 94 odst. 3;vrátit návrh zákona garančnímu výboru k novému projednání
+návrh zákona;druhé čtení;třetí čtení;souhrn pozměňovacích návrhů doručen;nejdříve za 14 dnů, zkrátit nejvýše na 7 dnů;§ 95 odst. 1;nejdříve za 14 dnů od doručení souhrnu | nejvýše na 7 dnů
+návrh zákona;třetí čtení;druhé čtení;opakování druhého čtení;;§ 95 odst. 2;podat návrh na opakování druhého čtení
+návrh zákona;třetí čtení;[konec] návrh zamítnut;;;§ 95 odst. 3;hlasuje nejdříve o návrzích na zamítnutí návrhu zákona
+návrh zákona;třetí čtení;Senát;Sněmovna vyslovila souhlas;;§ 95 odst. 3 + § 97 odst. 1;zda s návrhem zákona vyslovuje souhlas | zašle její předseda bez zbytečného odkladu Senátu
+návrh zákona;Senát;prezident;schváleno, Senát se nezabývá, nebo se neusnesl;do 30 dnů;§ 97 odst. 2 + § 98 odst. 1;nebo se k němu do 30 dnů od jeho postoupení neusnese | postoupí přijatý zákon prezidentu republiky
+návrh zákona;Senát;nové hlasování Sněmovny;Senát zamítl nebo vrátil;nejdříve za deset dnů;§ 97 odst. 3 + § 97 odst. 4;nejdříve však za deset dnů od doručení usnesení poslancům | nejdříve však za deset dnů od doručení poslancům
+návrh zákona;nové hlasování Sněmovny;prezident;přijato ve znění Senátu, nebo nadpoloviční většinou všech poslanců;;§ 97 odst. 3 + § 97 odst. 4 + § 97 odst. 5;schválí-li jej Sněmovna nadpoloviční většinou všech poslanců | vysloví souhlas s návrhem Senátu
+návrh zákona;nové hlasování Sněmovny;[konec] zákon nepřijat;většina chybí;;§ 97 odst. 5;Návrh zákona je přijat, schválí-li jej Sněmovna nadpoloviční většinou všech poslanců
+návrh zákona;prezident;[konec] zákon se vyhlásí;prezident zákon nevrátí;do 15 dnů;§ 98 odst. 2;do 15 dnů ode dne, kdy mu byl postoupen
+návrh zákona;prezident;hlasování o vráceném zákoně;prezident zákon vrátí;do 15 dnů, hlasuje se nejdříve za deset dnů;§ 98 odst. 2;nejdříve však za deset dnů od jeho doručení poslancům
+návrh zákona;hlasování o vráceném zákoně;[konec] zákon se vyhlásí;nadpoloviční většina všech poslanců;;§ 98 odst. 2;Setrvá-li Sněmovna na vráceném zákonu nadpoloviční většinou všech poslanců, zákon se vyhlásí
+návrh zákona;hlasování o vráceném zákoně;[konec] zákon nepřijat;většina chybí;;§ 98 odst. 2;Jinak platí, že zákon nebyl přijat
+obsazení výboru;návrhy klubů;výpočet míst;;nejpozději 24 hodin přede dnem volby;příloha č. 2 čl. 5 bod 3;nejpozději 24 hodin přede dnem volby
+obsazení výboru;výpočet míst;výpočet míst;nelze rozhodnout, výbor se zvětší o 1;;příloha č. 2 čl. 5 bod 5;zvětší se počet členů výboru (komise) o 1 a postupuje se znovu
+obsazení výboru;výpočet míst;hlasování Sněmovny;místa přidělena;;příloha č. 2 čl. 5 bod 7;předloží volební komise Sněmovně ke schválení
+obsazení výboru;hlasování Sněmovny;[konec] výbor ustaven;;;příloha č. 2 čl. 5 bod 7;Potvrdí-li Sněmovna předložený návrh, je výbor ustaven
+obsazení výboru;hlasování Sněmovny;nový návrh;návrh nepotvrzen;;příloha č. 2 čl. 5 bod 7;požádá poslanecké kluby, aby se věcí znovu zabývaly
+obsazení výboru;nový návrh;[konec] výbor ustaven;;;příloha č. 2 čl. 5 bod 7;Potvrdí-li Sněmovna předložený návrh, je výbor ustaven
+obsazení výboru;nový návrh;[konec] schůze přerušena;ani nový návrh nepotvrzen, zákon další krok neurčuje;;příloha č. 2 čl. 5 bod 8;přeruší se schůze Sněmovny k vyřešení sporných otázek

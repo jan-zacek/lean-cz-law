@@ -1,3 +1,5 @@
 ﻿soubor;predpis;zneni;status;role;bajtu;sha256;stazeno;zdroj
 245_2000_vyhlasene.jsonl;245/2000 Sb.;vyhlášené;informativní znění;text po fragmentech, vstup P1;9942;c4f4bc44cf6ca393cf4662b8f044448f75a8deee7696f0b43d7dcb73013a207a;2026-12-17;https://e-sbirka.gov.cz/sb/2000/245/0000-00-00
 245_2000_zneni_2026-05-13.jsonl;245/2000 Sb.;2026-05-13;informativní znění;text po fragmentech, vstup P1;12472;cc3f0a9c2d73457bd8f6898373a6ffe54953bcb3c701bd05c019bf5fa8b2fd15;2026-12-17;https://e-sbirka.gov.cz/sb/2000/245/2026-05-13
+245_2000_zneni_2026-05-13.meta.json;245/2000 Sb.;2026-05-13;informativní znění;údaje o znění;1957;ee3fbe04fd77dc2677678e1f0de563bfa9ad8e7efc2119ad0e1662adbec8fb65;2026-12-31;https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F245%2F2026-05-13
+245_2000_zneni_2026-05-13.fragmenty.json;245/2000 Sb.;2026-05-13;informativní znění;text po fragmentech;48330;499a96622dba11bd75919d430448b0f379e296f1f96af285f040032cf8f5e58e;2026-12-31;https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F245%2F2026-05-13/fragmenty

@@ -143,12 +143,9 @@ Stejné lhůty počítá zvlášť Lean a zvlášť Python. Výsledky se porovn�
 
 # Čísla v ručně psaných hodnoceních
 o=lambda n: c(P[n]['odkazu'])
+# Počty odkazů v hodnocení zákonů s vlastní kontrolou P1 skládá přehled každého zákona, tady se hlídají jen zbylé.
 KONTROLA=[(V/'README.md',[f"| {c(vse)} odkazů devíti",f"{c(s['neurčeno'])} odkazů program neurčil, {c(mimo)} vede mimo archiv",f"19 pravidel, {scen} scénářů",f"{c(komb)} kombinací",f"{pp['states']} stavů, {pp['edges']} přechodů, {pp['runs']} průchodů; s různými lhůtami {c(pru['runs'])} průchodů",f"ve {c(poc('A','VCASNY_PO_MEZI'))} průchodech",f"{p4['vet']} vět, {c(p4['shodne_celkem'])} výsledků",f'přesně na {prvni} dnech']),
- (Z/SL['218']/'README.md',[f"{o('218/2026')} odkazů",f'{mi} až {ma} dnů',f"{P['218/2026']['mimo']} odkazů vede mimo archiv",f'při prodlevě {prvni} dnů','zbývá 39 dnů']),
- (Z/SL['416']/'README.md',[f"{P['416/2009']['neurceno']} z {o('416/2009')} program neurčil"]),
- (Z/SL['127']/'README.md',[f"{o('127/2005')} odkazů"]),
- (Z/SL['500']/'README.md',[f"{o('500/2004')} odkazů, {P['500/2004']['neurceno']} program neurčil"]),
- (Z/SL['200']/'README.md',[f"{o('200/1994')} odkazů, {P['200/1994']['neurceno']} z nich program neurčil"]),
+ (Z/SL['218']/'README.md',[f'{mi} až {ma} dnů',f'při prodlevě {prvni} dnů','zbývá 39 dnů']),
  (Z/SL['219']/'README.md',[f"všech {o('219/2026')} odkazů, {P['219/2026']['mimo']} z nich vede"]),
  (Z/SL['GIA']/'README.md',[f"{s['článek GIA']} odkazů zákona č. 218/2026"])]
 assert P['219/2026']['neurceno']=='0' and len(r)==19 and pub[0]['rezerva_A']=='39'

@@ -1,0 +1,31 @@
+{
+ "vse_ok": true,
+ "chyby": [],
+ "lisi_se_od_ulozenych": [],
+ "nevysvetlene": [],
+ "preskoceno": [],
+ "vet": 5,
+ "porovnano": {
+  "C": 3,
+  "L": 3,
+  "P": 1518
+ },
+ "porovnanych_radku": 1524,
+ "rozdilu": 0,
+ "cisla": {
+  "rozhodny_obrat": 200000000
+ },
+ "proces": {
+  "procesu": 2,
+  "stavu": 17,
+  "prechodu": 18,
+  "citatu": 22,
+  "lhut": 8,
+  "pruchodu": 10
+ },
+ "posouzeno": {
+  "nález": 2,
+  "pozorování": 10,
+  "v pořádku": 2
+ }
+}

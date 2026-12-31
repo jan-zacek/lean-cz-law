@@ -1,6 +1,6 @@
 """P5: složí ../README.md a přehledy ve složkách P0 až P3 z výsledků kontrol. python -X utf8 P5/prehledy.py
 Čísla se čtou z P1/souhrn.json, P1/novela.json a P2/pokryti.json. Texty nálezů jsou tady, citáty k nim v P1/nalezy.csv."""
-import csv, json
+import csv, json, sys
 from collections import Counter
 from pathlib import Path
 r=Path(__file__).resolve().parents[1]
@@ -12,10 +12,16 @@ HLAVICKA='<!-- Tento soubor skládá P5/prehledy.py z výsledků kontrol. Ručn�
 def zapis(p,t): (r/p).write_text(HLAVICKA+t.strip()+'\n',encoding='utf8',newline='\n')
 PATA='\n\n---\n\n[Zpět na hodnocení zákona](../README.md)'
 
-zapis('README.md',f'''
-# Zákon č. 283/2021 Sb., stavební zákon: hodnocení P0 až P4
+sys.dont_write_bytecode=True; sys.path.insert(0,str(r.parents[1]/'nastroje'))
+from prehledy_zakona import Zakon,p2,p3,p4   # P2 až P4 skládá společný nástroj
+z=Zakon(r); over,pro=J('overeni.json'),J('P3/proces.json')
+if not over['vse_ok']: raise SystemExit('overeni.json hlásí chybu, nejdřív spusťte overit.py')
+SITUACE=[('výstavba sítě s velmi vysokou kapacitou','vystavba-vhcn','drobné stavby sítí bez povolení, lhůty pro rozhodnutí, zrychlené řízení a povolení uplynutím lhůty (§ 171, 196, 212 a 212a)')]
 
-Znění od 1. 12. 2026, od 1. 1. 2027 a od 1. 1. 2028, stav e-Sbírky k 29. 12. 2026. Stavba textu a vnitřní odkazy jsou prověřené ve všech třech zněních dvojím čtením. U {n(nov["overeno"])} z {n(nov["bodu"])} bodů novely je ověřeno, že nový text v cílovém ustanovení je, ne jeho přesné místo. Výpočet a proces jen v částech potřebných pro stavbu sítí.
+zapis('README.md',f'''
+# Zákon č. 283/2021 Sb., stavební zákon: hodnocení P0 až P5
+
+Znění od 1. 12. 2026, od 1. 1. 2027 a od 1. 1. 2028, stav e-Sbírky k 29. 12. 2026. Stavba textu a vnitřní odkazy jsou prověřené ve všech třech zněních dvojím čtením. U {n(nov["overeno"])} z {n(nov["bodu"])} bodů novely je ověřeno, že nový text v cílovém ustanovení je, ne jeho přesné místo. Vlastní model počítá druh stavby u domu, lhůtu pro povolení a jeho platnost. Povolení sítí počítá situace výstavba sítí.
 
 > Pracovní materiál. Neprošel právní kontrolou, není to úřední výklad.
 
@@ -178,6 +184,7 @@ Místa, která kontrola označila, ale vadou být nemusejí.
 - **O3: Přestupek cituje § 167 bez odstavce.** § 302 odst. 3 trestá porušení povinností „podle § 167 písm. a) až k)“. Od 1. 1. 2027 má § 167 dva odstavce a písmena jsou v odstavci 1. Cíl se dá určit, citace ale není přesná.
 - **O4: § 334a odst. 3 jmenuje § 185 odst. 3 písm. c).** Od 1. 1. 2027 nemá § 185 odst. 3 písmena. Věta se týká přechodného období, které skončilo 30. 6. 2024.
 - **O5: Zmocnění předbíhá ustanovení.** § 333 odst. 1 od 1. 1. 2027 zmocňuje vládu vydat nařízení k § 36 odst. 5. Ten vznikne až 1. 1. 2028. Může jít o záměr, aby nařízení bylo včas připravené.
+- **O6: Stavba u domu, které chybí jen vsakování, nemá v přílohách jasné místo.** Garáž nebo kůlna do 60 m² je drobná, když má odstup 2 m od hranice a aspoň polovina pozemku dál vsakuje (příloha č. 1 odst. 1 písm. a) bod 1). Když nesplní jen odstup, je jednoduchá (příloha č. 2 odst. 2 písm. h). Pro stavbu, která nesplní jen vsakování, podobné pravidlo není. Příklad: garáž 40 m² na pozemku 400 m² s odstupem 1 m je jednoduchá, s odstupem 2 m a vsakem 199 m² ji tyto položky neurčí. Může jít o příslušenství jednoduché stavby podle přílohy č. 2 odst. 2 písm. a), proto to není vedené jako nález.
 
 ## Výsledky podle úrovní
 
@@ -185,13 +192,13 @@ Místa, která kontrola označila, ale vadou být nemusejí.
 | --- | --- | --- |
 | [P0 Archiv](P0/) | {len(mf)} souborů: vyhlášené znění a čtyři další znění, u čtyř i úřední označení míst | text se 29. 12. 2026 shodoval s e-Sbírkou, existuje i znění od 1. 1. 2028 |
 | [P1 Odkazy](P1/) | stavba textu, {n(s[L]["kotev_esbirky"])} údajů e-Sbírky o cílech odkazů a {n(s[L]["vlastni_cteni_vnitrnich"])} cílů vnitřních odkazů přečtených z textu v lednovém znění, {n(nov["bodu"])} bodů novely, {prec["precislovani"]} přečíslování | N1 až N11, O1 až O5 |
-| [P2 Význam](P2/) | soupis {n(pok["ustanoveni"])} ustanovení, porovnání jen u {pok["porovnano"]} z nich v [situaci výstavba sítí](../../situace/vystavba-vhcn/P2/) | [souběh se zákonem č. 218/2026 Sb.](../218-2026-site-s-velmi-vysokou-kapacitou/#n2-dvě-povolení-uplynutím-lhůty-vedle-sebe) |
-| [P3 Proces](P3/) | soupis {n(pok["lhut"])} lhůt, průchody jen [zrychleným řízením](../../situace/vystavba-vhcn/P3/) | žádná slepá ulička v porovnávané části |
-| [P4 Důkazy](../../situace/vystavba-vhcn/P4/) | přezkum počítaný od zveřejnění | mezera ze zákona č. 218/2026 Sb. tu nevzniká |
+| [P2 Význam](P2/) | {n(over["porovnanych_radku"])} případů modelu proti výpočtu z textu, {pok["porovnano"]} z {n(pok["ustanoveni"])} ustanovení aspoň zčásti, část v [situaci výstavba sítí](../../situace/vystavba-vhcn/P2/) | O6, [souběh se zákonem č. 218/2026 Sb.](../218-2026-site-s-velmi-vysokou-kapacitou/#n2-dvě-povolení-uplynutím-lhůty-vedle-sebe) |
+| [P3 Proces](P3/) | {pro["prechodu"]} přechodů v {pro["procesu"]} řízeních, soupis {n(pok["lhut"])} lhůt, [zrychlené řízení](../../situace/vystavba-vhcn/P3/) v situaci | žádná slepá ulička |
+| [P4 Důkazy](P4/) | {over["vet"]} vět o modelu, přezkum počítaný od zveřejnění v [situaci](../../situace/vystavba-vhcn/P4/) | O6, mezera ze zákona č. 218/2026 Sb. tu nevzniká |
 
 ## Meze
 
-- **Zákon nemá vlastní model v Leanu.** Výpočet a proces jsou porovnané jen u {pok["porovnano"]} ustanovení z {n(pok["ustanoveni"])}. Dalších {pok["da_se_pocitat"]} obsahuje lhůtu nebo číselnou mez a porovnat by šla, zbytek posuzuje člověk.
+- **Model pokrývá jen malou část zákona.** Aspoň zčásti je porovnaných {pok["porovnano"]} ustanovení z {n(pok["ustanoveni"])}. Dalších {pok["da_se_pocitat"]} obsahuje lhůtu nebo číselnou mez a porovnat by šla, zbytek posuzuje člověk.
 - **Existující cíl neznamená správný cíl.** Kontrola pozná odkaz na ustanovení, které není, a odkaz na místo, které novela č. 215/2026 Sb. přečíslovala, když se odkazující text ve stejný den nezměnil. Nepozná odkaz, který byl věcně špatně už dřív, ani posun způsobený staršími novelami.
 - **Promítnutí novely je ověřené jen zhruba.** „Ověřeno“ znamená, že slova z bodu novely jsou někde v cílovém ustanovení. Neověřuje se jejich přesné místo ani to, že nahrazená slova zmizela.
 - **Odkazy na jiné předpisy nejsou ověřené.** V lednovém znění jich je {n(s[L]["kotev_na_jine_predpisy"])}. Cílové předpisy většinou v archivu nejsou.
@@ -263,38 +270,7 @@ Chybějící text je nález [N8](../README.md#n8-v-úplném-znění--230-odst-2-
 - {n(s[L]["kotev_na_jine_predpisy"])} odkazů na jiné předpisy se neověřovalo.
 '''+PATA)
 
-zapis('P2/README.md',f'''
-# P2 Význam: co se v zákoně dá počítat a co je porovnané
-
-**Porovnaných je {pok["porovnano"]} ustanovení z {n(pok["ustanoveni"])}. Zákon vlastní model nemá.** Tento přehled je soupis, ne kontrola správnosti.
-
-| | Ustanovení |
-| --- | ---: |
-| porovnáno v [situaci výstavba sítí](../../../situace/vystavba-vhcn/P2/) | {pok["porovnano"]} |
-| neporovnáno, obsahuje lhůtu nebo číselnou mez | {pok["da_se_pocitat"]} |
-| neporovnáno, posuzuje člověk | {pok["posuzuje_clovek"]} |
-
-[`pokryti.csv`](pokryti.csv) má řádek pro každý paragraf a přílohu znění od 1. 1. 2027: kolik obsahuje lhůt, číselných mezí, zmocnění a přestupků a v jakém je stavu. Skládá ho [`pokryti.py`](pokryti.py) hledáním v textu.
-
-V zákoně je {pok["ciselnych_mezi"]} číselných mezí (plochy, výšky, výkony), nejvíc v přílohách č. 1 až 3, které určují, co je drobná, jednoduchá a vyhrazená stavba. To je nejvhodnější část pro první vlastní model: vstupem jsou rozměry stavby, výstupem její druh a z něj plynoucí řízení.
-
-## Meze
-
-- Hledání podle slov přehlédne mez zapsanou slovy a započítá číslo, které mezí není.
-- „Posuzuje člověk“ znamená jen to, že skript v ustanovení nenašel lhůtu ani číslo.
-'''+PATA)
-
-top=', '.join(f'{k} ({v}×)' for k,v in sorted(pok["lhuty_podle_delky"].items(),key=lambda q:-q[1])[:5])
-zapis('P3/README.md',f'''
-# P3 Proces: lhůty v zákoně
-
-**{n(pok["lhut"])} lhůt a dob v {pok["ustanoveni_s_lhutou"]} ustanoveních znění od 1. 1. 2027.** Jako proces jsou zapsané jen průchody zrychleným řízením v [situaci výstavba sítí](../../../situace/vystavba-vhcn/P3/), kde kontrola slepou uličku nenašla.
-
-[`lhuty.csv`](lhuty.csv) uvádí u každé lhůty ustanovení, délku, jednotku a okolní text. Nejčastější: {top}. Soupis skládá [`../P2/pokryti.py`](../P2/pokryti.py).
-
-## Meze
-
-- Soupis neříká, od kdy lhůta běží ani co nastane po jejím uplynutí. To je práce pro tabulku přechodů, která pro celý zákon neexistuje.
-- Lhůta zapsaná slovy („do jednoho roku“) v soupisu chybí.
-'''+PATA)
+p2(z,SITUACE,['Z příloh č. 1 až 3 model počítá jen stavbu u domu. Ostatní položky drobných, jednoduchých a vyhrazených staveb porovnané nejsou.','Co je podkroví, zázemí stavby nebo podnikání, posuzuje člověk.'])
+p3(z,SITUACE,['Řízení o odstranění stavby, změně v užívání, územní plánování a řízení s posouzením vlivů na životní prostředí tabulka neobsahuje.'])
+p4(z,SITUACE,[])
 print('README složena')

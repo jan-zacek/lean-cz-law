@@ -1,0 +1,19 @@
+﻿proces;z;do;podmínka;lhůta;ustanovení;citát
+autorizace;písemná žádost;[konec] žádost zamítnuta;chybí podmínka nebo poplatek;;§ 16g odst. 2;jinak žádost zamítne
+autorizace;písemná žádost;zkouška;podmínky splněné, poplatek zaplacený;do 6 měsíců od žádosti;§ 16g odst. 2;připustí do 6 měsíců od obdržení písemné žádosti každého uchazeče
+autorizace;zkouška;opakovaná zkouška;uchazeč neuspěl;do 6 měsíců od neúspěchu;§ 16g odst. 3;je oprávněn ji jednou opakovat do 6 měsíců od neúspěšného konání zkoušky
+autorizace;opakovaná zkouška;čekání na novou žádost;uchazeč znovu neuspěl nebo nepřišel;po uplynutí 2 let;§ 16g odst. 3;může podat novou žádost o udělení autorizace až po uplynutí 2 let od neúspěšného vykonání zkoušky
+autorizace;čekání na novou žádost;[konec] nová žádost, postup začíná znovu;uplynuly dva roky;;§ 16g odst. 3;může podat novou žádost o udělení autorizace
+autorizace;čekání na novou žádost;[konec] autorizace neudělena;uchazeč novou žádost nepodá;;§ 16g odst. 3;může podat novou žádost o udělení autorizace
+autorizace;zkouška;slib;uchazeč uspěl;nejpozději do jednoho měsíce;§ 16f odst. 5;nejpozději do jednoho měsíce od úspěšného složení autorizační zkoušky
+autorizace;opakovaná zkouška;slib;uchazeč uspěl;nejpozději do jednoho měsíce;§ 16f odst. 5;nejpozději do jednoho měsíce od úspěšného složení autorizační zkoušky
+autorizace;slib;[konec] autorizace udělena a zapsána;;;§ 16f odst. 6 + § 16f odst. 7;Autorizace se uděluje ke dni složení předepsaného slibu | Komora zapíše osobu, které byla udělena autorizace, do rejstříku
+zánik a návrat autorizace;platná autorizace;[konec] autorizace zanikla;smrt nebo prohlášení za mrtvého;;§ 16i odst. 1;zemře nebo je prohlášen za mrtvého
+zánik a návrat autorizace;platná autorizace;pozastavená autorizace;trest, disciplinární opatření nebo vlastní žádost;;§ 16i odst. 6 + § 16i odst. 7;pozastaví autorizaci | může autorizovanému zeměměřickému inženýrovi pozastavit autorizaci
+zánik a návrat autorizace;pozastavená autorizace;[konec] autorizace trvá;důvod pozastavení skončil;;§ 16i odst. 6 písm. c);na dobu trvání disciplinárního opatření
+zánik a návrat autorizace;platná autorizace;odejmuto disciplinárně;;;§ 16i odst. 2 písm. b);uloženo disciplinární opatření odejmutí autorizace
+zánik a návrat autorizace;platná autorizace;odejmuto pro opakovaný přestupek;další přestupek;do 5 let od právní moci předchozí pokuty;§ 16i odst. 2 písm. e) + § 17c;opakovaně spáchá přestupek na úseku zeměměřictví | v době do 5 let od právní moci rozhodnutí
+zánik a návrat autorizace;platná autorizace;odejmuto z jiného důvodu;omezená svéprávnost, nesprávné údaje, vzdání se;;§ 16i odst. 2;komu byla omezena svéprávnost | kdo se písemně vzdá autorizace
+zánik a návrat autorizace;odejmuto disciplinárně;[konec] může žádat znovu;;po uplynutí tří let;§ 16i odst. 4;nejdříve po uplynutí tří let ode dne nabytí právní moci rozhodnutí
+zánik a návrat autorizace;odejmuto pro opakovaný přestupek;[konec] může žádat znovu;;po uplynutí pěti let;§ 16i odst. 5;nejdříve po uplynutí pěti let ode dne nabytí právní moci rozhodnutí
+zánik a návrat autorizace;odejmuto z jiného důvodu;[konec] může žádat znovu;splní-li podmínky, zákon čekání nestanoví;;§ 16f odst. 3;Komora udělí na podkladě písemné žádosti autorizaci tomu, kdo

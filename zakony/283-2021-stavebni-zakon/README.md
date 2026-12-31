@@ -1,7 +1,7 @@
 <!-- Tento soubor skládá P5/prehledy.py z výsledků kontrol. Ruční úpravy by se ztratily, měňte skript. -->
-# Zákon č. 283/2021 Sb., stavební zákon: hodnocení P0 až P4
+# Zákon č. 283/2021 Sb., stavební zákon: hodnocení P0 až P5
 
-Znění od 1. 12. 2026, od 1. 1. 2027 a od 1. 1. 2028, stav e-Sbírky k 29. 12. 2026. Stavba textu a vnitřní odkazy jsou prověřené ve všech třech zněních dvojím čtením. U 561 z 742 bodů novely je ověřeno, že nový text v cílovém ustanovení je, ne jeho přesné místo. Výpočet a proces jen v částech potřebných pro stavbu sítí.
+Znění od 1. 12. 2026, od 1. 1. 2027 a od 1. 1. 2028, stav e-Sbírky k 29. 12. 2026. Stavba textu a vnitřní odkazy jsou prověřené ve všech třech zněních dvojím čtením. U 561 z 742 bodů novely je ověřeno, že nový text v cílovém ustanovení je, ne jeho přesné místo. Vlastní model počítá druh stavby u domu, lhůtu pro povolení a jeho platnost. Povolení sítí počítá situace výstavba sítí.
 
 > Pracovní materiál. Neprošel právní kontrolou, není to úřední výklad.
 
@@ -164,6 +164,7 @@ Místa, která kontrola označila, ale vadou být nemusejí.
 - **O3: Přestupek cituje § 167 bez odstavce.** § 302 odst. 3 trestá porušení povinností „podle § 167 písm. a) až k)“. Od 1. 1. 2027 má § 167 dva odstavce a písmena jsou v odstavci 1. Cíl se dá určit, citace ale není přesná.
 - **O4: § 334a odst. 3 jmenuje § 185 odst. 3 písm. c).** Od 1. 1. 2027 nemá § 185 odst. 3 písmena. Věta se týká přechodného období, které skončilo 30. 6. 2024.
 - **O5: Zmocnění předbíhá ustanovení.** § 333 odst. 1 od 1. 1. 2027 zmocňuje vládu vydat nařízení k § 36 odst. 5. Ten vznikne až 1. 1. 2028. Může jít o záměr, aby nařízení bylo včas připravené.
+- **O6: Stavba u domu, které chybí jen vsakování, nemá v přílohách jasné místo.** Garáž nebo kůlna do 60 m² je drobná, když má odstup 2 m od hranice a aspoň polovina pozemku dál vsakuje (příloha č. 1 odst. 1 písm. a) bod 1). Když nesplní jen odstup, je jednoduchá (příloha č. 2 odst. 2 písm. h). Pro stavbu, která nesplní jen vsakování, podobné pravidlo není. Příklad: garáž 40 m² na pozemku 400 m² s odstupem 1 m je jednoduchá, s odstupem 2 m a vsakem 199 m² ji tyto položky neurčí. Může jít o příslušenství jednoduché stavby podle přílohy č. 2 odst. 2 písm. a), proto to není vedené jako nález.
 
 ## Výsledky podle úrovní
 
@@ -171,13 +172,13 @@ Místa, která kontrola označila, ale vadou být nemusejí.
 | --- | --- | --- |
 | [P0 Archiv](P0/) | 11 souborů: vyhlášené znění a čtyři další znění, u čtyř i úřední označení míst | text se 29. 12. 2026 shodoval s e-Sbírkou, existuje i znění od 1. 1. 2028 |
 | [P1 Odkazy](P1/) | stavba textu, 1 220 údajů e-Sbírky o cílech odkazů a 648 cílů vnitřních odkazů přečtených z textu v lednovém znění, 742 bodů novely, 63 přečíslování | N1 až N11, O1 až O5 |
-| [P2 Význam](P2/) | soupis 346 ustanovení, porovnání jen u 5 z nich v [situaci výstavba sítí](../../situace/vystavba-vhcn/P2/) | [souběh se zákonem č. 218/2026 Sb.](../218-2026-site-s-velmi-vysokou-kapacitou/#n2-dvě-povolení-uplynutím-lhůty-vedle-sebe) |
-| [P3 Proces](P3/) | soupis 155 lhůt, průchody jen [zrychleným řízením](../../situace/vystavba-vhcn/P3/) | žádná slepá ulička v porovnávané části |
-| [P4 Důkazy](../../situace/vystavba-vhcn/P4/) | přezkum počítaný od zveřejnění | mezera ze zákona č. 218/2026 Sb. tu nevzniká |
+| [P2 Význam](P2/) | 2 892 případů modelu proti výpočtu z textu, 7 z 346 ustanovení aspoň zčásti, část v [situaci výstavba sítí](../../situace/vystavba-vhcn/P2/) | O6, [souběh se zákonem č. 218/2026 Sb.](../218-2026-site-s-velmi-vysokou-kapacitou/#n2-dvě-povolení-uplynutím-lhůty-vedle-sebe) |
+| [P3 Proces](P3/) | 23 přechodů v 3 řízeních, soupis 155 lhůt, [zrychlené řízení](../../situace/vystavba-vhcn/P3/) v situaci | žádná slepá ulička |
+| [P4 Důkazy](P4/) | 8 vět o modelu, přezkum počítaný od zveřejnění v [situaci](../../situace/vystavba-vhcn/P4/) | O6, mezera ze zákona č. 218/2026 Sb. tu nevzniká |
 
 ## Meze
 
-- **Zákon nemá vlastní model v Leanu.** Výpočet a proces jsou porovnané jen u 5 ustanovení z 346. Dalších 91 obsahuje lhůtu nebo číselnou mez a porovnat by šla, zbytek posuzuje člověk.
+- **Model pokrývá jen malou část zákona.** Aspoň zčásti je porovnaných 7 ustanovení z 346. Dalších 89 obsahuje lhůtu nebo číselnou mez a porovnat by šla, zbytek posuzuje člověk.
 - **Existující cíl neznamená správný cíl.** Kontrola pozná odkaz na ustanovení, které není, a odkaz na místo, které novela č. 215/2026 Sb. přečíslovala, když se odkazující text ve stejný den nezměnil. Nepozná odkaz, který byl věcně špatně už dřív, ani posun způsobený staršími novelami.
 - **Promítnutí novely je ověřené jen zhruba.** „Ověřeno“ znamená, že slova z bodu novely jsou někde v cílovém ustanovení. Neověřuje se jejich přesné místo ani to, že nahrazená slova zmizela.
 - **Odkazy na jiné předpisy nejsou ověřené.** V lednovém znění jich je 472. Cílové předpisy většinou v archivu nejsou.

@@ -1,0 +1,26 @@
+{
+ "vse_ok": true,
+ "chyby": [],
+ "lisi_se_od_ulozenych": [],
+ "nevysvetlene": [],
+ "preskoceno": [],
+ "vet": 8,
+ "porovnano": {
+  "D": 9496,
+  "V": 300,
+  "Y": 366
+ },
+ "porovnanych_radku": 10162,
+ "rozdilu": 0,
+ "cisla": {
+  "statnich": 7,
+  "ostatnich": 7,
+  "svatku_v_roce": 13,
+  "vyznamnych": 20,
+  "nejdelsi_posun": 5,
+  "nejvic_pracovnich": 253,
+  "nejmene_pracovnich": 250,
+  "pracovnich_2027": 252
+ },
+ "posouzeno": {}
+}
