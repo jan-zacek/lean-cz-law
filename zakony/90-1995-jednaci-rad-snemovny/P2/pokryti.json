@@ -1,0 +1,22 @@
+{
+ "ciselnych_mezi": 0,
+ "da_se_pocitat": 37,
+ "lhut": 72,
+ "lhuty_podle_delky": {
+  "00 hodin": 4,
+  "14 dnů": 3,
+  "15 dnů": 7,
+  "19 hodin": 3,
+  "20 dnů": 3,
+  "24 hodin": 15,
+  "30 dnů": 14,
+  "9 hodin": 3
+ },
+ "porovnano": 3,
+ "posuzuje_clovek": 117,
+ "ustanoveni": 157,
+ "ustanoveni_s_lhutou": 40,
+ "ustanoveni_s_prestupkem": 2,
+ "zmocneni": 0,
+ "zneni": "2026-09-15"
+}

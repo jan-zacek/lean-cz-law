@@ -1,0 +1,43 @@
+{
+ "cisloCastky": "135",
+ "datumCasVyhlaseni": "2009-11-27T00:00:00.000+01:00",
+ "datumUcinnostiOd": "2009-11-27",
+ "datumUcinnostiZneniDo": "2026-12-31",
+ "datumUcinnostiZneniOd": "2026-12-01",
+ "dokumentBaseId": 46783,
+ "druhPravnihoAktuKod": "NOPRAKT",
+ "eli": "/eli/cz/sb/2009/416/2026-12-01",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "416/2009 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Zákon o urychlení výstavby strategicky významné infrastruktury",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "215/2026 Sb.",
+   "staleUrl": "/sb/2026/215"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2009,
+ "sablonaHierarchieKod": "SABL_NOVY_PA_ZAKON",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2009/416/2026-12-01",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "AKTUALNI",
+ "uplnaCitace": "Zákon č. 416/2009 Sb., o urychlení výstavby strategicky významné infrastruktury",
+ "uplnaCitaceSNovelami": "Zákon č. 416/2009 Sb., o urychlení výstavby strategicky významné infrastruktury",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Zákon č. 416/2009 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": false,
+ "zobrazitRegistrPravAPovinnosti": true,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}

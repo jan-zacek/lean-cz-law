@@ -22,6 +22,7 @@ Repozitář přepisuje české zákony do Leanu 4 a prověřuje je od úředníh
 | Postup pro další zákon nebo nové znění, krok za krokem | skill [`novy-zakon`](.agents/skills/novy-zakon/SKILL.md) |
 | Stažení znění z e-Sbírky do archivu | `nastroje/stahni.py` |
 | Hledání, citace a souvislosti v archivu | `nastroje/zakon.py`, jeho zkouška je `nastroje/zkouska.py` |
+| Společné kontroly zákona | `nastroje/`: `odkazy_zakona.py` (P1), `pokryti_zakona.py` (P2), `proces.py` (P3), `overit_zakon.py`, `prehledy_zakona.py` (P5) |
 | Podobné projekty | [`docs/prehled-projektu.md`](docs/prehled-projektu.md) |
 
 Začněte README zákona, potom otevřete přehled úrovně, které se úkol týká. Soubory `*.fragmenty.json` mají až 3 MB. Nečtěte je celé, hledejte v nich skriptem `nastroje/zakon.py`.
@@ -43,11 +44,13 @@ zakony/<číslo>-<rok>-<krátký-název>/
   P6/            dopady na rozpočty a poplatníky
 ```
 
-Vzorem je [`zakony/338-1992-dan-z-nemovitych-veci`](zakony/338-1992-dan-z-nemovitych-veci/).
+Nejúplnější je [`zakony/338-1992-dan-z-nemovitych-veci`](zakony/338-1992-dan-z-nemovitych-veci/). Má vlastní skripty, protože porovnává i formulář. Pro další zákon je lepší vzor [`zakony/250-2000-uzemni-rozpocty`](zakony/250-2000-uzemni-rozpocty/), který stojí na společných skriptech.
 
 ### Zákon bez vlastního modelu
 
-Zákon, u kterého se prověřují jen odkazy nebo který je podkladem pro životní situaci, má pouze `README.md`, `P0/` a podle potřeby `P1/nalezy.csv`. Skripty `overit.py` a `P5/prehledy.py` nepotřebuje. Když je má, volají se stejně jako u zákona s modelem; vzorem je [`zakony/283-2021-stavebni-zakon`](zakony/283-2021-stavebni-zakon/). Otisky a citáty všech zákonů kontroluje společný `zakony/citaty.py`.
+Novela, vyhláška nebo jiný předpis, který je jen podkladem, má pouze `README.md`, `P0/` a podle potřeby `P1/nalezy.csv`. Skripty `overit.py` a `P5/prehledy.py` nepotřebuje.
+
+Platný zákon je má i tehdy, když jeho výpočet a důkazy leží v situaci. Složky `jadro/` a `P4/` pak chybí a přehled na situaci odkáže. Model neduplikujte. Otisky a citáty všech zákonů kontroluje společný `zakony/citaty.py`.
 
 ### Životní situace
 
@@ -148,7 +151,7 @@ Bez `/fragmenty` vrátí údaje o předpisu. Delší předpisy mají víc strán
 
 1. **`lakefile.toml`:** přidejte `lean_lib` pro jádro a pro věty z P4 a obě jména zapište do `defaultTargets`. Názvy souborů `.lean` musí být v celém repozitáři jedinečné. `Audit` a `Overeni` už jsou obsazené.
 2. **Povinné skripty.** Automatický běh je u každého zákona s modelem volá takto a chyba musí vrátit nenulový kód:
-   - `P1/nalezy.py` bez parametrů,
+   - `P1/nalezy.py` bez parametrů, pokud ho zákon má,
    - `overit.py <cesta k lean> <prázdná složka>`,
    - `P5/prehledy.py` bez parametrů, zapíše README zákona a přehledy ve složkách.
 3. **Výsledky musí být opakovatelné.** Náhodné případy generujte s pevným začátkem (`random.Random(…)`) a do README nedávejte čas běhu.
@@ -157,15 +160,25 @@ Bez `/fragmenty` vrátí údaje o předpisu. Delší předpisy mají víc strán
 
 ### Co se dá převzít
 
-| Soubor ze vzorového zákona | Co upravit |
+Kontroly P1, P3, souhrn i přehledy jsou společné v `nastroje/`. Ve složce zákona je jen krátký skript, který je zavolá:
+
+| Ve složce zákona | Co do něj patří |
 |---|---|
-| `P1/odkazy.py` | cestu ke zdroji, cesty k modelu, vynechaná písmena v označení |
-| `P1/odkazy.py` ze stavebního zákona (zákon bez modelu) | skript běží beze změny, číslo předpisu čte z názvu složky; znění vyjmenujte v `P1/zneni.txt` a závěry pište do `P1/posouzeni.csv`. Na jiném zákoně označí i zvláštnosti, které je potřeba posoudit nebo ve skriptu ošetřit |
+| `P1/odkazy.py`, `P1/zneni.txt`, `P1/posouzeni.csv` | volání společné kontroly, seznam znění a závěr ke každému označenému řádku |
+| `P2/kontrola.py` | nezávislý výpočet z textu zákona: `radky()`, `VSTUPU`, `POPIS`, případně `cisla()` |
+| `P2/porovnano.csv` | která ustanovení jsou porovnaná a kde |
+| `P3/prechody.csv` | tabulka řízení, u každého přechodu ustanovení a doslovný citát |
+| `overit.py` | otisk jádra a názvy modulů, případně čísla, která musí být v README |
+| `P5/prehledy.py` | odkazy na situace a meze, které společný text neobsahuje |
+
+V README zákona společný skript skládá jen oddíl „Výsledky podle úrovní“. Ostatní text je ruční.
+
+Z jednotlivých zákonů se dá převzít:
+
+| Soubor | Co upravit |
+|---|---|
 | `P1/novela.py`, `P1/precislovani.py` ze stavebního zákona | cestu k novele, článek s body, čtení článku o účinnosti a seznam znění |
-| `P4/over.py` | názvy souborů jádra a jméno první věty mezi protipříklady |
-| `P3/proces.py` | tabulku přechodů |
-| `overit.py` | otisk jádra a seznam kontrol; část, která pouští původní `verify.py`, patří jen ke vzorovému zákonu |
-| `P5/prehledy.py`, `P5/zprava.py` | texty; pomocné funkce pro tabulky a čísla zůstanou |
+| porovnání s úředním formulářem z daně z nemovitých věcí (`P2`) | celé znovu podle formuláře, převzít se dá jen postup |
 
 Výpočty v `P2` a model v `jadro/` nepřebírejte, patří k jednomu zákonu.
 

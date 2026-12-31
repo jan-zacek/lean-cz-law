@@ -1,0 +1,34 @@
+{
+ "vse_ok": true,
+ "chyby": [],
+ "lisi_se_od_ulozenych": [],
+ "nevysvetlene": [],
+ "preskoceno": [],
+ "vet": 7,
+ "porovnano": {
+  "J": 600,
+  "K": 613,
+  "L": 31,
+  "R": 31
+ },
+ "porovnanych_radku": 1275,
+ "rozdilu": 0,
+ "cisla": {
+  "kauce_od": 50000,
+  "kauce_do": 10000000,
+  "okno_dnu": 10
+ },
+ "proces": {
+  "procesu": 2,
+  "stavu": 20,
+  "prechodu": 19,
+  "citatu": 26,
+  "lhut": 9,
+  "pruchodu": 15
+ },
+ "posouzeno": {
+  "nález": 4,
+  "pozorování": 4,
+  "v pořádku": 2
+ }
+}

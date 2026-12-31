@@ -207,9 +207,9 @@
 § 195;Rozhodnutí o záměru;neporovnáno, posuzuje člověk;;6;598;0;0;0;0
 § 195a;Přezkum rozhodnutí v přezkumném řízení;neporovnáno, dá se počítat;lhůty;6;332;3;0;0;0
 § 195b;Obnova řízení;neporovnáno, dá se počítat;lhůty;6;393;3;0;0;0
-§ 196;Lhůta pro vydání rozhodnutí;porovnáno v situaci výstavba sítí: lhůty pro rozhodnutí;lhůty;6;958;4;0;0;0
+§ 196;Lhůta pro vydání rozhodnutí;porovnáno v modelu zákona: druh stavby a důvod prodloužení → nejdelší lhůta pro rozhodnutí;lhůty;6;958;4;0;0;0
 § 197;Povolení;neporovnáno, posuzuje člověk;;6;1126;0;0;0;0
-§ 198;Platnost povolení;neporovnáno, dá se počítat;lhůty;6;1631;6;0;0;0
+§ 198;Platnost povolení;"porovnáno v modelu zákona: druh stavby a doba určená úřadem → platnost povolení; doba na dokončení zahájené stavby; nejdelší jedno prodloužení platnosti";lhůty;6;1631;6;0;0;0
 § 199;Přechod povolení;neporovnáno, posuzuje člověk;;6;208;0;0;0;0
 § 200;Změna a zrušení povolení;neporovnáno, posuzuje člověk;;6;688;0;0;0;0
 § 200a;;neporovnáno, posuzuje člověk;;6;164;0;0;0;0
@@ -336,8 +336,8 @@
 § 334a;;neporovnáno, posuzuje člověk;;12;1510;0;0;0;0
 § 334b;Použití informačních systémů v přechodném období;neporovnáno, posuzuje člověk;;12;1985;0;0;0;0
 § 335;;neporovnáno, posuzuje člověk;;13;364;0;0;0;0
-příloha č. 1;Drobné stavby;porovnáno v situaci výstavba sítí: drobné stavby sítí;lhůty, číselné meze;přílohy;15127;1;51;0;0
-příloha č. 2;Jednoduché stavby;neporovnáno, dá se počítat;číselné meze;přílohy;3984;0;29;0;0
+příloha č. 1;Drobné stavby;porovnáno v modelu zákona: účel a rozměry stavby u domu → drobná, jednoduchá, nebo podle těchto položek neurčeno;lhůty, číselné meze;přílohy;15127;1;51;0;0
+příloha č. 2;Jednoduché stavby;porovnáno v modelu zákona: účel a rozměry stavby u domu → drobná, jednoduchá, nebo podle těchto položek neurčeno;číselné meze;přílohy;3984;0;29;0;0
 příloha č. 3;Vyhrazené stavby;neporovnáno, dá se počítat;číselné meze;přílohy;2949;0;5;0;0
 příloha č. 4;;neporovnáno, posuzuje člověk;;přílohy;4854;0;0;0;0
 příloha č. 5;Obsah a struktura politiky územního rozvoje;neporovnáno, posuzuje člověk;;přílohy;1718;0;0;0;0

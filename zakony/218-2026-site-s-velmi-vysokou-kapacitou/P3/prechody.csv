@@ -1,0 +1,12 @@
+﻿proces;z;do;podmínka;lhůta;ustanovení;citát
+povolení uplynutím lhůty;žádost podaná;výzva k odstranění vad;žádost má vady;do 20 pracovních dnů;§ 9 odst. 1;nejpozději do 20 pracovních dnů ode dne podání žádosti vyzve žadatele
+povolení uplynutím lhůty;žádost podaná;bezvadná žádost;bez vad, nebo úřad výzvu včas nevypravil;;§ 9 odst. 2;považuje se žádost od počátku za bezvadnou
+povolení uplynutím lhůty;výzva k odstranění vad;bezvadná žádost;vady odstraněny;do 20 pracovních dnů od doručení výzvy;§ 9 odst. 1 + § 10 odst. 1;ve lhůtě 20 pracovních dnů ode dne doručení výzvy tyto vady odstranil | ode dne podání bezvadné žádosti
+povolení uplynutím lhůty;výzva k odstranění vad;[konec] řízení zastaveno podle správního řádu;vady trvají, následek je v § 66 správního řádu;;§ 9 odst. 1;tyto vady odstranil
+povolení uplynutím lhůty;bezvadná žádost;[konec] úřad rozhodl;;do 60 dnů, prodloužit až o 60 dnů;§ 10;do 60 dnů ode dne podání bezvadné žádosti | prodloužit až o 60 dnů
+povolení uplynutím lhůty;bezvadná žádost;záměr povolen uplynutím lhůty;úřad nerozhodl;;§ 11 odst. 1;považuje se tento záměr za povolený
+povolení uplynutím lhůty;záměr povolen uplynutím lhůty;osvědčení zveřejněno;;do 5 pracovních dnů, na desce nejméně 15 dnů;§ 11 odst. 2;správní orgán o tom vydá žadateli do 5 pracovních dnů osvědčení | nejméně po dobu 15 dnů
+povolení uplynutím lhůty;osvědčení zveřejněno;[konec] povolení trvá;podnět nepodán, přezkum z moci úřední není přípustný;;§ 11 odst. 3;není přípustné, pokud k němu nebyl podán podnět
+povolení uplynutím lhůty;osvědčení zveřejněno;podnět k přezkumu;;do 15 dnů od zveřejnění;§ 11 odst. 4;do 15 dnů ode dne zveřejnění osvědčení
+povolení uplynutím lhůty;podnět k přezkumu;[konec] povolení trvá;podmínky byly splněny, nebo uplynuly 2 měsíce;2 měsíců od konce lhůty;§ 11 odst. 5;nelze vydat po uplynutí 2 měsíců ode dne marného uplynutí lhůty
+povolení uplynutím lhůty;podnět k přezkumu;[konec] záměr se nepovažuje za povolený, věc se vrací;;;§ 11 odst. 3;že se záměr nepovažuje za povolený, a věc se vrací

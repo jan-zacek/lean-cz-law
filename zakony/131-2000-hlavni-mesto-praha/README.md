@@ -1,6 +1,6 @@
 # Zákon č. 131/2000 Sb., o hlavním městě Praze: složení orgánů a rozdělení rozhodování
 
-Znění od 1. 1. 2027, stav k 30. 12. 2026. Nález N3 platí i pro znění od 1. 11. 2026.
+Znění od 1. 1. 2027, stav k 31. 12. 2026. Nález N3 platí i pro znění od 1. 11. 2026.
 
 > Pracovní materiál. Neprošel právní kontrolou, není to úřední výklad.
 
@@ -54,12 +54,15 @@ Podle § 119 odst. 1 písm. a) se zákon o správním řízení vztahuje na rozh
 - **Dopad:** Písmeno a) nemá na co dopadnout. Správní řízení v přenesené působnosti pokrývá písmeno b) téhož odstavce.
 - **Co s tím:** Písmeno a) zrušit, nebo odkaz nahradit ustanovením, na které má mířit.
 - **Co mluví proti:** Praktický dopad je malý, řízení pokrývá písmeno b). Kdy a čím § 29 a 30 zanikly, archiv nedokládá, starší znění v něm nejsou.
-- **Jak se našel:** Vlastní čtení textu v `P1/odkazy.py`, výpis v [`P1/bez_cile.csv`](P1/bez_cile.csv), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
+- **Jak se našel:** Vlastní čtení textu v `P1/odkazy.py`, výpis v [`P1/cteni_bez_cile.csv`](P1/cteni_bez_cile.csv), citáty v [`P1/nalezy.csv`](P1/nalezy.csv).
+
+## Pozorování
+
+**O1: Poznámky pod čarou.** Poznámka č. 11a je v úplném znění dvakrát, na poznámku č. 12 už žádné ustanovení neodkazuje.
 
 ## Co se ověřilo
 
-- **P0 Archiv.** Dvě znění z e-Sbírky s otisky: od 1. 11. 2026 a od 1. 1. 2027. Novější znění reaguje na nový stavební zákon a vypouští ustanovení o finanční kontrole; modelované paragrafy mají v obou zněních stejný text.
-- **P1 Odkazy.** Z 269 odkazů uvnitř zákona 9 program neurčil (odkazy na přílohy a rozsahy) a 2 odkazy bez cíle jsou nález N3.
+- **Znění.** Modelované paragrafy mají od 1. 11. 2026 i od 1. 1. 2027 stejný text. Novější znění reaguje na nový stavební zákon a vypouští ustanovení o finanční kontrole.
 - **P2 Význam.** Kontrolní výpočet čte počty členů a částky přímo z textu zákona: šest pásem počtu obyvatel, 9 druhů jednání a 6 různých částek. S modelem v Leanu se shodl ve všech 12 906 výsledků, včetně částek o haléř nad a pod každou hranicí.
 - **P4 Důkazy.** 19 vět, všechny jen se standardními axiomy. Mimo nálezy dokazují například:
   - kde se rada volí, tam jde vždy složit;
@@ -70,11 +73,23 @@ Podle § 119 odst. 1 písm. a) se zákon o správním řízení vztahuje na rozh
 
 Kontroly spustí `python -X utf8 overit.py <lean> <prázdná složka>`, výsledek je v [`overeni.json`](overeni.json).
 
+## Výsledky podle úrovní
+
+<!-- Tabulku skládá P5/prehledy.py z výsledků kontrol. -->
+
+| Úroveň | Co se kontrolovalo | Výsledek |
+| --- | --- | --- |
+| [P0 Archiv](P0/) | 6 souborů, znění: 1. 11. 2026, 1. 1. 2027 | otisky v manifestu |
+| [P1 Odkazy](P1/) | stavba textu a 247 vnitřních odkazů ve znění od 1. 1. 2027, čtené dvakrát | N3 |
+| [P2 Význam](P2/) | 12 906 případů modelu proti výpočtu z textu, 12 z 137 ustanovení aspoň zčásti | N1, N2 |
+| [P3 Proces](P3/) | 20 přechodů v 3 řízeních, soupis 65 lhůt | žádná slepá ulička |
+| [P4 Důkazy](P4/) | 19 vět o modelu | N1, N2 |
+
 ## Meze
 
 - **Statut hlavního města Prahy není v archivu.** § 89 odst. 2 platí jen pro jednání, která městské části svěřuje zákon nebo Statut, a Statut může rozhodování rady městské části upravit jinak (§ 94 odst. 1). Model proto neodpovídá na otázku, kdo rozhoduje v konkrétní městské části, jen co plyne ze zákona.
 - **Výjimky popsané slovy model nepočítá.** Dotace ze státního rozpočtu a v krizovém stavu, sociální výpomoci, ručení ze smlouvy o spolupráci a jednání bez částky (nemovité věci, dluhopisy, splátky nad 18 měsíců) jsou mimo model.
 - **Počty, ne osoby.** Zda mandát vznikl a trvá, zda bylo zasedání řádně svoláno a kdo je ve střetu zájmů, model neřeší.
-- **Mimo model zůstává** většina zákona: odměny a příloha č. 2, lhůty pro svolání zasedání a zveřejnění záměrů, dozor (§ 106 až 114), svěřený majetek, § 96 odst. 2 a 3. P3 (proces a lhůty), P5 a P6 nejsou zpracované.
+- **Mimo model zůstává** většina zákona: odměny a příloha č. 2, lhůty pro svolání zasedání a zveřejnění záměrů, dozor (§ 106 až 114), svěřený majetek, § 96 odst. 2 a 3. P6 (dopady) zpracované není.
 - **Odkazy do jiných zákonů** kontrola P1 neprověřuje.
 - Soudní rozhodnutí ani odborná literatura k výkladu „všech členů“ nebyly dohledány.

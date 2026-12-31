@@ -1,0 +1,23 @@
+{
+ "2026-05-13": {
+  "casti": 39,
+  "esbirka_bez_cile": 0,
+  "kotev_esbirky": 9,
+  "kotev_na_jine_predpisy": 9,
+  "kotev_vnitrnich": 0,
+  "paragrafu": 6,
+  "poznamek": 0,
+  "poznamky": 0,
+  "priloh": 0,
+  "prilohy": 0,
+  "stavba": 0,
+  "vlastni_cteni_bez_cile": 0,
+  "vlastni_cteni_jiny_predpis": 0,
+  "vlastni_cteni_vnitrnich": 0,
+  "znacek_bez_udaje_o_cili": 0,
+  "znacek_poznamek": 0,
+  "znacek_vnitrnich": 0
+ },
+ "neposouzeno": 0,
+ "posouzeno": {}
+}

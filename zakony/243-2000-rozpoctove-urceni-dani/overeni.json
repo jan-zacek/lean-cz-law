@@ -1,0 +1,18 @@
+{
+ "vse_ok": true,
+ "chyby": [],
+ "lisi_se_od_ulozenych": [],
+ "nevysvetlene": [],
+ "preskoceno": [],
+ "proces": {
+  "procesu": 2,
+  "stavu": 12,
+  "prechodu": 11,
+  "citatu": 13,
+  "lhut": 4,
+  "pruchodu": 6
+ },
+ "posouzeno": {
+  "pozorování": 10
+ }
+}

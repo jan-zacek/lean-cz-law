@@ -1,0 +1,23 @@
+﻿č.;proces;cesta;ustanovení
+1;nečinnost;lhůta pro rozhodnutí uplynula → žádost o opatření proti nečinnosti → [konec] příkaz rozhodnout;§ 80 odst. 1 + § 80 odst. 3 | § 80 odst. 4 písm. a)
+2;nečinnost;lhůta pro rozhodnutí uplynula → žádost o opatření proti nečinnosti → [konec] věc převzata;§ 80 odst. 1 + § 80 odst. 3 | § 80 odst. 4 písm. b)
+3;nečinnost;lhůta pro rozhodnutí uplynula → žádost o opatření proti nečinnosti → [konec] pověřen jiný úřad;§ 80 odst. 1 + § 80 odst. 3 | § 80 odst. 4 písm. c)
+4;nečinnost;lhůta pro rozhodnutí uplynula → žádost o opatření proti nečinnosti → [konec] lhůta prodloužena;§ 80 odst. 1 + § 80 odst. 3 | § 80 odst. 4 písm. d)
+5;přezkumné řízení;důvod přezkumu zjištěn → [konec] přezkum zahájen;§ 96 odst. 1
+6;přezkumné řízení;důvod přezkumu zjištěn → [konec] přezkum už zahájit nelze;§ 96 odst. 1
+7;žádost a odvolání;žádost došla úřadu → zjevně nepřípustná žádost → [konec] řízení zastaveno;§ 44 odst. 1 + § 45 odst. 3 | § 45 odst. 3 + § 66 odst. 1 písm. b)
+8;žádost a odvolání;žádost došla úřadu → výzva k odstranění vad → [konec] řízení zastaveno;§ 45 odst. 2 + § 64 odst. 1 písm. a) | § 66 odst. 1 písm. c)
+9;žádost a odvolání;žádost došla úřadu → výzva k odstranění vad → rozhodování → rozhodnutí oznámeno → [konec] právní moc;§ 45 odst. 2 + § 64 odst. 1 písm. a) | § 71 odst. 1 | § 71 odst. 3 | § 73 odst. 1 + § 81 odst. 2
+10;žádost a odvolání;žádost došla úřadu → výzva k odstranění vad → rozhodování → rozhodnutí oznámeno → odvolání → spis u odvolacího orgánu → [konec] zrušeno a zastaveno;§ 45 odst. 2 + § 64 odst. 1 písm. a) | § 71 odst. 1 | § 71 odst. 3 | § 83 | § 88 odst. 1 | § 90 odst. 1 písm. a) + § 90 odst. 6
+11;žádost a odvolání;žádost došla úřadu → výzva k odstranění vad → rozhodování → rozhodnutí oznámeno → odvolání → spis u odvolacího orgánu → [konec] rozhodnutí změněno;§ 45 odst. 2 + § 64 odst. 1 písm. a) | § 71 odst. 1 | § 71 odst. 3 | § 83 | § 88 odst. 1 | § 90 odst. 1 písm. c)
+12;žádost a odvolání;žádost došla úřadu → výzva k odstranění vad → rozhodování → rozhodnutí oznámeno → odvolání → spis u odvolacího orgánu → [konec] odvolání zamítnuto;§ 45 odst. 2 + § 64 odst. 1 písm. a) | § 71 odst. 1 | § 71 odst. 3 | § 83 | § 88 odst. 1 | § 90 odst. 5
+13;žádost a odvolání;žádost došla úřadu → výzva k odstranění vad → rozhodování → rozhodnutí oznámeno → odvolání opomenutého → spis u odvolacího orgánu → [konec] zrušeno a zastaveno;§ 45 odst. 2 + § 64 odst. 1 písm. a) | § 71 odst. 1 | § 71 odst. 3 | § 84 odst. 1 | § 88 odst. 1 | § 90 odst. 1 písm. a) + § 90 odst. 6
+14;žádost a odvolání;žádost došla úřadu → výzva k odstranění vad → rozhodování → rozhodnutí oznámeno → odvolání opomenutého → spis u odvolacího orgánu → [konec] rozhodnutí změněno;§ 45 odst. 2 + § 64 odst. 1 písm. a) | § 71 odst. 1 | § 71 odst. 3 | § 84 odst. 1 | § 88 odst. 1 | § 90 odst. 1 písm. c)
+15;žádost a odvolání;žádost došla úřadu → výzva k odstranění vad → rozhodování → rozhodnutí oznámeno → odvolání opomenutého → spis u odvolacího orgánu → [konec] odvolání zamítnuto;§ 45 odst. 2 + § 64 odst. 1 písm. a) | § 71 odst. 1 | § 71 odst. 3 | § 84 odst. 1 | § 88 odst. 1 | § 90 odst. 5
+16;žádost a odvolání;žádost došla úřadu → rozhodování → rozhodnutí oznámeno → [konec] právní moc;§ 71 odst. 1 | § 71 odst. 3 | § 73 odst. 1 + § 81 odst. 2
+17;žádost a odvolání;žádost došla úřadu → rozhodování → rozhodnutí oznámeno → odvolání → spis u odvolacího orgánu → [konec] zrušeno a zastaveno;§ 71 odst. 1 | § 71 odst. 3 | § 83 | § 88 odst. 1 | § 90 odst. 1 písm. a) + § 90 odst. 6
+18;žádost a odvolání;žádost došla úřadu → rozhodování → rozhodnutí oznámeno → odvolání → spis u odvolacího orgánu → [konec] rozhodnutí změněno;§ 71 odst. 1 | § 71 odst. 3 | § 83 | § 88 odst. 1 | § 90 odst. 1 písm. c)
+19;žádost a odvolání;žádost došla úřadu → rozhodování → rozhodnutí oznámeno → odvolání → spis u odvolacího orgánu → [konec] odvolání zamítnuto;§ 71 odst. 1 | § 71 odst. 3 | § 83 | § 88 odst. 1 | § 90 odst. 5
+20;žádost a odvolání;žádost došla úřadu → rozhodování → rozhodnutí oznámeno → odvolání opomenutého → spis u odvolacího orgánu → [konec] zrušeno a zastaveno;§ 71 odst. 1 | § 71 odst. 3 | § 84 odst. 1 | § 88 odst. 1 | § 90 odst. 1 písm. a) + § 90 odst. 6
+21;žádost a odvolání;žádost došla úřadu → rozhodování → rozhodnutí oznámeno → odvolání opomenutého → spis u odvolacího orgánu → [konec] rozhodnutí změněno;§ 71 odst. 1 | § 71 odst. 3 | § 84 odst. 1 | § 88 odst. 1 | § 90 odst. 1 písm. c)
+22;žádost a odvolání;žádost došla úřadu → rozhodování → rozhodnutí oznámeno → odvolání opomenutého → spis u odvolacího orgánu → [konec] odvolání zamítnuto;§ 71 odst. 1 | § 71 odst. 3 | § 84 odst. 1 | § 88 odst. 1 | § 90 odst. 5

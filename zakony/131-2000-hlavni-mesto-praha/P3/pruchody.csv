@@ -1,0 +1,13 @@
+﻿č.;proces;cesta;ustanovení
+1;převod nemovitosti;záměr prodat nebo pronajmout → zveřejněný záměr → cena → [konec] platné jednání;§ 36 odst. 1 | § 36 odst. 2 | § 36 odst. 2
+2;převod nemovitosti;záměr prodat nebo pronajmout → zveřejněný záměr → cena → [konec] jednání je neplatné;§ 36 odst. 1 | § 36 odst. 2 | § 36 odst. 2
+3;převod nemovitosti;záměr prodat nebo pronajmout → schválené jednání bez záměru → cena → [konec] platné jednání;§ 36 odst. 3 | § 36 odst. 2 | § 36 odst. 2
+4;převod nemovitosti;záměr prodat nebo pronajmout → schválené jednání bez záměru → cena → [konec] jednání je neplatné;§ 36 odst. 3 | § 36 odst. 2 | § 36 odst. 2
+5;převod nemovitosti;záměr prodat nebo pronajmout → [konec] jednání je neplatné;§ 36 odst. 1
+6;rada městské části;pokles počtu radních → [konec] rada je doplněna;§ 96 odst. 1
+7;rada městské části;pokles počtu radních → funkce rady vykonává zastupitelstvo → úkoly svěřené starostovi → [konec] rada je doplněna;§ 96 odst. 1 | § 96 odst. 1 | § 96 odst. 1
+8;rada městské části;pokles počtu radních → funkce rady vykonává zastupitelstvo → [konec] rada je doplněna;§ 96 odst. 1 | § 96 odst. 1
+9;zasedání zastupitelstva;potřeba zasedání → svolané zasedání → zahájené zasedání → hlasování → [konec] usnesení přijato;§ 60 odst. 1 | § 60 odst. 3 | § 60 odst. 6 | § 62
+10;zasedání zastupitelstva;potřeba zasedání → svolané zasedání → zahájené zasedání → hlasování → [konec] usnesení nepřijato;§ 60 odst. 1 | § 60 odst. 3 | § 60 odst. 6 | § 62
+11;zasedání zastupitelstva;potřeba zasedání → žádost členů → svolané zasedání → zahájené zasedání → hlasování → [konec] usnesení přijato;§ 60 odst. 2 | § 60 odst. 2 | § 60 odst. 3 | § 60 odst. 6 | § 62
+12;zasedání zastupitelstva;potřeba zasedání → žádost členů → svolané zasedání → zahájené zasedání → hlasování → [konec] usnesení nepřijato;§ 60 odst. 2 | § 60 odst. 2 | § 60 odst. 3 | § 60 odst. 6 | § 62

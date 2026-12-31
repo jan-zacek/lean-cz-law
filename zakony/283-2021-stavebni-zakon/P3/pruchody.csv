@@ -1,0 +1,19 @@
+﻿č.;proces;cesta;ustanovení
+1;kolaudace;stavba dokončena → [konec] užívání po oznámení;§ 230 odst. 2 + § 230 odst. 3
+2;kolaudace;stavba dokončena → žádost o kolaudaci → závěrečná prohlídka → [konec] kolaudační rozhodnutí;§ 230 odst. 1 | § 234 odst. 1 | § 235 odst. 1
+3;kolaudace;stavba dokončena → žádost o kolaudaci → závěrečná prohlídka → [konec] užívání nepovoleno;§ 230 odst. 1 | § 234 odst. 1 | § 235 odst. 1 + § 233 odst. 1
+4;kolaudace;stavba dokončena → žádost o kolaudaci → [konec] kolaudační rozhodnutí;§ 230 odst. 1 | § 235 odst. 4
+5;platnost povolení;povolení v právní moci → stavba zahájena v době platnosti → [konec] stavba dokončena;§ 198 odst. 1 | § 198 odst. 1 + § 198 odst. 3
+6;platnost povolení;povolení v právní moci → žádost o prodloužení → stavba zahájena v době platnosti → [konec] stavba dokončena;§ 198 odst. 4 | § 198 odst. 4 | § 198 odst. 1 + § 198 odst. 3
+7;platnost povolení;povolení v právní moci → žádost o prodloužení → [konec] povolení zaniklo;§ 198 odst. 4 | § 198 odst. 4
+8;platnost povolení;povolení v právní moci → [konec] povolení zaniklo;§ 198 odst. 1 + § 198 odst. 2
+9;povolení záměru;žádost o povolení → [konec] žádost odložena;§ 185 odst. 3
+10;povolení záměru;žádost o povolení → výzva k odstranění vad → [konec] řízení zastaveno;§ 185 odst. 2 | § 185 odst. 4
+11;povolení záměru;žádost o povolení → výzva k odstranění vad → bezvadná žádost → vyrozumění účastníků → námitky → posouzení záměru → [konec] záměr povolen;§ 185 odst. 2 | § 196 odst. 4 | § 188 odst. 1 | § 188 odst. 1 + § 190 odst. 1 | § 190 odst. 5 + § 193 odst. 1 | § 197 odst. 1 + § 196 odst. 1 + § 196 odst. 2
+12;povolení záměru;žádost o povolení → výzva k odstranění vad → bezvadná žádost → vyrozumění účastníků → námitky → posouzení záměru → [konec] žádost zamítnuta;§ 185 odst. 2 | § 196 odst. 4 | § 188 odst. 1 | § 188 odst. 1 + § 190 odst. 1 | § 190 odst. 5 + § 193 odst. 1 | § 196 odst. 1
+13;povolení záměru;žádost o povolení → výzva k odstranění vad → bezvadná žádost → vyrozumění účastníků → posouzení záměru → [konec] záměr povolen;§ 185 odst. 2 | § 196 odst. 4 | § 188 odst. 1 | § 193 odst. 1 | § 197 odst. 1 + § 196 odst. 1 + § 196 odst. 2
+14;povolení záměru;žádost o povolení → výzva k odstranění vad → bezvadná žádost → vyrozumění účastníků → posouzení záměru → [konec] žádost zamítnuta;§ 185 odst. 2 | § 196 odst. 4 | § 188 odst. 1 | § 193 odst. 1 | § 196 odst. 1
+15;povolení záměru;žádost o povolení → bezvadná žádost → vyrozumění účastníků → námitky → posouzení záměru → [konec] záměr povolen;§ 188 odst. 1 | § 188 odst. 1 | § 188 odst. 1 + § 190 odst. 1 | § 190 odst. 5 + § 193 odst. 1 | § 197 odst. 1 + § 196 odst. 1 + § 196 odst. 2
+16;povolení záměru;žádost o povolení → bezvadná žádost → vyrozumění účastníků → námitky → posouzení záměru → [konec] žádost zamítnuta;§ 188 odst. 1 | § 188 odst. 1 | § 188 odst. 1 + § 190 odst. 1 | § 190 odst. 5 + § 193 odst. 1 | § 196 odst. 1
+17;povolení záměru;žádost o povolení → bezvadná žádost → vyrozumění účastníků → posouzení záměru → [konec] záměr povolen;§ 188 odst. 1 | § 188 odst. 1 | § 193 odst. 1 | § 197 odst. 1 + § 196 odst. 1 + § 196 odst. 2
+18;povolení záměru;žádost o povolení → bezvadná žádost → vyrozumění účastníků → posouzení záměru → [konec] žádost zamítnuta;§ 188 odst. 1 | § 188 odst. 1 | § 193 odst. 1 | § 196 odst. 1

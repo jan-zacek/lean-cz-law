@@ -1,3 +1,5 @@
 ﻿soubor;predpis;zneni;status;role;bajtu;sha256;stazeno;zdroj
 500_2004_vyhlasene.jsonl;500/2004 Sb.;vyhlášené;informativní znění;text po fragmentech, vstup P1;620517;6d789f8f804c48e98fb2a6abdd359bf92cb4574109c450221f5b1a0787d0f4a6;2026-12-17;https://e-sbirka.gov.cz/sb/2004/500/0000-00-00
 500_2004_zneni_2025-07-01.jsonl;500/2004 Sb.;2025-07-01;informativní znění;text po fragmentech, vstup P1;635709;58caa646a20d720433fa826abcfb305a3bcfa787aa5e8123d1fa37670fb9fca0;2026-12-17;https://e-sbirka.gov.cz/sb/2004/500/2025-07-01
+500_2004_zneni_2025-07-01.meta.json;500/2004 Sb.;2025-07-01;informativní znění;údaje o znění;1708;e5492c05a0a3316dc5b17be2be1fe10a5c59c58547c0e16dc9a259edee472709;2026-12-31;https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2004%2F500%2F2025-07-01
+500_2004_zneni_2025-07-01.fragmenty.json;500/2004 Sb.;2025-07-01;informativní znění;text po fragmentech;1766114;d2b016fa776febafb0609dff388d0edfa3f54816bfd816845b3308384d340f5a;2026-12-31;https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2004%2F500%2F2025-07-01/fragmenty

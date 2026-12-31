@@ -1,0 +1,20 @@
+﻿č.;proces;cesta;ustanovení
+1;nevyplacení a odvod;podezření na porušení podmínek → dotace nevyplacena → námitky → [konec] dotace se nevyplatí;§ 14e odst. 1 + § 14e odst. 2 | § 14e odst. 2 | § 14e odst. 4
+2;nevyplacení a odvod;podezření na porušení podmínek → dotace nevyplacena → námitky → [konec] doplacení;§ 14e odst. 1 + § 14e odst. 2 | § 14e odst. 2 | § 14e odst. 4
+3;nevyplacení a odvod;podezření na porušení podmínek → dotace nevyplacena → [konec] dotace se nevyplatí;§ 14e odst. 1 + § 14e odst. 2 | § 14e odst. 1
+4;nevyplacení a odvod;podezření na porušení podmínek → výzva k nápravě nebo vrácení → [konec] kázeň porušena není;§ 14f odst. 1 + § 14f odst. 3 | § 14f odst. 2
+5;nevyplacení a odvod;podezření na porušení podmínek → výzva k nápravě nebo vrácení → řízení finančního úřadu → [konec] odvod se neuloží;§ 14f odst. 1 + § 14f odst. 3 | § 14f odst. 7 + § 44a odst. 11 | § 44a odst. 6
+6;nevyplacení a odvod;podezření na porušení podmínek → výzva k nápravě nebo vrácení → řízení finančního úřadu → [konec] odvod už nelze vyměřit;§ 14f odst. 1 + § 14f odst. 3 | § 14f odst. 7 + § 44a odst. 11 | § 44a odst. 11
+7;nevyplacení a odvod;podezření na porušení podmínek → výzva k nápravě nebo vrácení → řízení finančního úřadu → platební výměr → žádost o prominutí → [konec] prominuto zcela nebo zčásti;§ 14f odst. 1 + § 14f odst. 3 | § 14f odst. 7 + § 44a odst. 11 | § 44a odst. 11 | § 44a odst. 13 | § 44a odst. 12
+8;nevyplacení a odvod;podezření na porušení podmínek → výzva k nápravě nebo vrácení → řízení finančního úřadu → platební výměr → žádost o prominutí → [konec] odvod a penále se platí;§ 14f odst. 1 + § 14f odst. 3 | § 14f odst. 7 + § 44a odst. 11 | § 44a odst. 11 | § 44a odst. 13 | § 44a odst. 3 + § 44a odst. 12
+9;nevyplacení a odvod;podezření na porušení podmínek → výzva k nápravě nebo vrácení → řízení finančního úřadu → platební výměr → [konec] odvod a penále se platí;§ 14f odst. 1 + § 14f odst. 3 | § 14f odst. 7 + § 44a odst. 11 | § 44a odst. 11 | § 44a odst. 3
+10;řízení o dotaci;výzva zveřejněna → podaná žádost → [konec] řízení zastaveno;§ 14j odst. 1 | § 14j odst. 4
+11;řízení o dotaci;výzva zveřejněna → podaná žádost → výzva k odstranění vad → [konec] řízení zastaveno;§ 14j odst. 1 | § 14k odst. 1 | § 14k odst. 2
+12;řízení o dotaci;výzva zveřejněna → podaná žádost → výzva k odstranění vad → posouzení žádosti → [konec] řízení zastaveno;§ 14j odst. 1 | § 14k odst. 1 | § 14k odst. 1 + § 14m odst. 1 | § 14l
+13;řízení o dotaci;výzva zveřejněna → podaná žádost → výzva k odstranění vad → posouzení žádosti → [konec] dotace poskytnuta zcela;§ 14j odst. 1 | § 14k odst. 1 | § 14k odst. 1 + § 14m odst. 1 | § 14m odst. 1 písm. a)
+14;řízení o dotaci;výzva zveřejněna → podaná žádost → výzva k odstranění vad → posouzení žádosti → zamítnuto zcela nebo zčásti → [konec] nové rozhodnutí vyhoví;§ 14j odst. 1 | § 14k odst. 1 | § 14k odst. 1 + § 14m odst. 1 | § 14m odst. 1 + § 14n | § 14p
+15;řízení o dotaci;výzva zveřejněna → podaná žádost → výzva k odstranění vad → posouzení žádosti → zamítnuto zcela nebo zčásti → [konec] zamítnutí platí;§ 14j odst. 1 | § 14k odst. 1 | § 14k odst. 1 + § 14m odst. 1 | § 14m odst. 1 + § 14n | § 14q odst. 2
+16;řízení o dotaci;výzva zveřejněna → podaná žádost → posouzení žádosti → [konec] řízení zastaveno;§ 14j odst. 1 | § 14m odst. 1 | § 14l
+17;řízení o dotaci;výzva zveřejněna → podaná žádost → posouzení žádosti → [konec] dotace poskytnuta zcela;§ 14j odst. 1 | § 14m odst. 1 | § 14m odst. 1 písm. a)
+18;řízení o dotaci;výzva zveřejněna → podaná žádost → posouzení žádosti → zamítnuto zcela nebo zčásti → [konec] nové rozhodnutí vyhoví;§ 14j odst. 1 | § 14m odst. 1 | § 14m odst. 1 + § 14n | § 14p
+19;řízení o dotaci;výzva zveřejněna → podaná žádost → posouzení žádosti → zamítnuto zcela nebo zčásti → [konec] zamítnutí platí;§ 14j odst. 1 | § 14m odst. 1 | § 14m odst. 1 + § 14n | § 14q odst. 2

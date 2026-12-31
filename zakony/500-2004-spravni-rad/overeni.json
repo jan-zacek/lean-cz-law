@@ -1,0 +1,36 @@
+{
+ "vse_ok": true,
+ "chyby": [],
+ "lisi_se_od_ulozenych": [],
+ "nevysvetlene": [],
+ "preskoceno": [],
+ "vet": 9,
+ "porovnano": {
+  "M": 1461,
+  "N": 1461,
+  "O": 1461,
+  "P": 1461,
+  "R": 1461,
+  "S": 1461,
+  "V": 1461
+ },
+ "porovnanych_radku": 10227,
+ "rozdilu": 0,
+ "cisla": {
+  "odvolani_dnu": 15,
+  "strop_dnu": 90,
+  "rozhodnuti_dnu": 30
+ },
+ "proces": {
+  "procesu": 3,
+  "stavu": 22,
+  "prechodu": 23,
+  "citatu": 33,
+  "lhut": 7,
+  "pruchodu": 22
+ },
+ "posouzeno": {
+  "nález": 2,
+  "pozorování": 3
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "2025-07-01": {
+  "casti": 1242,
+  "esbirka_bez_cile": 0,
+  "kotev_esbirky": 541,
+  "kotev_na_jine_predpisy": 94,
+  "kotev_vnitrnich": 447,
+  "paragrafu": 183,
+  "poznamek": 39,
+  "poznamky": 2,
+  "priloh": 0,
+  "prilohy": 0,
+  "stavba": 1,
+  "vlastni_cteni_bez_cile": 1,
+  "vlastni_cteni_jiny_predpis": 0,
+  "vlastni_cteni_vnitrnich": 419,
+  "znacek_bez_udaje_o_cili": 0,
+  "znacek_poznamek": 49,
+  "znacek_vnitrnich": 447
+ },
+ "neposouzeno": 0,
+ "posouzeno": {
+  "nález": 2,
+  "pozorování": 3
+ }
+}

@@ -1,10 +1,12 @@
-# Zákon č. 218/2000 Sb., rozpočtová pravidla: hodnocení P1
+# Zákon č. 218/2000 Sb., rozpočtová pravidla: hodnocení P0 až P5
 
-Znění od 1. 1. 2027, stav k 30. 12. 2026.
+Znění od 1. 1. 2027, stav k 31. 12. 2026.
 
 > Pracovní materiál. Neprošel právní kontrolou, není to úřední výklad.
 
 **Vláda smí při zhoršené bezpečnostní situaci překročit výdaje o 10 %, ale zákon neříká, z čeho se to počítá v rozpočtovém provizoriu.**
+
+Model přepisuje do Leanu odvod a penále u státní dotace (§ 44a), rozpočtové provizorium (§ 9), rozpočtovou rezervu (§ 27) a překročení výdajů (§ 31). Dotace a rozpočtové provizorium jsou zapsané jako tabulky řízení.
 
 ## Nedostatky v předpisu
 
@@ -19,13 +21,13 @@ Modelový příklad: poslední rozpočet má výdaje 1 200 miliard Kč, provizor
 | celý poslední schválený rozpočet | 1 200 miliard Kč | 120 miliard Kč |
 | součet měsíčních ukazatelů | 200 miliard Kč | 20 miliard Kč |
 
-- **Úroveň:** P2
+- **Úroveň:** P2 a P4
 - **Ustanovení a znění:** § 31 odst. 1 a 4 a § 9 odst. 3, znění od 1. 1. 2027
 - **Trvání:** zjištěno ve znění od 1. 1. 2027, trvá
 - **Dopad:** Po dvou měsících provizoria se oba výklady liší šestkrát.
 - **Co s tím:** Doplnit do § 31 odst. 4, z jaké částky se 10 % počítá.
 - **Co mluví proti:** Slovo „obdobně“ dovoluje pravidlo přizpůsobit a provizorium má samo o sobě vlastní strop. Druhý výklad proto může být přirozenější. Text to ale neříká.
-- **Jak se našel:** Čtením ustanovení při přípravě situace [hospodaření obce](../../situace/hospodareni-obce/). Příklad je modelový a žádný skript ho nepočítá, citáty jsou v [`P1/nalezy.csv`](P1/nalezy.csv).
+- **Jak se našel:** Čtením ustanovení při přípravě situace [hospodaření obce](../../situace/hospodareni-obce/). Oba výklady počítá [`P2/kontrola.py`](P2/kontrola.py) a jejich poměr dokazují věty `n1_pomer_vykladu`, `n1_shoda_po_roce` a `n1_priklad` v [`P4/Vety218.lean`](P4/Vety218.lean), citáty jsou v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ### N2: Odkaz na § 72, který zákon nemá
 
@@ -45,14 +47,24 @@ Modelový příklad: poslední rozpočet má výdaje 1 200 miliard Kč, provizor
 
 **O2: Zaokrouhlení v § 9, 27 a 31 nechybí.** Dvanáctina a 10 % jsou horní meze, 0,3 % rezervy je dolní mez. U meze je jasné, kterým směrem se na celou korunu jde.
 
+**O3: Přeskočené písmeno.** V § 7 odst. 1 následuje po písmenu p) písmeno r).
+
+**O4: Poznámky pod čarou.** Poznámka č. 42 je v úplném znění dvakrát. Na poznámky č. 11e, 17a a 41a už žádné ustanovení neodkazuje.
+
+**O5: Penále u státu a u obce se liší hranicí.** Sazba i strop jsou stejné. Penále přesně 1 000 Kč se u státní dotace vyměří (§ 44a odst. 10), u dotace od obce neuloží (§ 22 odst. 8 zákona č. 250/2000 Sb.).
+
 ## Výsledky podle úrovní
+
+<!-- Tabulku skládá P5/prehledy.py z výsledků kontrol. -->
 
 | Úroveň | Co se kontrolovalo | Výsledek |
 | --- | --- | --- |
-| [P0 Archiv](P0/) | znění od 1. 1. 2026, 29. 8. 2026, 1. 11. 2026 a 1. 1. 2027 | staženo z e-Sbírky 29. 12. 2026 |
-| [P1 Odkazy](P1/) | 533 odkazů uvnitř zákona, 6 program neurčil | N2 |
-| P2 až P4 | | samostatně neprověřeno, zákon je podklad pro situaci [hospodaření obce](../../situace/hospodareni-obce/) |
+| [P0 Archiv](P0/) | 8 souborů, znění: 1. 1. 2026, 29. 8. 2026, 1. 11. 2026, 1. 1. 2027 | otisky v manifestu |
+| [P1 Odkazy](P1/) | stavba textu a 577 vnitřních odkazů ve znění od 1. 1. 2027, čtené dvakrát | N2 |
+| [P2 Význam](P2/) | 3 160 případů modelu proti výpočtu z textu, 4 z 112 ustanovení aspoň zčásti | N1 |
+| [P3 Proces](P3/) | 27 přechodů v 2 řízeních, soupis 23 lhůt | žádná slepá ulička |
+| [P4 Důkazy](P4/) | 9 vět o modelu | N1 |
 
 ## Meze
 
-N1 je výsledek čtení textu, ne strojové kontroly. Důvodová zpráva se neprocházela. Soulad výjimek v § 8 odst. 3 s pravidly EU se neověřoval, příslušné nařízení v archivu zatím není.
+N1 našlo čtení textu. Strojová kontrola potvrzuje čísla v příkladu, ne to, který výklad je správný. Důvodová zpráva se neprocházela. Soulad výjimek v § 8 odst. 3 s pravidly EU se neověřoval, příslušné nařízení v archivu zatím není.

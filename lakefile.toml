@@ -1,6 +1,12 @@
 name = "lean-cz-law"
 version = "0.1.0"
-defaultTargets = ["CzechPropertyTax", "Audit", "Overeni", "VystavbaVhcn", "HospodareniObce", "VerejneZakazky", "HlavniMestoPraha", "VetyPraha"]
+defaultTargets = ["CzechPropertyTax", "Audit", "Overeni", "VystavbaVhcn", "HospodareniObce", "VerejneZakazky", "HlavniMestoPraha", "VetyPraha",
+  "Zakon127", "Vety127", "Zakon134", "Vety134",
+  "Zakon200", "Vety200", "Zakon218", "Vety218",
+  "Zakon23", "Vety23", "Zakon245", "Vety245",
+  "Zakon250", "Vety250", "Zakon283", "Vety283",
+  "Zakon416", "Vety416", "Zakon500", "Vety500",
+  "Zakon90", "Vety90"]
 
 # Každý zákon má modely a důkazy ve vlastní složce pod zakony/.
 [[lean_lib]]
@@ -24,6 +30,94 @@ srcDir = "zakony/131-2000-hlavni-mesto-praha/jadro"
 [[lean_lib]]
 name = "VetyPraha"
 srcDir = "zakony/131-2000-hlavni-mesto-praha/P4"
+
+[[lean_lib]]
+name = "Zakon127"
+srcDir = "zakony/127-2005-elektronicke-komunikace/jadro"
+
+[[lean_lib]]
+name = "Vety127"
+srcDir = "zakony/127-2005-elektronicke-komunikace/P4"
+
+[[lean_lib]]
+name = "Zakon134"
+srcDir = "zakony/134-2016-zadavani-verejnych-zakazek/jadro"
+
+[[lean_lib]]
+name = "Vety134"
+srcDir = "zakony/134-2016-zadavani-verejnych-zakazek/P4"
+
+[[lean_lib]]
+name = "Zakon200"
+srcDir = "zakony/200-1994-zememerictvi/jadro"
+
+[[lean_lib]]
+name = "Vety200"
+srcDir = "zakony/200-1994-zememerictvi/P4"
+
+[[lean_lib]]
+name = "Zakon218"
+srcDir = "zakony/218-2000-rozpoctova-pravidla/jadro"
+
+[[lean_lib]]
+name = "Vety218"
+srcDir = "zakony/218-2000-rozpoctova-pravidla/P4"
+
+[[lean_lib]]
+name = "Zakon23"
+srcDir = "zakony/23-2017-rozpoctova-odpovednost/jadro"
+
+[[lean_lib]]
+name = "Vety23"
+srcDir = "zakony/23-2017-rozpoctova-odpovednost/P4"
+
+[[lean_lib]]
+name = "Zakon245"
+srcDir = "zakony/245-2000-statni-svatky/jadro"
+
+[[lean_lib]]
+name = "Vety245"
+srcDir = "zakony/245-2000-statni-svatky/P4"
+
+[[lean_lib]]
+name = "Zakon250"
+srcDir = "zakony/250-2000-uzemni-rozpocty/jadro"
+
+[[lean_lib]]
+name = "Vety250"
+srcDir = "zakony/250-2000-uzemni-rozpocty/P4"
+
+[[lean_lib]]
+name = "Zakon283"
+srcDir = "zakony/283-2021-stavebni-zakon/jadro"
+
+[[lean_lib]]
+name = "Vety283"
+srcDir = "zakony/283-2021-stavebni-zakon/P4"
+
+[[lean_lib]]
+name = "Zakon416"
+srcDir = "zakony/416-2009-strategicky-vyznamna-infrastruktura/jadro"
+
+[[lean_lib]]
+name = "Vety416"
+srcDir = "zakony/416-2009-strategicky-vyznamna-infrastruktura/P4"
+
+[[lean_lib]]
+name = "Zakon500"
+srcDir = "zakony/500-2004-spravni-rad/jadro"
+
+[[lean_lib]]
+name = "Vety500"
+srcDir = "zakony/500-2004-spravni-rad/P4"
+
+[[lean_lib]]
+name = "Zakon90"
+srcDir = "zakony/90-1995-jednaci-rad-snemovny/jadro"
+
+[[lean_lib]]
+name = "Vety90"
+srcDir = "zakony/90-1995-jednaci-rad-snemovny/P4"
 
 # Životní situace mají důkazy ve vlastní složce pod situace/.
 [[lean_lib]]

@@ -1,0 +1,22 @@
+{
+ "ciselnych_mezi": 5,
+ "da_se_pocitat": 5,
+ "lhut": 15,
+ "lhuty_podle_delky": {
+  "1 měsíce": 2,
+  "12 měsíců": 2,
+  "15 dnů": 2,
+  "2 měsíce": 1,
+  "2 měsíců": 1,
+  "20 pracovních dnů": 2,
+  "5 pracovních dnů": 1,
+  "60 dnů": 2
+ },
+ "porovnano": 8,
+ "posuzuje_clovek": 8,
+ "ustanoveni": 21,
+ "ustanoveni_s_lhutou": 8,
+ "ustanoveni_s_prestupkem": 2,
+ "zmocneni": 0,
+ "zneni": "2026-12-03"
+}

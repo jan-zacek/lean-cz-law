@@ -1,12 +1,12 @@
-# Zákon č. 134/2016 Sb., o zadávání veřejných zakázek: hodnocení P1 a části P2 a P4
+# Zákon č. 134/2016 Sb., o zadávání veřejných zakázek: hodnocení P0 až P5
 
-Znění od 1. 1. 2027, stav k 30. 12. 2026.
+Znění od 1. 1. 2027, stav k 31. 12. 2026.
 
 > Pracovní materiál. Neprošel právní kontrolou, není to úřední výklad.
 
 **Strop 30 % na vícepráce omezuje cenu, ne rozsah výměny.** Zákon počítá nárůst po odečtení toho, co se neprovedlo. Původní plnění tak lze až celé nahradit jiným a smlouva strop dodrží. Vyhlášené znění mělo vedle toho strop 50 % na hodnotu přidaného plnění bez odečtu. Novela č. 166/2023 Sb. ho zrušila a přechodné ustanovení na něj dál odkazuje.
 
-Prověřené jsou odkazy v celém zákoně. Do Leanu je převedený režim zakázky podle předpokládané hodnoty (§ 18 odst. 3, § 24 až 27, § 52) a číselné podmínky změny závazku (§ 222 odst. 4 a 9). Model a výsledky jsou v situaci [zadání veřejné zakázky](../../situace/zadani-verejne-zakazky/).
+Prověřené jsou odkazy v celém zákoně. Do Leanu je převedený režim zakázky podle předpokládané hodnoty (§ 18 odst. 3, § 24 až 27, § 52) a číselné podmínky změny závazku (§ 222 odst. 4 a 9). Model a výsledky jsou v situaci [zadání veřejné zakázky](../../situace/zadani-verejne-zakazky/). Vlastní model zákona k tomu přidává obranu dodavatele: lhůty pro námitky a návrh k Úřadu (§ 245 a 251), kauci (§ 255) a jistotu (§ 41).
 
 ## Nedostatek v předpisu
 
@@ -19,7 +19,7 @@ Ve vyhlášeném znění obě písmena c) existovala a stanovila, že hodnota do
 Písmena zrušil [zákon č. 166/2023 Sb.](../166-2023-novela-zadavani-verejnych-zakazek/) s účinností od 16. 7. 2023: v odstavci 5 „písmeno c) se zrušuje“ (čl. I bod 250), odstavec 6 dostal nové znění bez písmen (bod 251). Stejný odkaz v § 173 tatáž novela opravila na „9 věta druhá“ (bod 192). § 273 nemění žádný její bod a důvodová zpráva ho nezmiňuje. Jde tedy o opomenutí, ne o záměr.
 
 
-Stejný odkaz má i znění od 3. 4. 2025. Program v zákoně přečetl 947 odkazů, tento jediný je bez cíle. Nezávisle to potvrzují značky e-Sbírky, výpis je v [znacky_esbirky.csv](../../situace/zadani-verejne-zakazky/P1/znacky_esbirky.csv).
+Stejný odkaz má i znění od 3. 4. 2025. Kontrola pro situaci zadání zakázky v zákoně přečetla 947 odkazů, tento jediný je bez cíle. Nezávisle to potvrzují značky e-Sbírky, výpis je v [znacky_esbirky.csv](../../situace/zadani-verejne-zakazky/P1/znacky_esbirky.csv).
 
 - **Úroveň:** P1
 - **Ustanovení a znění:** § 273 odst. 6 a § 222 odst. 5 a 6, znění od 1. 1. 2027
@@ -72,20 +72,47 @@ Malá změna musí být nižší než 15 % původní hodnoty a zároveň nižš�
 - **Dopad:** U stavby za miliardu není změna o 14 % malou změnou.
 - **Co s tím:** Nic, plyne to z textu.
 
+### V6: Malý návrh ztrácí při zpětvzetí většinu kauce
+
+Kauce je 1 % z ceny, nejméně 50 000 Kč (§ 255 odst. 1). Když dodavatel návrh vezme zpět, propadne 35 % kauce, „nejméně však 30 000 Kč“ (§ 255 odst. 4). Z nejnižší kauce tak propadne 60 %. Sazba 35 % rozhoduje až od ceny 8 571 429 Kč.
+
+- **Dopad:** Zpětvzetí je poměrně nejdražší u nejmenších zakázek.
+- **Co mluví proti:** Nejde o rozpor, pevné minimum má bránit návrhům podaným bez rozmyslu.
+- **Co s tím:** Nic v zákoně. Dodavatel má s částkou počítat, než návrh podá.
+
+## Pozorování
+
+**O1: Pořadí paragrafů.** § 279 stojí v textu před § 278.
+
+**O2: Příloha č. 6 uvádí jeden odkaz bez značky §.** Jde o „72 odst. 4“, cíl je zřejmý.
+
+**O3: Když zadavatel mlčí, počítá se lhůta odjinud.** Námitky má vyřídit do 15 dnů od doručení (§ 245 odst. 1), návrh se ale podává do 25 dnů od jejich odeslání (§ 251 odst. 3). Na návrh tak zbývá 10 dnů bez doby, po kterou se námitky doručovaly. Při elektronickém doručení je rozdíl nulový.
+
 ## Co model nepočítá
 
-Koncese (§ 174 až 178), výjimky (§ 29 a 30), stanovení předpokládané hodnoty (§ 16 až 23 kromě § 18 odst. 3), lhůty, kvalifikaci, hodnocení nabídek, námitky a řízení před Úřadem pro ochranu hospodářské soutěže. Předpokládaná hodnota a hodnoty změn jsou vstup.
+Koncese (§ 174 až 178), výjimky (§ 29 a 30), stanovení předpokládané hodnoty (§ 16 až 23 kromě § 18 odst. 3), lhůty pro podání nabídek, kvalifikaci, hodnocení nabídek a věcné posouzení námitek a návrhů. Předpokládaná hodnota a hodnoty změn jsou vstup.
 
 Sociální a jiné zvláštní služby se zadávají ve zjednodušeném režimu, ať je hodnota jakákoli (§ 129 odst. 1, § 24). U nich model říká jen to, zda je zakázka podle § 25 až 27 nadlimitní, podlimitní, nebo malého rozsahu. Postup ve zjednodušeném režimu nepopisuje.
 
+## Výsledky podle úrovní
+
+<!-- Tabulku skládá P5/prehledy.py z výsledků kontrol. -->
+
+| Úroveň | Co se kontrolovalo | Výsledek |
+| --- | --- | --- |
+| [P0 Archiv](P0/) | 5 souborů, znění: 3. 4. 2025, 1. 1. 2027, vyhlášené | otisky v manifestu |
+| [P1 Odkazy](P1/) | stavba textu a 1 198 vnitřních odkazů ve znění od 1. 1. 2027, čtené dvakrát | N1 |
+| [P2 Význam](P2/) | 1 275 případů modelu proti výpočtu z textu, 11 z 294 ustanovení aspoň zčásti, část v situaci [zadání veřejné zakázky](../../situace/zadani-verejne-zakazky/) | bez nálezu |
+| [P3 Proces](P3/) | 19 přechodů v 2 řízeních, soupis 165 lhůt | žádná slepá ulička |
+| [P4 Důkazy](P4/) | 7 vět o modelu, další v situaci [zadání veřejné zakázky](../../situace/zadani-verejne-zakazky/P4/) | vše dokázáno |
+
 ## Meze
 
-- Odkazy čte program z textu. Odkazy do jiných předpisů, poznámky pod čarou a přílohy nekontroluje.
-- V odkazu „§ 222 odst. 5 písm. c) a odst. 6 písm. c)“ program rozpoznal jen první část. Druhou ukazují značky e-Sbírky.
+- Odkazy do jiných předpisů se neověřovaly.
 - Značky e-Sbírky uvádějí u § 53 odst. 4 odkaz na § 86 odst. 3 bez cíle. Ustanovení ve znění existuje, jde o mezeru ve značkách, ne v zákoně.
 - Mezi vyhlášeným zněním a zněním od 3. 4. 2025 archiv žádné znění nemá, změnu § 222 dokládá text novely.
 - Citáty z důvodové zprávy skript nehlídá, tisk v repozitáři není.
 - Jak se sčítají hodnoty změn, které cenu zvyšují a snižují (§ 222 odst. 4), zákon neříká. Model sčítá hodnoty, které zadá uživatel.
 - Chybí rozhodnutí Úřadu a soudů, metodiky ministerstva a porovnání s daty o skutečných zakázkách.
 
-[P0 Archiv](P0/) obsahuje vyhlášené znění a znění od 3. 4. 2025 a od 1. 1. 2027. Z uložených částí textu je vypuštěné pole s úplnou citací, které se u každé části opakuje. Je v souboru s údaji o znění. Citáty k nálezům jsou v [P1/nalezy.csv](P1/nalezy.csv).
+V [archivu](P0/) je vyhlášené znění a znění od 3. 4. 2025 a od 1. 1. 2027. Z uložených částí textu je vypuštěné pole s úplnou citací, které se u každé části opakuje. Je v souboru s údaji o znění. Citáty k nálezům jsou v [P1/nalezy.csv](P1/nalezy.csv).

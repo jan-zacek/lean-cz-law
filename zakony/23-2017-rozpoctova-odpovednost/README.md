@@ -1,10 +1,12 @@
-# Zákon č. 23/2017 Sb., o pravidlech rozpočtové odpovědnosti: hodnocení § 17
+# Zákon č. 23/2017 Sb., o pravidlech rozpočtové odpovědnosti: hodnocení P0 až P6
 
-Znění od 29. 8. 2026, stav k 30. 12. 2026.
+Znění od 29. 8. 2026, stav k 31. 12. 2026.
 
 > Pracovní materiál. Neprošel právní kontrolou, není to úřední výklad.
 
 **Obec může překročit dluhový limit, aniž si půjčila korunu.** A kdo splácí jen povinné minimum, ten se při stejných příjmech pod limit nedostane.
+
+Dluhový limit obcí (§ 17) počítá situace [hospodaření obce](../../situace/hospodareni-obce/). Vlastní model přepisuje do Leanu dluhovou brzdu státu (§ 13 až 16). Z něj plyne, že **dluh nad 60 % HDP brzdu nemusí spustit**: brzda se počítá po odečtech, povinnost podle § 16 bez nich. Při dluhu 61 % a odečtech 7 % HDP platí povinnost, brzda ne.
 
 ## Vlastnosti, které plynou ze zákona
 
@@ -81,13 +83,17 @@ Jak se počítalo a odkud jsou data, popisuje část [P6 situace hospodaření o
 
 ## Výsledky podle úrovní
 
+<!-- Tabulku skládá P5/prehledy.py z výsledků kontrol. -->
+
 | Úroveň | Co se kontrolovalo | Výsledek |
 | --- | --- | --- |
-| [P0 Archiv](P0/) | znění od 1. 1. 2025 a od 29. 8. 2026 | staženo z e-Sbírky 29. 12. 2026 |
-| [P1 Odkazy](P1/) | 85 odkazů uvnitř zákona | N3 |
-| P2 a P4 | jen § 17 odst. 1 až 5 | model a důkazy jsou v situaci [hospodaření obce](../../situace/hospodareni-obce/) |
-| P6 Dopady | § 17 na výkazech obcí | N4, podrobnosti jsou v [P6 situace](../../situace/hospodareni-obce/P6/) |
+| [P0 Archiv](P0/) | 4 soubory, znění: 1. 1. 2025, 29. 8. 2026 | otisky v manifestu |
+| [P1 Odkazy](P1/) | stavba textu a 68 vnitřních odkazů ve znění od 29. 8. 2026, čtené dvakrát | N3 |
+| [P2 Význam](P2/) | 2 472 případů modelu proti výpočtu z textu, 5 z 37 ustanovení aspoň zčásti, část v situaci [hospodaření obce](../../situace/hospodareni-obce/) | N1, N2 |
+| [P3 Proces](P3/) | 11 přechodů v 2 řízeních, soupis 19 lhůt | žádná slepá ulička |
+| [P4 Důkazy](P4/) | 6 vět o modelu, další v situaci [hospodaření obce](../../situace/hospodareni-obce/P4/) | N1, N2 |
+| P6 Dopady | dluhový limit na výkazech obcí v [situaci](../../situace/hospodareni-obce/P6/) | N4 |
 
 ## Meze
 
-Výdajový rámec státu (§ 10 až 12) a dluhová brzda (§ 13 až 16) v modelu nejsou. Stojí na prognózách a na přímo použitelném předpisu EU, který v archivu zatím není. Model počítá čisté snížení dluhu podle textu zákona, ne splátky podle praxe v N4. Počty obcí mají vlastní meze, jsou popsané v [P6](../../situace/hospodareni-obce/P6/).
+Výdajový rámec státu (§ 10 až 12) v modelu není. Stojí na prognózách a na přímo použitelném předpisu EU, který v archivu zatím není. U dluhové brzdy jsou dluh, odečty i HDP vstup, jejich výši model nezjišťuje. Model počítá čisté snížení dluhu podle textu zákona, ne splátky podle praxe v N4. Počty obcí mají vlastní meze, jsou popsané v [P6](../../situace/hospodareni-obce/P6/).

@@ -5,7 +5,7 @@ description: Zpracuje další zákon do tohoto repozitáře nebo prověří nov�
 
 # Nový zákon
 
-> **Kostra.** Kroky 1 až 5 jsou vyzkoušené na stavebním zákoně a mají hotové skripty. Kroky 6 až 8 (model v Leanu, proces, dopady) zatím jen odkazují na vzorový zákon. Co chybí, je v oddíle [Co v kostře chybí](#co-v-kostře-chybí).
+> **Kostra.** Kroky 1, 2 a 4 až 7 jsou vyzkoušené na patnácti zákonech a mají společné skripty. Promítnutí novely (krok 3) má skript jen pro jednu novelu, dopady (P6) zatím odkazují na vzorový zákon. Co chybí, je v oddíle [Co v kostře chybí](#co-v-kostře-chybí).
 
 Pravidla repozitáře, uspořádání složek a tabulka úrovní P0 až P6 jsou v `AGENTS.md`. Tento návod říká, v jakém pořadí postupovat, čím to spustit a na čem se dá spálit. Kde se liší, platí `AGENTS.md`.
 
@@ -40,7 +40,7 @@ Skript vypíše řádky pro `P0/manifest.csv`, zkopíruj je tam. Složka se jmen
 
 ## 2. P1: stavba textu a odkazy
 
-Zkopíruj `zakony/283-2021-stavebni-zakon/P1/odkazy.py` do `P1/` nového zákona. Číslo předpisu si vezme z názvu složky. Která znění má projít, napiš do `P1/zneni.txt`, jinak projde všechna stažená. Na jiném zákoně skript běží beze změny, při první zkoušce na zákoně o dani z nemovitých věcí ale označil desítky řádků (vynechaná písmena v řadě, starší poznámky pod čarou). Počítej s tím, že je budeš posuzovat, a opakované falešné poplachy řeš úpravou skriptu.
+Zkopíruj `P1/odkazy.py` a `P2/pokryti.py` z kteréhokoli zpracovaného zákona. Jsou to krátká volání společných skriptů `nastroje/odkazy_zakona.py` a `nastroje/pokryti_zakona.py`, číslo předpisu si vezmou z názvu složky. Která znění se mají projít, napiš do `P1/zneni.txt`, jinak se projdou všechna stažená. Počítej s desítkami označených řádků k posouzení. Opakované falešné poplachy řeš úpravou společného skriptu a pak pusť kontroly všech zákonů.
 
 ```bash
 python -X utf8 zakony/<složka>/P1/odkazy.py
@@ -119,19 +119,31 @@ Vadu způsobenou novelou zapiš u zákona i u novely a propoj je odkazem. Čísl
 
 ## 5. P2 a P3: soupis
 
-Dřív než začneš modelovat, zjisti, co se v zákoně dá počítat. `P2/pokryti.py` ze stavebního zákona projde každé ustanovení a spočítá lhůty, číselné meze, zmocnění a přestupky. Zapíše `P2/pokryti.csv` a `P3/lhuty.csv`. První čtyři sloupce `pokryti.csv` čte `nastroje/zakon.py souvislosti`, nech je.
+Dřív než začneš modelovat, zjisti, co se v zákoně dá počítat. `P2/pokryti.py` projde každé ustanovení a spočítá lhůty, číselné meze, zmocnění a přestupky. Zapíše `P2/pokryti.csv` a `P3/lhuty.csv`. První čtyři sloupce `pokryti.csv` čte `nastroje/zakon.py souvislosti`, nech je.
 
 Soupis není kontrola. Ve zprávě napiš, kolik ustanovení je porovnaných a kolik jen sepsaných.
 
 ## 6. Model, proces, důkazy (P2 až P4)
 
-Zatím podle `AGENTS.md`, oddíl „Jak přidat další zákon“, kroky 3 a 5 až 7. Vzorem je `zakony/338-1992-dan-z-nemovitych-veci`, pro postup přes víc zákonů `situace/vystavba-vhcn`.
+Vzorem je zákon o rozpočtových pravidlech územních rozpočtů (`zakony/250-2000-uzemni-rozpocty`), pro postup přes víc zákonů `situace/vystavba-vhcn`. Závazné podmínky jsou v `AGENTS.md`.
 
-Vyber nejdřív jednu část s jasným vstupem a výstupem. U stavebního zákona to jsou přílohy s rozměry drobných a jednoduchých staveb.
+1. **Vyber část s jasným vstupem a výstupem**: částka, lhůta, většina, zařazení podle mezí. Co posuzuje člověk, je vstup. Když už ji počítá situace, model neopakuj a v přehledu na ni odkaž.
+2. **Model** `jadro/Zakon<číslo>.lean`, u každé funkce ustanovení v komentáři. Zlomky zapisuj celými čísly (haléře, promile), ať se nic nezaokrouhlí potají.
+3. **Kontrolní výpočet** `P2/kontrola.py` napiš z textu zákona, ne z modelu. Částky a lhůty čti z archivu přes `nastroje/text_zakona.py`, ať je opis zákona hlídaný. Zvol jiný postup výpočtu než v modelu. `radky()` vrací řádky „druh;vstupy;výsledek“, `VSTUPU` říká, kolik polí je vstup, `POPIS` jaké ustanovení a co se počítá.
+4. **Přehrání** `P4/Prehrani<číslo>.lean` přečte vstupy ze souboru a vypíše stejné řádky z modelu.
+5. **Věty** `P4/Vety<číslo>.lean`, před každou komentář `/-- … -/` běžnou češtinou, protože se z něj skládá přehled. Dokazuj, co má dopad: meze, skoky, komu pravidlo nic neurčí. Věta, která jen opakuje definici, za to nestojí.
+6. **Řízení** `P3/prechody.csv` se sloupci `proces;z;do;podmínka;lhůta;ustanovení;citát`. Program ověří, že citát v ustanovení je a že z každého stavu vede cesta ke konci.
+
+```bash
+python -X utf8 nastroje/proces.py zakony/<složka>
+python -X utf8 zakony/<složka>/overit.py lean <prázdná složka> --otisk --ulozit
+```
+
+Rozdíl mezi modelem a kontrolním výpočtem nejdřív dohledej v textu zákona. Když se mýlil kontrolní výpočet a opravíš ho podle modelu, napiš to do mezí.
 
 ## 7. Zpráva a zapojení
 
-1. `P5/prehledy.py` složí README zákona a přehledy úrovní z výsledků. Čísla do textu neopisuj.
+1. `P5/prehledy.py` (krátké volání `nastroje/prehledy_zakona.py`) složí přehledy úrovní a v README oddíl „Výsledky podle úrovní“. Úvod, nálezy a meze piš ručně. Čísla do nich neopisuj, a když jsou potřeba, hlídej je funkcí `v_readme` v `overit.py`.
 2. `overit.py <lean> <prázdná složka>` pustí všechny kontroly a porovná je s uloženými výsledky, `--ulozit` je přepíše.
 3. Doplň řádek do tabulky v hlavním `README.md`.
 4. Doplň zákon do popisu skillu `dotazy-na-zakon` v `.agents/skills/` i `.claude/skills/`.
@@ -166,12 +178,10 @@ Změny ulož do větve. **Nahrání na GitHub, zveřejnění a jakékoli podán�
 
 ## Co v kostře chybí
 
-- [ ] Šablona `P5/prehledy.py`, která by šla převzít bez přepisování textů.
 - [ ] Ověření odkazů na jiné předpisy (zatím se jen počítají).
 - [ ] Stažení a kontrola prováděcích předpisů podle zmocnění.
 - [ ] Čtení odkazů na části, hlavy a díly.
 - [ ] Obecná verze `novela.py` a `precislovani.py`: článek s body, článek o účinnosti a seznam znění jsou teď zapsané pro jednu novelu.
 - [ ] Kontrola přesného místa vložených slov a odstranění nahrazených slov.
 - [ ] Posun odkazů po přečíslování staršími novelami (teď jen poslední novela).
-- [ ] Postup pro kroky 6 až 8 se stejnou podrobností jako kroky 1 až 5.
-- [ ] Zkouška skillu na druhém zákoně, který nikdo ručně neladil.
+- [ ] Postup pro dopady (P6) a pro porovnání s úředním formulářem.

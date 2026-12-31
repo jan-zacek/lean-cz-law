@@ -1,0 +1,25 @@
+{
+ "2026-08-29": {
+  "casti": 296,
+  "esbirka_bez_cile": 1,
+  "kotev_esbirky": 108,
+  "kotev_na_jine_predpisy": 16,
+  "kotev_vnitrnich": 92,
+  "paragrafu": 37,
+  "poznamek": 9,
+  "poznamky": 0,
+  "priloh": 0,
+  "prilohy": 0,
+  "stavba": 0,
+  "vlastni_cteni_bez_cile": 1,
+  "vlastni_cteni_jiny_predpis": 0,
+  "vlastni_cteni_vnitrnich": 68,
+  "znacek_bez_udaje_o_cili": 0,
+  "znacek_poznamek": 20,
+  "znacek_vnitrnich": 85
+ },
+ "neposouzeno": 0,
+ "posouzeno": {
+  "nález": 1
+ }
+}

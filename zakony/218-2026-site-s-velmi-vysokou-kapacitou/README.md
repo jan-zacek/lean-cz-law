@@ -1,12 +1,12 @@
-# Zákon č. 218/2026 Sb., o opatřeních na podporu zavádění sítí s velmi vysokou kapacitou: hodnocení P1 až P4
+# Zákon č. 218/2026 Sb., o opatřeních na podporu zavádění sítí s velmi vysokou kapacitou: hodnocení P0 až P5
 
-Znění od 3. 12. 2026, stav k 29. 12. 2026. Lhůty stavebního zákona jsou porovnané ve znění od 1. 1. 2027.
+Znění od 3. 12. 2026, stav k 31. 12. 2026. Lhůty stavebního zákona jsou porovnané ve znění od 1. 1. 2027.
 
 > Pracovní materiál. Neprošel právní kontrolou, není to úřední výklad.
 
 **Kdo chce napadnout povolení vzniklé uplynutím lhůty, může o tu možnost přijít dřív, než mu skončí lhůta pro podnět.** Lhůta pro podnět běží od zveřejnění osvědčení, konečná lhůta pro rozhodnutí o něm ale už od marného uplynutí lhůty pro povolení. Pro samotné zveřejnění zákon lhůtu nestanoví.
 
-Odkazy jsou v pořádku: žádný ze 157 odkazů zákona nevede na chybějící ustanovení. Nálezy se týkají lhůt a vymezení pojmů. N1 plyne přímo z textu, N2 až N5 závisejí na výkladu.
+Odkazy jsou v pořádku: žádný odkaz uvnitř zákona nevede na chybějící ustanovení. Nálezy se týkají lhůt a vymezení pojmů. N1 plyne přímo z textu, N2 až N5 závisejí na výkladu.
 
 ## Nedostatky v předpisu
 
@@ -21,6 +21,8 @@ Příklad: bezvadná žádost z 4. 1. 2027, lhůta marně uplyne 5. 3., osvědč
 | 12. 3. (hned) | 27. 3. | 5. 5. | na rozhodnutí zbývá 39 dnů |
 | 20. 4. (po 39 dnech) | 5. 5. | 5. 5. | na rozhodnutí nezbývá nic |
 | 26. 4. (po 45 dnech) | 11. 5. | 5. 5. | včasný podnět už nemůže uspět |
+
+Poprvé přesáhne lhůta pro podnět konečnou lhůtu při prodlevě 40 dnů. Obecnou podmínku, kdy k tomu dojde, dokazuje [P4 situace výstavba sítě](../../situace/vystavba-vhcn/P4/).
 
 Stavební zákon má od 1. 1. 2027 stejný institut v § 212a a tuto mezeru nemá: tři měsíce počítá od zveřejnění osvědčení. Přezkum tam navíc může začít i z moci úřední, podle § 11 odst. 3 jen na podnět účastníka.
 
@@ -82,15 +84,15 @@ Práce u staveb technické infrastruktury „do délky 100 metrů“ mají výji
 
 ## Výsledky podle úrovní
 
+<!-- Tabulku skládá P5/prehledy.py z výsledků kontrol. -->
+
 | Úroveň | Co se kontrolovalo | Výsledek |
 | --- | --- | --- |
-| [P0 Archiv](P0/) | vyhlášené znění a znění od 3. 12. 2026 | text se 29. 12. 2026 shodoval s e-Sbírkou |
-| [P1 Odkazy](P1/) | 157 odkazů | žádný chybějící cíl, 12 odkazů vede mimo archiv |
-| [P2 Význam](../../situace/vystavba-vhcn/P2/) | pravidla evidence, vad žádosti, lhůt a přezkumu | N2 až N5 |
-| [P3 Proces](../../situace/vystavba-vhcn/P3/) | průchody řízením podle § 9 až 11 | žádná slepá ulička, nález N1 |
-| [P4 Důkazy](../../situace/vystavba-vhcn/P4/) | obecná podmínka pro N1 | dokázáno, první přesah v příkladu při prodlevě 40 dnů |
-
-P2 až P4 jsou společné pro víc předpisů, proto jsou ve složce [životní situace](../../situace/vystavba-vhcn/).
+| [P0 Archiv](P0/) | 4 soubory, znění: vyhlášené, 3. 12. 2026 | otisky v manifestu |
+| [P1 Odkazy](P1/) | stavba textu a 40 vnitřních odkazů ve znění od 3. 12. 2026, čtené dvakrát | bez nálezu |
+| [P2 Význam](P2/) | 8 z 21 ustanovení aspoň zčásti v situaci [výstavba sítě s velmi vysokou kapacitou](../../situace/vystavba-vhcn/) | N2, N3, N4, N5 |
+| [P3 Proces](P3/) | 11 přechodů v 1 řízení, soupis 15 lhůt | N1 |
+| P4 Důkazy | věty v situaci [výstavba sítě s velmi vysokou kapacitou](../../situace/vystavba-vhcn/P4/) | N1 |
 
 ## Meze
 

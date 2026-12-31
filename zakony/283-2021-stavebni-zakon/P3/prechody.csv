@@ -1,0 +1,24 @@
+﻿proces;z;do;podmínka;lhůta;ustanovení;citát
+povolení záměru;žádost o povolení;[konec] žádost odložena;chybí dokumentace;;§ 185 odst. 3;usnesením ji odloží, není-li součástí žádosti dokumentace pro povolení záměru
+povolení záměru;žádost o povolení;výzva k odstranění vad;žádost má vady;do 10 dnů od zahájení;§ 185 odst. 2;nejpozději do 10 dnů od zahájení řízení
+povolení záměru;výzva k odstranění vad;[konec] řízení zastaveno;vady trvají;;§ 185 odst. 4;zastavení řízení z důvodu neodstranění vad žádosti
+povolení záměru;výzva k odstranění vad;bezvadná žádost;vady odstraněny, lhůta běží znovu od začátku;;§ 196 odst. 4;začne znovu běžet od počátku po jejich odstranění
+povolení záměru;žádost o povolení;bezvadná žádost;;;§ 188 odst. 1;od zahájení řízení doručením bezvadné žádosti
+povolení záměru;bezvadná žádost;vyrozumění účastníků;;do 10 dnů;§ 188 odst. 1;nejpozději do 10 dnů od zahájení řízení
+povolení záměru;vyrozumění účastníků;námitky;;10 dnů od doručení výzvy, nebo při ústním jednání;§ 188 odst. 1 + § 190 odst. 1;ve lhůtě 10 dnů od doručení výzvy | nejpozději při ústním jednání
+povolení záměru;vyrozumění účastníků;posouzení záměru;námitky nepodány;;§ 193 odst. 1;Stavební úřad posuzuje, zda je záměr v souladu s
+povolení záměru;námitky;posouzení záměru;;;§ 190 odst. 5 + § 193 odst. 1;umožní stavebníkovi se k ní vyjádřit | Stavební úřad posuzuje, zda je záměr v souladu s
+povolení záměru;posouzení záměru;[konec] záměr povolen;v souladu s požadavky;30 dnů u jednoduché stavby, jinak 60 dnů, prodloužit lze až o 30 dnů nebo až o 60 dnů;§ 197 odst. 1 + § 196 odst. 1 + § 196 odst. 2;povolí záměr | v případě jednoduché stavby
+povolení záměru;posouzení záměru;[konec] žádost zamítnuta;v rozporu s požadavky;stejné lhůty;§ 196 odst. 1;Stavební úřad rozhodne o žádosti nejpozději do
+kolaudace;stavba dokončena;[konec] užívání po oznámení;kolaudační rozhodnutí není potřeba;;§ 230 odst. 2 + § 230 odst. 3;Kolaudační rozhodnutí nevyžadují jednoduché stavby | lze užívat ihned po dokončení
+kolaudace;stavba dokončena;žádost o kolaudaci;stavba kolaudaci vyžaduje;;§ 230 odst. 1;lze užívat jen na základě kolaudačního rozhodnutí
+kolaudace;žádost o kolaudaci;závěrečná prohlídka;;do 15 dnů od úplné žádosti;§ 234 odst. 1;musí být provedena do 15 dnů od podání úplné žádosti
+kolaudace;žádost o kolaudaci;[konec] kolaudační rozhodnutí;bez prohlídky;do 15 dnů od žádosti;§ 235 odst. 4;do 15 dnů od podání žádosti
+kolaudace;závěrečná prohlídka;[konec] kolaudační rozhodnutí;;15 dnů od prohlídky;§ 235 odst. 1;ve lhůtě 15 dnů ode dne provedení závěrečné kontrolní prohlídky vydá kolaudační rozhodnutí
+kolaudace;závěrečná prohlídka;[konec] užívání nepovoleno;stavba není v souladu s povolením;;§ 235 odst. 1 + § 233 odst. 1;Jsou-li splněny podmínky podle § 233 | v souladu s povolením
+platnost povolení;povolení v právní moci;stavba zahájena v době platnosti;;2 roky, dopravní a technická infrastruktura 4 roky, nejdéle 7 let;§ 198 odst. 1;Povolení platí 2 roky a pro stavby dopravní a technické infrastruktury 4 roky | nejdéle však 7 let
+platnost povolení;povolení v právní moci;žádost o prodloužení;podaná před uplynutím;o další 2 roky, u vyhrazených staveb o dalších 5 let;§ 198 odst. 4;vždy o další 2 roky | vždy o dalších 5 let
+platnost povolení;povolení v právní moci;[konec] povolení zaniklo;stavba nezačala a žádost nepřišla, nebo stavebník upustil;;§ 198 odst. 1 + § 198 odst. 2;Povolení platí 2 roky | že od provedení svého záměru upouští
+platnost povolení;žádost o prodloužení;stavba zahájena v době platnosti;prodlouženo;;§ 198 odst. 4;Platnost povolení nezanikne, dokud o žádosti není pravomocně rozhodnuto
+platnost povolení;žádost o prodloužení;[konec] povolení zaniklo;neprodlouženo;;§ 198 odst. 4;Platnost povolení nezanikne, dokud o žádosti není pravomocně rozhodnuto
+platnost povolení;stavba zahájena v době platnosti;[konec] stavba dokončena;;10 let od právní moci, u veřejně prospěšných a vyhrazených bez omezení;§ 198 odst. 1 + § 198 odst. 3;prodlužuje se doba platnosti na 10 let | povolení nepozbývá platnosti

@@ -1,0 +1,21 @@
+﻿proces;z;do;podmínka;lhůta;ustanovení;citát
+zasedání zastupitelstva;potřeba zasedání;svolané zasedání;svolává primátor;nejméně jednou za 3 měsíce;§ 60 odst. 1;nejméně však jednou za 3 měsíce
+zasedání zastupitelstva;potřeba zasedání;žádost členů;žádá třetina všech členů;;§ 60 odst. 2;na základě písemné žádosti alespoň jedné třetiny všech jeho členů
+zasedání zastupitelstva;žádost členů;svolané zasedání;;nejpozději do 21 dnů od doručení;§ 60 odst. 2;nejpozději do 21 dnů ode dne, kdy byla doručena písemná žádost
+zasedání zastupitelstva;svolané zasedání;zahájené zasedání;informace na úřední desce;nejméně 7 dní předem, v mimořádné situaci 2 dnů;§ 60 odst. 3;a to nejméně 7 dní před jeho konáním | alespoň po dobu 2 dnů před jeho konáním
+zasedání zastupitelstva;zahájené zasedání;svolané zasedání;zastupitelstvo není usnášeníschopné, náhradní zasedání;nejpozději do 21 dnů;§ 60 odst. 6;nejpozději do 21 dnů ode dne ukončeného zasedání
+zasedání zastupitelstva;zahájené zasedání;hlasování;přítomná nadpoloviční většina;;§ 60 odst. 6;není zastupitelstvo hlavního města Prahy usnášeníschopné
+zasedání zastupitelstva;hlasování;[konec] usnesení přijato;souhlas nadpoloviční většiny všech členů;;§ 62;je třeba souhlasu nadpoloviční většiny všech členů
+zasedání zastupitelstva;hlasování;[konec] usnesení nepřijato;souhlasů je méně;;§ 62;je třeba souhlasu nadpoloviční většiny všech členů
+převod nemovitosti;záměr prodat nebo pronajmout;zveřejněný záměr;;nejméně 15 dnů před schválením;§ 36 odst. 1;zveřejní po dobu nejméně 15 dnů před schválením
+převod nemovitosti;záměr prodat nebo pronajmout;schválené jednání bez záměru;výjimka: byty, krátká doba, vlastní organizace;kratší než 30 dnů;§ 36 odst. 3;Ustanovení odstavce 1 se nepoužije, jde-li o pronájem bytů | na dobu kratší než 30 dnů
+převod nemovitosti;záměr prodat nebo pronajmout;[konec] jednání je neplatné;záměr nezveřejněn, ač měl být;;§ 36 odst. 1;záměr nezveřejní, je právní jednání neplatné
+převod nemovitosti;zveřejněný záměr;cena;schváleno;;§ 36 odst. 2;cena sjednává zpravidla ve výši, která je v daném místě a čase obvyklá
+převod nemovitosti;schválené jednání bez záměru;cena;;;§ 36 odst. 2;cena sjednává zpravidla ve výši, která je v daném místě a čase obvyklá
+převod nemovitosti;cena;[konec] platné jednání;cena obvyklá, nebo nižší a zdůvodněná;;§ 36 odst. 2;Odchylka od ceny obvyklé musí být zdůvodněna
+převod nemovitosti;cena;[konec] jednání je neplatné;nižší cena bez zdůvodnění;;§ 36 odst. 2;Není-li odchylka od ceny obvyklé zdůvodněna, je právní jednání neplatné
+rada městské části;pokles počtu radních;[konec] rada je doplněna;doplněno na nejbližším zasedání aspoň na polovinu;;§ 96 odst. 1;na nejbližším zasedání zastupitelstva městské části nebude doplněn alespoň na polovinu
+rada městské části;pokles počtu radních;funkce rady vykonává zastupitelstvo;nedoplněno, zbývá méně než polovina;;§ 96 odst. 1;vykonává její funkce až do doplnění počtu zastupitelstvo městské části
+rada městské části;funkce rady vykonává zastupitelstvo;úkoly svěřené starostovi;;;§ 96 odst. 1;svěřit plnění úkolů rady městské části starostovi
+rada městské části;funkce rady vykonává zastupitelstvo;[konec] rada je doplněna;;;§ 96 odst. 1;až do doplnění počtu
+rada městské části;úkoly svěřené starostovi;[konec] rada je doplněna;;;§ 96 odst. 1;až do doplnění počtu

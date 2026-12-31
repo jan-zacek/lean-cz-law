@@ -1,19 +1,46 @@
 {
+ "vse_ok": true,
+ "chyby": [],
+ "lisi_se_od_ulozenych": [],
+ "nevysvetlene": [],
+ "preskoceno": [],
  "vet": 19,
+ "porovnano": {
+  "F": 40,
+  "H": 12,
+  "K": 3888,
+  "M": 3888,
+  "R": 650,
+  "T": 2055,
+  "U": 2055,
+  "Z": 318
+ },
  "porovnanych_radku": 12906,
- "radku": 12906,
- "pasem": 6,
- "jednani": 9,
- "hranic": 6,
- "rada_trva_a_neusnese_se": [
-  6,
-  8
- ],
- "zbytkove_castky_u_dvojic": [
-  "ucast:2500000000"
- ],
- "nejmensi_zmc_pro_devet": 27,
- "odkazu": 269,
- "odkazu_neurceno": 9,
- "odkazu_bez_cile": 2
+ "rozdilu": 0,
+ "cisla": {
+  "radku": 12906,
+  "pasem": 6,
+  "jednani": 9,
+  "hranic": 6,
+  "rada_trva_a_neusnese_se": [
+   6,
+   8
+  ],
+  "zbytkove_castky_u_dvojic": [
+   "ucast:2500000000"
+  ],
+  "nejmensi_zmc_pro_devet": 27
+ },
+ "proces": {
+  "procesu": 3,
+  "stavu": 17,
+  "prechodu": 20,
+  "citatu": 22,
+  "lhut": 6,
+  "pruchodu": 12
+ },
+ "posouzeno": {
+  "nález": 6,
+  "pozorování": 4
+ }
 }

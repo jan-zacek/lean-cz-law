@@ -1,0 +1,47 @@
+{
+ "cisloCastky": "65",
+ "datumCasVyhlaseni": "2000-07-21T00:00:00.000+02:00",
+ "datumUcinnostiOd": "2001-01-01",
+ "datumUcinnostiZneniOd": "2027-01-01",
+ "dokumentBaseId": 36309,
+ "druhPravnihoAktuKod": "SMISNOV",
+ "eli": "/eli/cz/sb/2000/218/2027-01-01",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "218/2000 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Zákon o rozpočtových pravidlech a o změně některých souvisejících zákonů (rozpočtová pravidla)",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "232/2025 Sb.",
+   "staleUrl": "/sb/2025/232"
+  },
+  {
+   "kodDokumentuSbirky": "155/2026 Sb.",
+   "staleUrl": "/sb/2026/155"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2000,
+ "sablonaHierarchieKod": "SABL_SMIS_NOVELA_ZAKON",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2000/218/2027-01-01",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "BUDOUCI",
+ "uplnaCitace": "Zákon č. 218/2000 Sb., o rozpočtových pravidlech a o změně některých souvisejících zákonů (rozpočtová pravidla)",
+ "uplnaCitaceSNovelami": "Zákon č. 218/2000 Sb., o rozpočtových pravidlech a o změně některých souvisejících zákonů (rozpočtová pravidla) ve znění zákona č. 493/2000 Sb., zákona č. 141/2001 Sb., zákona č. 187/2001 Sb., zákona č. 320/2001 Sb., zákona č. 450/2001 Sb., zákona č. 202/2002 Sb., zákona č. 320/2002 Sb., zákona č. 479/2003 Sb., zákona č. 186/2004 Sb., zákona č. 257/2004 Sb., zákona č. 436/2004 Sb., zákona č. 482/2004 Sb., zákona č. 1/2005 Sb., zákona č. 127/2005 Sb., zákona č. 361/2005 Sb., zákona č. 377/2005 Sb., zákona č. 546/2005 Sb., zákona č. 112/2006 Sb., zákona č. 130/2006 Sb., zákona č. 138/2006 Sb., zákona č. 140/2006 Sb., zákona č. 230/2006 Sb., zákona č. 174/2007 Sb., zákona č. 270/2007 Sb., zákona č. 26/2008 Sb., zákona č. 306/2008 Sb., zákona č. 109/2009 Sb., zákona č. 154/2009 Sb., zákona č. 214/2009 Sb., zákona č. 227/2009 Sb., zákona č. 281/2009 Sb., zákona č. 417/2009 Sb., zákona č. 421/2009 Sb., zákona č. 139/2010 Sb., zákona č. 199/2010 Sb., zákona č. 427/2010 Sb., zákona č. 30/2011 Sb., zákona č. 73/2011 Sb., zákona č. 366/2011 Sb., zákona č. 370/2011 Sb., zákona č. 428/2011 Sb., zákona č. 456/2011 Sb., zákona č. 457/2011 Sb., zákona č. 465/2011 Sb., zákona č. 171/2012 Sb., zákona č. 407/2012 Sb., zákona č. 501/2012 Sb., zákona č. 303/2013 Sb., zákonného opatření senátu č. 344/2013 Sb., zákona č. 250/2014 Sb., zákona č. 25/2015 Sb., zákona č. 320/2015 Sb., zákona č. 357/2015 Sb., zákona č. 128/2016 Sb., zákona č. 135/2016 Sb., zákona č. 264/2016 Sb., zákona č. 24/2017 Sb., zákona č. 59/2017 Sb., zákona č. 203/2017 Sb., zákona č. 367/2017 Sb., zákona č. 92/2018 Sb., zákona č. 367/2019 Sb., zákona č. 214/2020 Sb., zákona č. 484/2020 Sb., zákona č. 527/2020 Sb., zákona č. 609/2020 Sb., zákona č. 251/2021 Sb., zákona č. 177/2023 Sb., zákona č. 184/2023 Sb., zákona č. 254/2023 Sb., zákona č. 349/2023 Sb., zákona č. 262/2024 Sb., zákona č. 263/2024 Sb., zákona č. 35/2025 Sb., zákona č. 232/2025 Sb., zákona č. 155/2026 Sb. a zákona č. 197/2026 Sb.",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Zákon č. 218/2000 Sb.",
+ "zkracenyNazev": "rozpočtová pravidla",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": false,
+ "zobrazitRegistrPravAPovinnosti": true,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}

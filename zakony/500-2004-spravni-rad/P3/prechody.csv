@@ -1,0 +1,24 @@
+﻿proces;z;do;podmínka;lhůta;ustanovení;citát
+žádost a odvolání;žádost došla úřadu;zjevně nepřípustná žádost;;;§ 44 odst. 1 + § 45 odst. 3;Řízení o žádosti je zahájeno dnem | Žádost nesmí být zjevně právně nepřípustná
+žádost a odvolání;zjevně nepřípustná žádost;[konec] řízení zastaveno;;;§ 45 odst. 3 + § 66 odst. 1 písm. b);řízení zastaví | byla podána žádost zjevně právně nepřípustná
+žádost a odvolání;žádost došla úřadu;výzva k odstranění vad;žádost má vady, řízení lze přerušit;;§ 45 odst. 2 + § 64 odst. 1 písm. a);poskytne mu k tomu přiměřenou lhůtu | současně s výzvou k odstranění nedostatků žádosti
+žádost a odvolání;výzva k odstranění vad;[konec] řízení zastaveno;podstatné vady trvají;;§ 66 odst. 1 písm. c);žadatel v určené lhůtě neodstranil podstatné vady žádosti
+žádost a odvolání;výzva k odstranění vad;rozhodování;vady odstraněny;;§ 71 odst. 1;bez zbytečného odkladu
+žádost a odvolání;žádost došla úřadu;rozhodování;žádost je bez vad;;§ 71 odst. 1;bez zbytečného odkladu
+žádost a odvolání;rozhodování;rozhodnutí oznámeno;;do 30 dnů, k tomu až 30 dnů;§ 71 odst. 3;nejpozději do 30 dnů od zahájení řízení
+žádost a odvolání;rozhodnutí oznámeno;[konec] právní moc;odvolání nepodáno nebo se ho účastník vzdal;;§ 73 odst. 1 + § 81 odst. 2;je v právní moci rozhodnutí, které bylo oznámeno a proti kterému nelze podat odvolání | tohoto práva písemně nebo ústně do protokolu vzdal
+žádost a odvolání;rozhodnutí oznámeno;odvolání;včas;15 dnů, při vadném poučení nejpozději 90 dnů;§ 83;činí 15 dnů ode dne oznámení rozhodnutí | do 90 dnů ode dne oznámení rozhodnutí
+žádost a odvolání;rozhodnutí oznámeno;odvolání opomenutého;rozhodnutí mu nebylo oznámeno;do 30 dnů, nejpozději do 1 roku;§ 84 odst. 1;do 30 dnů ode dne, kdy se o vydání rozhodnutí | do 1 roku ode dne, kdy bylo rozhodnutí oznámeno poslednímu z účastníků
+žádost a odvolání;odvolání opomenutého;spis u odvolacího orgánu;;do 30 dnů;§ 88 odst. 1;odvolacímu správnímu orgánu do 30 dnů ode dne doručení odvolání
+žádost a odvolání;odvolání;spis u odvolacího orgánu;;do 30 dnů, u opožděného do 10 dnů;§ 88 odst. 1;odvolacímu správnímu orgánu do 30 dnů ode dne doručení odvolání | odvolacímu správnímu orgánu do 10 dnů
+žádost a odvolání;spis u odvolacího orgánu;[konec] zrušeno a zastaveno;;lhůty podle § 71;§ 90 odst. 1 písm. a) + § 90 odst. 6;zruší a řízení zastaví | ve lhůtách stanovených v § 71
+žádost a odvolání;spis u odvolacího orgánu;rozhodování;zrušeno a vráceno;;§ 90 odst. 1 písm. b);zruší a věc vrátí k novému projednání
+žádost a odvolání;spis u odvolacího orgánu;[konec] rozhodnutí změněno;;;§ 90 odst. 1 písm. c);napadené rozhodnutí nebo jeho část změní
+žádost a odvolání;spis u odvolacího orgánu;[konec] odvolání zamítnuto;;;§ 90 odst. 5;odvolání zamítne a napadené rozhodnutí potvrdí
+nečinnost;lhůta pro rozhodnutí uplynula;žádost o opatření proti nečinnosti;podá účastník, nebo se úřad dozví sám;;§ 80 odst. 1 + § 80 odst. 3;učiní z moci úřední opatření proti nečinnosti | žádost o uplatnění opatření proti nečinnosti podat účastník
+nečinnost;žádost o opatření proti nečinnosti;[konec] příkaz rozhodnout;;;§ 80 odst. 4 písm. a);přikázat nečinnému správnímu orgánu
+nečinnost;žádost o opatření proti nečinnosti;[konec] věc převzata;;;§ 80 odst. 4 písm. b);převzít věc a rozhodnout namísto
+nečinnost;žádost o opatření proti nečinnosti;[konec] pověřen jiný úřad;;;§ 80 odst. 4 písm. c);pověřit jiný správní orgán
+nečinnost;žádost o opatření proti nečinnosti;[konec] lhůta prodloužena;;;§ 80 odst. 4 písm. d);přiměřeně prodloužit zákonnou lhůtu
+přezkumné řízení;důvod přezkumu zjištěn;[konec] přezkum zahájen;;do 2 měsíců od zjištění, nejpozději do 1 roku od právní moci;§ 96 odst. 1;nejdéle do 2 měsíců ode dne | do 1 roku od právní moci rozhodnutí ve věci
+přezkumné řízení;důvod přezkumu zjištěn;[konec] přezkum už zahájit nelze;lhůta uplynula;;§ 96 odst. 1;lze vydat nejdéle do

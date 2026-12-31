@@ -1,0 +1,11 @@
+﻿č.;proces;cesta;ustanovení
+1;autorizace;písemná žádost → [konec] žádost zamítnuta;§ 16g odst. 2
+2;autorizace;písemná žádost → zkouška → opakovaná zkouška → čekání na novou žádost → [konec] nová žádost, postup začíná znovu;§ 16g odst. 2 | § 16g odst. 3 | § 16g odst. 3 | § 16g odst. 3
+3;autorizace;písemná žádost → zkouška → opakovaná zkouška → čekání na novou žádost → [konec] autorizace neudělena;§ 16g odst. 2 | § 16g odst. 3 | § 16g odst. 3 | § 16g odst. 3
+4;autorizace;písemná žádost → zkouška → opakovaná zkouška → slib → [konec] autorizace udělena a zapsána;§ 16g odst. 2 | § 16g odst. 3 | § 16f odst. 5 | § 16f odst. 6 + § 16f odst. 7
+5;autorizace;písemná žádost → zkouška → slib → [konec] autorizace udělena a zapsána;§ 16g odst. 2 | § 16f odst. 5 | § 16f odst. 6 + § 16f odst. 7
+6;zánik a návrat autorizace;platná autorizace → [konec] autorizace zanikla;§ 16i odst. 1
+7;zánik a návrat autorizace;platná autorizace → pozastavená autorizace → [konec] autorizace trvá;§ 16i odst. 6 + § 16i odst. 7 | § 16i odst. 6 písm. c)
+8;zánik a návrat autorizace;platná autorizace → odejmuto disciplinárně → [konec] může žádat znovu;§ 16i odst. 2 písm. b) | § 16i odst. 4
+9;zánik a návrat autorizace;platná autorizace → odejmuto pro opakovaný přestupek → [konec] může žádat znovu;§ 16i odst. 2 písm. e) + § 17c | § 16i odst. 5
+10;zánik a návrat autorizace;platná autorizace → odejmuto z jiného důvodu → [konec] může žádat znovu;§ 16i odst. 2 | § 16f odst. 3

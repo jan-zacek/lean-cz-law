@@ -1,0 +1,43 @@
+{
+ "cisloCastky": "62",
+ "datumCasVyhlaseni": "1994-11-07T00:00:00.000+01:00",
+ "datumUcinnostiOd": "1995-01-01",
+ "datumUcinnostiZneniDo": "2026-12-31",
+ "datumUcinnostiZneniOd": "2026-12-03",
+ "dokumentBaseId": 31475,
+ "druhPravnihoAktuKod": "SMISNOV",
+ "eli": "/eli/cz/sb/1994/200/2026-12-03",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "200/1994 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Zákon o zeměměřictví a o změně a doplnění některých zákonů souvisejících s jeho zavedením",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "219/2026 Sb.",
+   "staleUrl": "/sb/2026/219"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 1994,
+ "sablonaHierarchieKod": "SABL_SMIS_NOVELA_ZAKON",
+ "sadaDokumentuKod": "sb6",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/1994/200/2026-12-03",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "AKTUALNI",
+ "uplnaCitace": "Zákon č. 200/1994 Sb., o zeměměřictví a o změně a doplnění některých zákonů souvisejících s jeho zavedením",
+ "uplnaCitaceSNovelami": "Zákon č. 200/1994 Sb., o zeměměřictví a o změně a doplnění některých zákonů souvisejících s jeho zavedením",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Zákon č. 200/1994 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": false,
+ "zobrazitRegistrPravAPovinnosti": true,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}

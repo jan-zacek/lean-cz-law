@@ -1,0 +1,29 @@
+{
+ "vse_ok": true,
+ "chyby": [],
+ "lisi_se_od_ulozenych": [],
+ "nevysvetlene": [],
+ "preskoceno": [],
+ "vet": 6,
+ "porovnano": {
+  "B": 2400,
+  "D": 72
+ },
+ "porovnanych_radku": 2472,
+ "rozdilu": 0,
+ "cisla": {
+  "brzda_procent": 55,
+  "dluh_procent": 60
+ },
+ "proces": {
+  "procesu": 2,
+  "stavu": 13,
+  "prechodu": 11,
+  "citatu": 12,
+  "lhut": 1,
+  "pruchodu": 7
+ },
+ "posouzeno": {
+  "nález": 1
+ }
+}
