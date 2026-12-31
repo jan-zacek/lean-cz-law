@@ -8,7 +8,7 @@
 | `koeficient_neurcen` | Nález N2: koeficient není určen právě tehdy, když je součet plnění s nárokem záporný a osvobozená plnění ho přesně vyrovnají na nulu. |
 | `koeficient_skok` | Skok u nálezu N2: při záporném součtu −100 000 Kč dá osvobozené plnění 99 999 Kč koeficient 100 %, 100 000 Kč žádný a 100 001 Kč koeficient 0 %. |
 | `plny_odpocet_nad_94` | Plný odpočet má plátce už při podílu nad 94 %, ne až od 95 %: nejdřív se zaokrouhluje nahoru, potom se porovnává s 95 %. |
-| `podminka_plati_vzdy` | Nález N3: podmínka „méně než 25 dnů“ v § 101b odst. 4 písm. b) je splněná pro každý den úmrtí, v přestupném i nepřestupném roce. Nic tedy nerozlišuje. |
+| `podminka_plati_vzdy` | Nález N3: lhůta podle § 101b odst. 4 písm. b) skončí nejvýš 24 dnů po lhůtě podle písmene a), v přestupném i nepřestupném roce. Hranice 25 dnů tedy nevyřadí žádný den úmrtí. Záporný rozdíl se tu bere jako menší než 25. |
 | `lhuta_b_delsi_jen_na_zacatku` | K nálezu N3: lhůta podle písmene b) je delší než podle písmene a) jen při úmrtí v prvních 24 dnech čtvrtletí. Jindy je stejná nebo kratší. |
 | `oba_vypocty_dane_shodne` | Daň spočtená ze základu a daň spočtená z úplaty včetně daně jsou stejné, pokud se nic nezaokrouhluje. |
 | `platcem_behem_roku` | Kdo nic nesdělí, je plátcem už během roku jen při obratu nad 2 536 500 Kč. Při obratu nad 2 000 000 Kč do této částky až od ledna. |

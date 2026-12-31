@@ -1,8 +1,6 @@
 {
- "vse_ok": false,
- "chyby": [
-  "v README chybí „zbylé 4 dny“"
- ],
+ "vse_ok": true,
+ "chyby": [],
  "lisi_se_od_ulozenych": [],
  "nevysvetlene": [],
  "preskoceno": [],
