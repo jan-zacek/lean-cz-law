@@ -1,6 +1,6 @@
-# Zákon č. 243/2000 Sb., o rozpočtovém určení daní: hodnocení P0 až P6
+# Zákon č. 243/2000 Sb., o rozpočtovém určení daní: hodnocení P0 až P5
 
-Znění od 29. 8. 2026, stav k 31. 12. 2026.
+Znění od 29. 8. 2026 a od 1. 1. 2028, stav k 31. 12. 2026.
 
 > Pracovní materiál. Neprošel právní kontrolou, není to úřední výklad.
 

@@ -23,7 +23,7 @@ Příklad: výbor má mít 19 členů, volební číslo je 200 : 20 = 10.
 | C | 40 | 4 | 0 |
 | celkem | 200 | 20 | |
 
-Zbývá písmeno d): „nelze-li takto rozhodnout“, výbor se zvětší o jednoho člena a počítá se znovu. Výbor tak má 20 členů, i když Sněmovna určila 19. Stejné pravidlo platí pro komise (bod 12).
+Zbývá písmeno d): „nelze-li takto rozhodnout a místa ve výboru (komisi) nejsou přidělena“, výbor se zvětší o jednoho člena a počítá se znovu. Výbor tak má 20 členů, i když Sněmovna určila 19. Ani tohle písmeno přitom o přebývajícím místě výslovně nemluví, jen o nepřidělených. Stejné pravidlo platí pro komise (bod 12).
 
 - **Úroveň:** P2 a P4
 - **Ustanovení a znění:** příloha č. 2 čl. 5 bod 5 písm. c) a d) a bod 12 písm. c) a d), znění od 15. 9. 2026

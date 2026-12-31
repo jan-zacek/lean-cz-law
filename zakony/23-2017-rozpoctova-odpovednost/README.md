@@ -1,4 +1,4 @@
-# Zákon č. 23/2017 Sb., o pravidlech rozpočtové odpovědnosti: hodnocení P0 až P6
+# Zákon č. 23/2017 Sb., o pravidlech rozpočtové odpovědnosti: hodnocení P0 až P5
 
 Znění od 29. 8. 2026, stav k 31. 12. 2026.
 

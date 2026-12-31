@@ -15,6 +15,7 @@ Každý označený řádek musí mít závěr v [`posouzeni.csv`](posouzeni.csv)
 
 - Kontrola pozná odkaz bez cíle. Odkaz, který má cíl, ale věcně špatný, nepozná.
 - Odkazy na jiné předpisy se neověřovaly, ve znění od 3. 12. 2026 jich je 256.
+- Počty odkazů se liší od počtů v životních situacích. Situace počítají jiným programem a v některém případě i jiné znění a odkazy do jiných předpisů.
 - Vlastní čtení rozumí paragrafům, odstavcům, písmenům, bodům, výčtům a rozsahům. Slovní odkazy („předchozí věta“) nečte.
 - Promítnutí novel do úplného znění a odkazy na místa, která novela přečíslovala, se u tohoto zákona strojově nekontrolují.
 - Zrušená část první se kontrolovala jen ve znění, které je v archivu s úředním označením míst.

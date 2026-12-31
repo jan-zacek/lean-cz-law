@@ -15,6 +15,7 @@ Kontrola neoznačila žádný řádek, který by bylo potřeba posoudit. Kdyby s
 
 - Kontrola pozná odkaz bez cíle. Odkaz, který má cíl, ale věcně špatný, nepozná.
 - Odkazy na jiné předpisy se neověřovaly, ve znění od 13. 5. 2026 jich je 9.
+- Počty odkazů se liší od počtů v životních situacích. Situace počítají jiným programem a v některém případě i jiné znění a odkazy do jiných předpisů.
 - Vlastní čtení rozumí paragrafům, odstavcům, písmenům, bodům, výčtům a rozsahům. Slovní odkazy („předchozí věta“) nečte.
 - Promítnutí novel do úplného znění a odkazy na místa, která novela přečíslovala, se u tohoto zákona strojově nekontrolují.
 

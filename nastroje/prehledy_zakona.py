@@ -71,7 +71,7 @@ Odkazy se čtou dvakrát a nezávisle: jednou podle značek a cílů, které uv�
 
 ## Meze
 
-{odrazky(["Kontrola pozná odkaz bez cíle. Odkaz, který má cíl, ale věcně špatný, nepozná.",f"Odkazy na jiné předpisy se neověřovaly, ve znění od {datum(z.zneni[-1])} jich je {n(x['kotev_na_jine_predpisy'])}.","Vlastní čtení rozumí paragrafům, odstavcům, písmenům, bodům, výčtům a rozsahům. Slovní odkazy („předchozí věta“) nečte.","Promítnutí novel do úplného znění a odkazy na místa, která novela přečíslovala, se u tohoto zákona strojově nekontrolují.",*meze])}
+{odrazky(["Kontrola pozná odkaz bez cíle. Odkaz, který má cíl, ale věcně špatný, nepozná.",f"Odkazy na jiné předpisy se neověřovaly, ve znění od {datum(z.zneni[-1])} jich je {n(x['kotev_na_jine_predpisy'])}.","Počty odkazů se liší od počtů v životních situacích. Situace počítají jiným programem a v některém případě i jiné znění a odkazy do jiných předpisů.","Vlastní čtení rozumí paragrafům, odstavcům, písmenům, bodům, výčtům a rozsahům. Slovní odkazy („předchozí věta“) nečte.","Promítnutí novel do úplného znění a odkazy na místa, která novela přečíslovala, se u tohoto zákona strojově nekontrolují.",*meze])}
 ''')
 def p2(z,situace,meze):
     p=z.pok; v=z.over or {}; t=''

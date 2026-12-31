@@ -192,7 +192,7 @@ def hlavni(tu,ven=None):
     for d,c in vynechano.items():
         if c: souhrn[d]['novelizacnich_paragrafu']=c
     souhrn['posouzeno']=dict(collections.Counter(P[k]['zaver'] for k in set(klice) if k in P)); souhrn['neposouzeno']=len(bez)
-    (VEN/'souhrn.json').write_text(json.dumps(souhrn,ensure_ascii=False,indent=1,sort_keys=True)+'\n',encoding='utf8')
+    (VEN/'souhrn.json').write_text(json.dumps(souhrn,ensure_ascii=False,indent=1,sort_keys=True)+'\n',encoding='utf8',newline='\n')
     for d in ZNENI: print(d,souhrn[d])
     print('posouzení:',souhrn['posouzeno'])
     for k in bez[:40]: print('NEPOSOUZENO',k)
