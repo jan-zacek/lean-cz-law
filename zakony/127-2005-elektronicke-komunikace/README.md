@@ -31,7 +31,7 @@ Příčinou je novela č. 374/2021 Sb. Bod 180 zrušil § 42 o veřejných telef
 - **Trvání:** zjištěno ve znění od 3. 12. 2026, trvá
 - **Dopad:** Malý, použijí se odstavce 2 až 6. Otevřené je, zda s vypuštěným odstavcem nezmizela i povinnost, na kterou měl § 88a mířit. Příčina není dohledaná.
 - **Co s tím:** Opravit rozsah.
-- **Co mluví proti:** Odkaz lze číst jako „až do konce paragrafu“ a výsledek se nemění. Kdy a proč odstavec 7 zanikl, kontrola nedohledala.
+- **Co mluví proti:** Rozsah „2 až 7“ lze číst tak, že se použijí odstavce, které § 88 má, tedy 2 až 6. To je výklad, ne zjištění. Kontrola ověřila jen, že odstavec 7 ve znění od 3. 12. 2026 není. Starší znění nečetla, takže neví, co odstavec 7 obsahoval.
 - **Jak se našel:** Kontrola odkazů v situaci [výstavba sítí](../../situace/vystavba-vhcn/P1/), citát v [`P1/nalezy.csv`](P1/nalezy.csv).
 
 ### N3: § 129 má dva odstavce 5 a žádný odstavec 6
