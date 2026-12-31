@@ -79,7 +79,7 @@ def konecA (p q : Bool) (m d : Nat) : Nat := poradi p q (m + 3) (min d (delka p 
 /-- § 101b odst. 4 písm. b): 25. den po skončení čtvrtletí, ve kterém došlo ke smrti. -/
 def konecB (p q : Bool) (m : Nat) : Nat := poradi p q ((m - 1) / 3 * 3 + 4) 25
 
-/-- § 101b odst. 4 písm. b), podmínka: od konce lhůty podle písmene a) do 25. dne po čtvrtletí uplynulo méně než 25 dnů. -/
+/-- § 101b odst. 4 písm. b), podmínka: od konce lhůty podle písmene a) do 25. dne po čtvrtletí uplynulo méně než 25 dnů. Když lhůta podle písmene b) skončí dřív, je rozdíl záporný a podmínka se bere jako splněná. To je výklad, text o tom mlčí. -/
 abbrev podminkaB (p q : Bool) (m d : Nat) : Prop := (konecB p q m : Int) - konecA p q m d < 25
 
 end Zakon235

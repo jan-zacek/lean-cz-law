@@ -4,7 +4,7 @@ Znění od 1. 1. 2026 a od 1. 1. 2027, stav k 31. 12. 2026.
 
 > Pracovní materiál. Neprošel právní kontrolou, není to úřední výklad ani daňové poradenství.
 
-**Kontrola našla čtyři nedostatky a všechny jsou i ve znění od 1. 1. 2027. Jeden odkaz nemá cíl, v jednom případě zákon neurčuje koeficient pro odpočet, jedna podmínka lhůty nic nerozlišuje a jedna lhůta k registraci může podle textu skončit dřív, než povinnost vznikne. Poslední nález závisí na výkladu.**
+**Kontrola našla čtyři nedostatky a všechny jsou i ve znění od 1. 1. 2027. Jeden odkaz nemá cíl. V jednom vzácném případě zákon neurčuje koeficient pro odpočet. Jedna číselná hranice u lhůty nemá účinek. A lhůta k registraci může podle doslovného textu skončit dřív, než povinnost vznikne, to ale závisí na výkladu.**
 
 Model přepisuje do Leanu vznik plátcovství podle obratu (§ 6), výpočet daně (§ 37 a 47), drobnou nedobytnou pohledávku (§ 46), opravu odpočtu dlužníka (§ 74b), koeficienty (§ 75 a 76), úpravu odpočtu u majetku (§ 78 až 78d), přiznání za zemřelého (§ 101b) a pokuty za kontrolní hlášení (§ 101h). Registrace, kontrolní hlášení a nespolehlivý plátce jsou zapsané jako tabulky řízení.
 
@@ -53,25 +53,25 @@ Okolí mezery ukazuje i druhou vlastnost. Dvě koruny osvobozených plnění nav
 - **Co mluví proti:** Oba součty se musejí vyrovnat na korunu přesně, takže případ bude velmi vzácný. Skutečné případy se nehledaly. Pokyny finanční správy ani předpis EU se nečetly.
 - **Jak se našel:** Model § 76 v `jadro/`, věty `koeficient_neurcen` a `koeficient_skok` v `P4/Vety235.lean`, citáty v `P1/nalezy.csv`.
 
-### N3: Podmínka pro druhou lhůtu přiznání za zemřelého je splněná vždy
+### N3: Hranice 25 dnů u přiznání za zemřelého nic nerozlišuje
 
 Kdo spravuje pozůstalost, podává přiznání za období, ve kterém plátce zemřel, do „3 měsíců ode dne smrti zůstavitele“, nebo u čtvrtletního plátce do 25 dnů po skončení čtvrtletí. Druhá lhůta platí jen tehdy, „pokud od posledního dne lhůty podle písmene a) do 25 dnů po skončení zdaňovacího období, ve kterém došlo ke smrti zůstavitele, uplynulo méně než 25 dnů“.
 
-Rozdíl je ale vždy nejvýš 24 dnů, podmínka tedy žádný případ nevyřadí. U většiny úmrtí je navíc druhá lhůta kratší než první a text neříká, která z nich platí.
+Druhá lhůta ale skončí nejvýš 24 dnů po první. Hranice 25 dnů proto žádné úmrtí nevyřadí a číslo v zákoně nemá účinek. Rozhoduje něco, co text neříká výslovně: která z lhůt skončí později.
 
 | Úmrtí | Tři měsíce od smrti | 25 dnů po čtvrtletí |
 | --- | --- | --- |
 | 10. 1. 2027 | 10. 4. 2027 | 25. 4. 2027 |
 | 20. 3. 2027 | 20. 6. 2027 | 25. 4. 2027 |
 
-V roce 2027 je druhá lhůta delší u 96 dnů úmrtí a kratší u 265 dnů. Ve zbylých čtyřech dnech končí obě stejně.
+V roce 2027 skončí druhá lhůta později u 96 dnů úmrtí a dřív u 265 dnů. Zbylé 4 dny vycházejí stejně.
 
 - **Úroveň:** P3 a P4
 - **Ustanovení a znění:** § 101b odst. 4, znění od 1. 1. 2026 i od 1. 1. 2027
 - **Trvání:** zjištěno ve znění od 1. 1. 2026, trvá
-- **Dopad:** Pozůstalí po čtvrtletním plátci nevědí jistě, do kdy mají přiznání podat. Při úmrtí 20. 3. 2027 jde o rozdíl 56 dnů. Lhůtu nelze prodloužit (§ 101b odst. 6).
+- **Dopad:** Při rozumném čtení žádný, platí pozdější lhůta. Kdo by ale slovo „uplynulo“ četl čistě početně, dostal by při úmrtí 20. 3. 2027 lhůtu o 56 dnů kratší. Lhůtu nelze prodloužit (§ 101b odst. 6), proto má být jednoznačná.
 - **Co s tím:** Napsat, že u čtvrtletního plátce platí ta z obou lhůt, která skončí později, a podmínku o 25 dnech vypustit.
-- **Co mluví proti:** Spojka „nebo“ se dá číst tak, že stačí dodržet pozdější lhůtu, a pak pozůstalým nic nehrozí. Výpočet je kalendářní. Posun konce lhůty na pracovní den upravuje daňový řád, ten v archivu není, a rozdíl by mohl o pár dnů změnit. Praxe úřadů se nezjišťovala.
+- **Co mluví proti:** Když druhá lhůta skončí dřív než první, od konce první k ní nic neuplynulo. Podmínka se pak dá číst jako nesplněná a pravidlo dává správný výsledek i dnes, jen složitě. Výpočet je kalendářní. Posun konce lhůty na pracovní den upravuje daňový řád, ten v archivu není, a rozdíl by mohl o pár dnů změnit. Praxe úřadů se nezjišťovala.
 - **Jak se našel:** Model § 101b v `jadro/`, věty `podminka_plati_vzdy` a `lhuta_b_delsi_jen_na_zacatku` v `P4/Vety235.lean`, citáty v `P1/nalezy.csv`.
 
 ### N4: Lhůta k registraci může podle textu skončit dřív, než povinnost vznikne

@@ -1,6 +1,8 @@
 {
- "vse_ok": true,
- "chyby": [],
+ "vse_ok": false,
+ "chyby": [
+  "v README chybí „zbylé 4 dny“"
+ ],
  "lisi_se_od_ulozenych": [],
  "nevysvetlene": [],
  "preskoceno": [],
@@ -32,6 +34,8 @@
   "nejvetsi_rozdil": 24,
   "dnu_b_delsi": 96,
   "dnu_b_kratsi": 265,
+  "dnu_stejne": 4,
+  "rozdil_20_3": 56,
   "lhuta_94": "15. 2. 2027"
  },
  "proces": {

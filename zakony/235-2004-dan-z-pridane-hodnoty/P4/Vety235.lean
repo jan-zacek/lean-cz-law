@@ -39,7 +39,7 @@ theorem plny_odpocet_nad_94 (s b : Nat) (h : 0 < s) : koeficient s b = some 100 
       omega
     · intro x; exact absurd (k.mpr x) h95
 
-/-- Nález N3: podmínka „méně než 25 dnů“ v § 101b odst. 4 písm. b) je splněná pro každý den úmrtí, v přestupném i nepřestupném roce. Nic tedy nerozlišuje. -/
+/-- Nález N3: lhůta podle § 101b odst. 4 písm. b) skončí nejvýš 24 dnů po lhůtě podle písmene a), v přestupném i nepřestupném roce. Hranice 25 dnů tedy nevyřadí žádný den úmrtí. Záporný rozdíl se tu bere jako menší než 25. -/
 theorem podminka_plati_vzdy : ∀ p q : Bool, ∀ m : Fin 12, ∀ d : Fin 31, d.val + 1 ≤ delka p q (m.val + 1) → podminkaB p q (m.val + 1) (d.val + 1) := by
   decide +kernel
 

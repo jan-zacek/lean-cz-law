@@ -80,5 +80,5 @@ def cisla():
     a,b=lhuty_umrti(date(2027,3,20)); c,e=lhuty_umrti(date(2027,1,10)); rok=[date(2027,1,1)+timedelta(i) for i in range(365)]; R=[(y-x).days for x,y in map(lhuty_umrti,rok)]
     d=date(2027,2,1); n=T.cislo(r'do (\d+) pracovních dnů ode dne uskutečnění','§ 94 odst. 2')
     while n: d+=timedelta(1); n-=d.weekday()<5                           # v únoru svátek není
-    return dict(umrti_20_3=[cz(a),cz(b)],umrti_10_1=[cz(c),cz(e)],nejvetsi_rozdil=max(R),dnu_b_delsi=sum(x>0 for x in R),dnu_b_kratsi=sum(x<0 for x in R),lhuta_94=cz(d))
+    return dict(umrti_20_3=[cz(a),cz(b)],umrti_10_1=[cz(c),cz(e)],nejvetsi_rozdil=max(R),dnu_b_delsi=sum(x>0 for x in R),dnu_b_kratsi=sum(x<0 for x in R),dnu_stejne=sum(x==0 for x in R),rozdil_20_3=(a-b).days,lhuta_94=cz(d))
 if __name__=='__main__': print(cisla(),sum(1 for _ in radky()))
