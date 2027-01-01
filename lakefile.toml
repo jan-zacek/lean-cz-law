@@ -3,7 +3,7 @@ version = "0.1.0"
 defaultTargets = ["CzechPropertyTax", "Audit", "Overeni", "VystavbaVhcn", "HospodareniObce", "VerejneZakazky", "HlavniMestoPraha", "VetyPraha",
   "Zakon127", "Vety127", "Zakon134", "Vety134",
   "Zakon200", "Vety200", "Zakon218", "Vety218",
-  "Zakon23", "Vety23", "Zakon235", "Vety235", "Zakon541", "Vety541",
+  "Zakon23", "Vety23", "Zakon235", "Vety235", "Zakon541", "Vety541", "Zakon542", "Vety542",
   "Zakon245", "Vety245",
   "Zakon250", "Vety250", "Zakon283", "Vety283",
   "Zakon416", "Vety416", "Zakon500", "Vety500",
@@ -148,3 +148,11 @@ srcDir = "zakony/541-2020-odpady/jadro"
 [[lean_lib]]
 name = "Vety541"
 srcDir = "zakony/541-2020-odpady/P4"
+
+[[lean_lib]]
+name = "Zakon542"
+srcDir = "zakony/542-2020-vyrobky-s-ukoncenou-zivotnosti/jadro"
+
+[[lean_lib]]
+name = "Vety542"
+srcDir = "zakony/542-2020-vyrobky-s-ukoncenou-zivotnosti/P4"

@@ -1,0 +1,20 @@
+﻿č.;proces;cesta;ustanovení
+1;emisní poplatek;žádost o zápis vozidla → [konec] bez poplatku;§ 115 odst. 1
+2;emisní poplatek;žádost o zápis vozidla → [konec] řízení o zápisu zastaveno;§ 119 odst. 2
+3;emisní poplatek;žádost o zápis vozidla → zaplacený poplatek → [konec] zápis vozidla;§ 119 odst. 1 | § 119 odst. 4
+4;emisní poplatek;žádost o zápis vozidla → zaplacený poplatek → žádost o zánik povinnosti → [konec] vrácený přeplatek;§ 119 odst. 1 | § 120 odst. 2 | § 120 odst. 4
+5;kauce;výrobek před uvedením na trh → složená kauce → žádost o čerpání → [konec] souhlas s čerpáním, zbytek kauce trvá;§ 31 odst. 1 | § 32 odst. 2 + § 32 odst. 3 | § 32 odst. 2
+6;kauce;výrobek před uvedením na trh → složená kauce → žádost o čerpání → [konec] souhlas neudělen, kauce trvá;§ 31 odst. 1 | § 32 odst. 2 + § 32 odst. 3 | § 32 odst. 1
+7;kauce;výrobek před uvedením na trh → složená kauce → [konec] převod kolektivnímu systému;§ 31 odst. 1 | § 33 odst. 3
+8;kauce;výrobek před uvedením na trh → složená kauce → [konec] vrácení výrobci;§ 31 odst. 1 | § 33 odst. 5
+9;kauce;výrobek před uvedením na trh → složená kauce → [konec] příjem Státního fondu životního prostředí;§ 31 odst. 1 | § 33 odst. 4
+10;kauce;výrobek před uvedením na trh → složená kauce → [konec] příjem Státního fondu životního prostředí;§ 31 odst. 1 | § 33 odst. 6
+11;odstavené vozidlo;odstavené vozidlo → zveřejněná výzva → [konec] vlastník vozidlo odstranil;§ 105 odst. 1 | § 105 odst. 1
+12;odstavené vozidlo;odstavené vozidlo → zveřejněná výzva → [konec] předáno ke sběru vozidel;§ 105 odst. 1 | § 105 odst. 3
+13;oprávnění kolektivního systému;žádost o oprávnění → [konec] zamítnutí;§ 37 odst. 1
+14;oprávnění kolektivního systému;žádost o oprávnění → platné oprávnění → uložená náprava → řízení o zrušení → zaniklé oprávnění → převedené peníze → [konec] návrh na výmaz;§ 37 odst. 1 | § 54 odst. 2 + § 54 odst. 4 | § 55 odst. 2 | § 55 odst. 3 + § 55 odst. 1 písm. e) | § 56 odst. 2 | § 56 odst. 4
+15;oprávnění kolektivního systému;žádost o oprávnění → platné oprávnění → řízení o zrušení → zaniklé oprávnění → převedené peníze → [konec] návrh na výmaz;§ 37 odst. 1 | § 55 odst. 6 | § 55 odst. 3 + § 55 odst. 1 písm. e) | § 56 odst. 2 | § 56 odst. 4
+16;zápis do Seznamu výrobců;výrobek uvedený na trh → návrh na zápis → výzva k doplnění → zápis → [konec] oznámení o zápisu;§ 21 odst. 1 | § 22 odst. 2 | § 22 odst. 2 | § 22 odst. 1
+17;zápis do Seznamu výrobců;výrobek uvedený na trh → návrh na zápis → zápis → [konec] oznámení o zápisu;§ 21 odst. 1 | § 22 odst. 1 | § 22 odst. 1
+18;zápis do Seznamu výrobců;výrobek uvedený na trh → návrh na zápis → [konec] rozhodnutí o neprovedení zápisu;§ 21 odst. 1 | § 22 odst. 3
+19;zápis do Seznamu výrobců;výrobek uvedený na trh → [konec] zapsáno kolektivním systémem;§ 21 odst. 5

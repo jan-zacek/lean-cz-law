@@ -1,0 +1,42 @@
+{
+ "cisloCastky": "10",
+ "datumCasVyhlaseni": "2022-01-28T00:00:00.000+01:00",
+ "datumUcinnostiOd": "2022-02-01",
+ "datumUcinnostiZneniOd": "2025-02-01",
+ "dokumentBaseId": 57975,
+ "druhPravnihoAktuKod": "NOPRAKT",
+ "eli": "/eli/cz/sb/2022/16/2025-02-01",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "16/2022 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Vyhláška o podrobnostech nakládání s některými výrobky s ukončenou životností",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "18/2025 Sb.",
+   "staleUrl": "/sb/2025/18"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2022,
+ "sablonaHierarchieKod": "SABL_NOVY_PA_VYHLASKA",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2022/16/2025-02-01",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "AKTUALNI",
+ "uplnaCitace": "Vyhláška č. 16/2022 Sb., o podrobnostech nakládání s některými výrobky s ukončenou životností",
+ "uplnaCitaceSNovelami": "Vyhláška č. 16/2022 Sb., o podrobnostech nakládání s některými výrobky s ukončenou životností ve znění vyhlášky č. 445/2022 Sb. a vyhlášky č. 18/2025 Sb.",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Vyhláška č. 16/2022 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": false,
+ "zobrazitRegistrPravAPovinnosti": false,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}

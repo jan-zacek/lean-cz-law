@@ -1,7 +1,7 @@
 <!-- Tento soubor skládá P5/prehledy.py z výsledků kontrol. Ruční úpravy by se ztratily, měňte skript. -->
 # P2 Význam: co se v zákoně dá počítat a co je porovnané
 
-**Porovnané je aspoň zčásti 22 z 169 ustanovení.** K výpočtu a významu patří N3, N4, N6, N7.
+**Porovnané je aspoň zčásti 22 z 169 ustanovení.** K výpočtu a významu patří N3, N4, N6, N7, N13.
 
 ## Vlastní model
 
@@ -42,6 +42,8 @@ Celkem 2 389 porovnaných případů, rozdílů 0. Případy jsou na hranicích
 - „Porovnáno“ se týká jen uvedených odstavců, ne celého paragrafu.
 - Kontrolní výpočet a model psal tentýž autor nad stejným textem. Společný omyl ve výkladu proto porovnání neodhalí.
 - Hledání podle slov přehlédne mez zapsanou slovy a započítá číslo, které mezí není. „Posuzuje člověk“ znamená jen to, že skript lhůtu ani číslo nenašel.
+- Srovnání s předpisy EU ověřuje [`predpisy_eu.py`](predpisy_eu.py): slova zákona i předpisu EU musí stát na uvedeném místě. Závěr, zda se shodují, psal jazykový model po přečtení obou textů.
+- Kódy odpadů porovnává [`kody.py`](kody.py). Čte jen tabulky, kódy v běžném textu ne. Jiný název sám o sobě chybou není.
 - Seznamy odpadů porovnává [`seznamy.py`](seznamy.py) podle katalogových čísel. Zda je konkrétní odpad uložený odděleně, jak technologický odpad vyžaduje, neposuzuje.
 - Přestupky rozebírá kontrola přímo z textu § 117 až 123 a porovnává je s modelem oběma směry: každá podstata ze zákona je v modelu a model žádnou nemá navíc.
 - Ve finanční záruce je kurz i částka za náhradní naložení s odpadem vstup. Částky z tabulky č. 1 přílohy č. 8 se zkoušejí jako hodnoty, přiřazení druhu odpadu k řádku tabulky model nemá.

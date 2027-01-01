@@ -1,0 +1,22 @@
+{
+ "ciselnych_mezi": 35,
+ "da_se_pocitat": 33,
+ "lhut": 54,
+ "lhuty_podle_delky": {
+  "1 roku": 3,
+  "15 dnů": 3,
+  "180 dnů": 3,
+  "20 dnů": 2,
+  "30 dnů": 12,
+  "6 měsíců": 6,
+  "60 dní": 2,
+  "7 let": 2
+ },
+ "porovnano": 24,
+ "posuzuje_clovek": 95,
+ "ustanoveni": 152,
+ "ustanoveni_s_lhutou": 34,
+ "ustanoveni_s_prestupkem": 6,
+ "zmocneni": 23,
+ "zneni": "2025-07-01"
+}

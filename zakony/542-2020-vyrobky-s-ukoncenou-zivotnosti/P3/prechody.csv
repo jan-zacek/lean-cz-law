@@ -1,0 +1,35 @@
+﻿proces;z;do;podmínka;lhůta;ustanovení;citát
+zápis do Seznamu výrobců;výrobek uvedený na trh;návrh na zápis;výrobce plní povinnosti sám;;§ 21 odst. 1;nejpozději v den, kdy poprvé uvedl vybrané výrobky na trh
+zápis do Seznamu výrobců;výrobek uvedený na trh;[konec] zapsáno kolektivním systémem;všechny výrobky jsou v kolektivním systému;30 dnů;§ 21 odst. 5;nejpozději do 30 dnů od uzavření smlouvy o kolektivním plnění
+zápis do Seznamu výrobců;návrh na zápis;výzva k doplnění;návrh nemá náležitosti;15 pracovních dnů;§ 22 odst. 2;která nesmí být kratší než 15 pracovních dnů
+zápis do Seznamu výrobců;návrh na zápis;zápis;návrh má všechny náležitosti;30 dnů;§ 22 odst. 1;do 30 dnů ode dne doručení návrhu, který splňuje všechny náležitosti
+zápis do Seznamu výrobců;návrh na zápis;[konec] rozhodnutí o neprovedení zápisu;chybí pověření zástupce;;§ 22 odst. 3;zápis pověřeného zástupce do Seznamu výrobců neprovede a vydá o tom rozhodnutí
+zápis do Seznamu výrobců;výzva k doplnění;návrh na zápis;navrhovatel doplní;;§ 22 odst. 2;návrh doplnil nebo upřesnil
+zápis do Seznamu výrobců;výzva k doplnění;zápis;navrhovatel nedoplní;;§ 22 odst. 2;Nedoplní-li nebo neupřesní-li navrhovatel svůj návrh ve stanovené lhůtě, provede ministerstvo zápis
+zápis do Seznamu výrobců;zápis;[konec] oznámení o zápisu;;15 dnů;§ 22 odst. 1;nejpozději do 15 dnů od provedení zápisu oznámí
+kauce;výrobek před uvedením na trh;složená kauce;výrobce plní povinnosti sám;;§ 31 odst. 1;před uvedením vybraného výrobku na trh poskytnout dostatečnou kauci
+kauce;složená kauce;žádost o čerpání;výrobce poslal roční zprávu;;§ 32 odst. 2 + § 32 odst. 3;na základě žádosti výrobce | nejvýše dvakrát za kalendářní rok
+kauce;žádost o čerpání;[konec] souhlas s čerpáním, zbytek kauce trvá;zbytek kauce stačí na všechny dosud neodebrané výrobky;;§ 32 odst. 2;bude i po čerpání peněžních prostředků dostačovat k pokrytí financování
+kauce;žádost o čerpání;[konec] souhlas neudělen, kauce trvá;zbytek kauce nestačí, souhlas se neudělí;;§ 32 odst. 1;mohou být použity pouze se souhlasem ministerstva
+kauce;složená kauce;[konec] převod kolektivnímu systému;výrobce vstoupí do kolektivního systému;;§ 33 odst. 3;převede peněžní prostředky ze zvláštního vázaného účtu provozovateli kolektivního systému
+kauce;složená kauce;[konec] vrácení výrobci;výrobce skončí a prokáže splnění povinností;;§ 33 odst. 5;převede peněžní prostředky ze zvláštního vázaného účtu osobě podle věty první
+kauce;složená kauce;[konec] příjem Státního fondu životního prostředí;výrobce povinnost nesplní ani na výzvu;;§ 33 odst. 4;převede peněžní prostředky ze zvláštního vázaného účtu Státnímu fondu životního prostředí
+kauce;složená kauce;[konec] příjem Státního fondu životního prostředí;výrobce zanikne bez nástupce;;§ 33 odst. 6;Zanikne-li výrobce a jeho právní nástupce není znám nebo neexistuje
+oprávnění kolektivního systému;žádost o oprávnění;[konec] zamítnutí;žadatel neprokáže podmínky;60 dnů;§ 37 odst. 1;zamítne, pokud žadatel neprokáže splnění podmínek
+oprávnění kolektivního systému;žádost o oprávnění;platné oprávnění;podmínky jsou splněné;60 dnů;§ 37 odst. 1;do 60 dnů od zahájení řízení
+oprávnění kolektivního systému;platné oprávnění;uložená náprava;ministerstvo zjistí nedostatek;;§ 54 odst. 2 + § 54 odst. 4;ve stanovené lhůtě zjednal nápravu
+oprávnění kolektivního systému;uložená náprava;platné oprávnění;nedostatek je odstraněný;;§ 54 odst. 2;aby ve stanovené lhůtě zjednal nápravu
+oprávnění kolektivního systému;uložená náprava;řízení o zrušení;náprava se neprovede;;§ 55 odst. 2;nezjednal ve stanovené lhůtě nápravu, která mu byla uložena
+oprávnění kolektivního systému;platné oprávnění;řízení o zrušení;provozovatel končí a oznámil to předem;6 měsíců;§ 55 odst. 6;informoval nejméně 6 měsíců předem výrobce
+oprávnění kolektivního systému;řízení o zrušení;zaniklé oprávnění;vyjádření Ministerstva průmyslu a obchodu, nebo marná lhůta;15 dnů;§ 55 odst. 3 + § 55 odst. 1 písm. e);zašle své vyjádření do 15 dnů | nabytí právní moci rozhodnutí o zrušení oprávnění
+oprávnění kolektivního systému;zaniklé oprávnění;převedené peníze;;180 dnů;§ 56 odst. 2;musí právnická osoba splnit do 180 dnů ode dne
+oprávnění kolektivního systému;převedené peníze;[konec] návrh na výmaz;ministerstvo vydá osvědčení;;§ 56 odst. 4;nemůže být podán dříve, než budou splněny povinnosti
+odstavené vozidlo;odstavené vozidlo;zveřejněná výzva;;;§ 105 odst. 1;bezodkladně vyzve vlastníka k jeho odstranění a současně tuto výzvu zveřejní
+odstavené vozidlo;zveřejněná výzva;[konec] vlastník vozidlo odstranil;;;§ 105 odst. 1;vyzve vlastníka k jeho odstranění
+odstavené vozidlo;zveřejněná výzva;[konec] předáno ke sběru vozidel;marná lhůta;1 měsíce;§ 105 odst. 3;Po marném uplynutí 1 měsíce od zveřejnění výzvy
+emisní poplatek;žádost o zápis vozidla;[konec] bez poplatku;vozidlo splňuje EURO 3 nebo je osvobozené;;§ 115 odst. 1;Od emisního poplatku je osvobozeno
+emisní poplatek;žádost o zápis vozidla;[konec] řízení o zápisu zastaveno;poplatek není zaplacený;;§ 119 odst. 2;správce poplatku zastaví řízení o zápisu
+emisní poplatek;žádost o zápis vozidla;zaplacený poplatek;;;§ 119 odst. 1;Emisní poplatek je splatný při zápisu
+emisní poplatek;zaplacený poplatek;[konec] zápis vozidla;;;§ 119 odst. 4;Záznam o zaplacení poplatku a jeho výši zapíše správce poplatku do registru silničních vozidel
+emisní poplatek;zaplacený poplatek;žádost o zánik povinnosti;vozidlo získá doklad o historické původnosti;1 roku;§ 120 odst. 2;do 1 roku od vzniku poplatkové povinnosti podá správci poplatku žádost
+emisní poplatek;žádost o zánik povinnosti;[konec] vrácený přeplatek;;30 dnů;§ 120 odst. 4;vrátí jej správce poplatku bez žádosti do 30 dnů

@@ -4,11 +4,13 @@ Znění od 1. 7. 2025 a od 1. 1. 2027, stav k 1. 1. 2027.
 
 > Pracovní materiál. Neprošel právní kontrolou a není to úřední výklad.
 
-**Kontrola našla dvanáct nedostatků a všechny platí i od 1. 1. 2027. Šest jsou chybné nebo zastaralé odkazy a rozpory v textu, šest se týká výpočtu, mezí a lhůt.**
+**Kontrola našla třináct nedostatků a všechny platí i od 1. 1. 2027. Sedm jsou chybné nebo zastaralé odkazy, kódy a rozpory v textu, šest se týká výpočtu, mezí a lhůt.**
 
 **Největší dopad má nejspíš nález N3. Zákon neříká, do které sazby skládkovacího poplatku patří odpad, který odpovídá dvěma popisům zároveň.** Vyhláška řadí deset druhů odpadu, například strusku, mezi technologické i mezi recyklovatelné. Za tunu se pak v roce 2027 platí 45 Kč, nebo 1 700 Kč.
 
 Druhý nález s penězi: zákon neříká, které tuny technologického materiálu jsou osvobozené (N4). Tři skutkové podstaty přestupků míří na zrušená ustanovení (N1 a N2), jedna další je napsaná pro původce odpadu, kterým její adresát podle zákona není (N6).
+
+Cíle recyklace a skládkování odpovídají směrnicím EU, srovnání je v [`P2/predpisy_eu.csv`](P2/predpisy_eu.csv). Zastaralý je ale prováděcí [Katalog odpadů](../8-2021-katalog-odpadu/): od 9. 11. 2026 v něm chybějí nové kódy pro baterie.
 
 Dobrá zpráva: všech 216 skutkových podstat má právě jednu horní hranici pokuty a právě jedno pravidlo, který úřad je projedná. Rozdělení poplatku nic neztratí a sleva pro obce nemá při překročení limitu skok.
 
@@ -200,6 +202,26 @@ Kraj má také rozhodovat podle nařízení č. 850/2004 (§ 145 odst. 1 písm. 
 - **Co mluví proti:** Nález zrušil ustanovení jen v určitém rozsahu, ne konkrétní slova, takže v textu není co škrtnout. Kontrolovala se data, ne vzhled webové stránky. Případy se týkají jen doby před rokem 2021.
 - **Jak se našel:** Čtení nálezů uvedených v úvodní větě článku LXXV zákona č. 215/2026 Sb., citáty v `P1/nalezy.csv`.
 
+### N13: Seznam zařízení bez povolení uvádí u několika odpadů špatný kód
+
+Příloha č. 4 vypisuje odpady, které smí zařízení zpracovat bez povolení. Pět kódů v ní nesouhlasí s Katalogem odpadů.
+
+| Zařízení | Kód a název v zákoně | Co je v Katalogu |
+| --- | --- | --- |
+| bioplynová stanice (bod 4) | 02 02 05 kaly z čištění odpadních vod | kód neexistuje, podle pořadí jde nejspíš o 02 03 05 |
+| bioplynová stanice (bod 4) | 02 06 02 kaly z čištění odpadních vod | odpady konzervačních činidel, kaly mají 02 06 03 |
+| výroba chemických látek (bod 8) | 16 03 05 viskóza | organické odpady obsahující nebezpečné látky |
+| výroba chemických látek (bod 8) | 11 01 05 a 16 06 06 bez hvězdičky | oba jsou nebezpečný odpad |
+| příprava elektrozařízení k opětovnému použití (bod 10) | 6 02 13* | 16 02 13* |
+
+- **Úroveň:** P2
+- **Ustanovení a znění:** příloha č. 4 body 4, 8 a 10 a § 21 odst. 3, znění od 1. 1. 2021, od 1. 7. 2025 i od 1. 1. 2027, a vyhláška č. 8/2021 Sb., příloha č. 1
+- **Trvání:** od 1. 1. 2021, trvá
+- **Dopad:** Bioplynová stanice, která bere kaly z pekárny (02 06 03), se na výjimku z povolení podle kódu odvolat nemůže. Podle kódu by naopak směla zpracovat odpad konzervačních činidel.
+- **Co s tím:** Opravit kódy a hvězdičky podle Katalogu.
+- **Co mluví proti:** Název odpadu je u kalů i elektrozařízení jasný a úřad se ho nejspíš přidrží. Chybějící číslice u 16 02 13 může být jen v e-Sbírce. Tištěná částka v archivu není.
+- **Jak se našel:** Porovnání kódů s Katalogem v `P2/kody.py`, citáty v `P1/nalezy.csv`.
+
 ## Vlastnosti, které plynou ze zákona
 
 - **Obec se skládkou dostává z tuny využitelného odpadu čím dál méně, i když sazba roste:** 480 Kč v roce 2021, 408 Kč v roce 2027 a 370 Kč od roku 2029. Dokazuje to věta `obci_z_tuny`. Není to chyba, ale záměr přílohy č. 9.
@@ -223,6 +245,8 @@ Kraj má také rozhodovat podle nařízení č. 850/2004 (§ 145 odst. 1 písm. 
 
 **O7: Ověřování výhřevnosti nemá vlastní přestupek.** Provozovatel skládky má výhřevnost a stabilitu odpadu ověřovat (§ 40 odst. 2). Závisí na tom sazba, která se u využitelného a zbytkového odpadu v roce 2027 liší o 1 100 Kč za tunu. § 120 tuto povinnost nejmenuje. Postih ale nejspíš možný je: trestá se chybějící doklad o kvalitě odpadů (§ 39 odst. 1 písm. d) a § 120 odst. 1 písm. e)) i provoz v rozporu s povolením (§ 121 odst. 1 písm. o)).
 
+**O8: Kdy přestane být odpad odpadem.** Podle § 10 odst. 1 musí žadatel prokázat, že se výsledná věc „běžně využívá ke konkrétnímu účelu“. Směrnice 2008/98/ES po změně z roku 2018 žádá méně: látky nebo předměty „jsou určeny k využití ke konkrétním účelům“. U nového druhu recyklátu, který se ještě běžně nepoužívá, je zákon přísnější. Zda to směrnice dovoluje, se neposuzovalo.
+
 ## Výsledky podle úrovní
 
 <!-- Tabulku skládá P5/prehledy.py z výsledků kontrol. -->
@@ -231,10 +255,12 @@ Kraj má také rozhodovat podle nařízení č. 850/2004 (§ 145 odst. 1 písm. 
 | --- | --- | --- |
 | [P0 Archiv](P0/) | 16 souborů, znění: vyhlášené, 1. 1. 2021, 1. 7. 2025, 1. 1. 2027, 30. 4. 2024, 25. 6. 2019 | otisky v manifestu |
 | [P1 Odkazy](P1/) | stavba textu a 901 vnitřních odkazů ve znění od 1. 1. 2027, čtené dvakrát | N1, N2, N8, N10, N11, N12 |
-| [P2 Význam](P2/) | 2 389 případů modelu proti výpočtu z textu, 22 z 169 ustanovení aspoň zčásti | N3, N4, N6, N7 |
+| [P2 Význam](P2/) | 2 389 případů modelu proti výpočtu z textu, 22 z 169 ustanovení aspoň zčásti | N3, N4, N6, N7, N13 |
 | [P3 Proces](P3/) | 38 přechodů v 5 řízeních, soupis 124 lhůt | N5, N9 |
 | [P4 Důkazy](P4/) | 25 vět o modelu | N3, N4, N5, N7 |
 | [Seznamy odpadů ve vyhlášce](P2/seznamy.csv) | 107 recyklovatelných a 27 technologických odpadů, v obou seznamech je jich 10 | N3 |
+| [Kódy odpadů](P2/kody.csv) | 69 kódů v zákoně a 255 ve vyhlášce č. 273/2021 Sb. proti Katalogu, Katalog proti seznamu EU | N13 a nález [Katalogu odpadů](../8-2021-katalog-odpadu/) |
+| [Srovnání s předpisy EU](P2/predpisy_eu.csv) | 17 pravidel proti 5 předpisům EU, shodných je 12 | N11, O8 |
 
 ## Meze
 
@@ -242,7 +268,8 @@ Kraj má také rozhodovat podle nařízení č. 850/2004 (§ 145 odst. 1 písm. 
 - Do kterého dílčího základu odpad patří, posuzuje člověk. Model dostane hotové zařazení.
 - Z vyhlášky č. 273/2021 Sb. se četla jen ustanovení o skládkách, technologických odpadech a seznamy k nálezu N3. Seznamy se porovnávaly podle katalogových čísel ve znění od 1. 1. 2027.
 - U přestupků se ověřila úplnost sazeb a příslušnosti. Zda každá skutková podstata přesně odpovídá povinnosti, na kterou odkazuje, se neprocházelo soustavně. Nálezy N6 a N8 proto nemusejí být jediné svého druhu.
-- Zákon o Celní správě, správní řád, daňový řád, zákon o výrobcích s ukončenou životností a směrnice EU o odpadech se nečetly. Judikatura kromě nálezu č. 104/2025 Sb. také ne.
-- Kódy odpadů a činností v přílohách č. 2 a 4 se s Katalogem odpadů ani s přílohami č. 5 a 6 neporovnávaly. Jazykové chyby a překlepy se soustavně nehledaly.
+- Zákon o Celní správě, správní řád a daňový řád se nečetly. Judikatura kromě nálezu č. 104/2025 Sb. také ne.
+- Ze směrnic EU se porovnala jen pravidla, která obsahují číslo, datum, rozsah nebo definici. Zda zákon převzal každou povinnost, se neověřovalo. Směrnice 96/59/ES o polychlorovaných bifenylech, směrnice 86/278/EHS o kalech a směrnice 2010/75/EU o průmyslových emisích v archivu nejsou.
+- Kódy odpadů v přílohách zákona a vyhlášky č. 273/2021 Sb. se porovnaly s Katalogem jen tam, kde stojí v tabulce. Kódy činností v příloze č. 2 se s přílohami č. 5 a 6 neporovnávaly. Jazykové chyby a překlepy se soustavně nehledaly.
 - Metodiky ministerstva a fondu ani formulář vyúčtování se nečetly. Jak se sporná místa řeší v praxi, se nezjišťovalo.
 - Stav „od 1. 1. 2021“ vychází z toho, že text ve znění od 1. 1. 2021, 1. 7. 2025 a 1. 1. 2027 je stejný. Znění mezi nimi v archivu nejsou.
