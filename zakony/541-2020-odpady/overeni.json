@@ -25,6 +25,13 @@
  "porovnanych_radku": 2389,
  "rozdilu": 0,
  "cisla": {
+  "pokuty": {
+   "N1 fyzická osoba": 200000,
+   "N1 firma": 10000000,
+   "N2": 10000000,
+   "N6": 10000000,
+   "N8": 10000000
+  },
   "technologicky": [
    45,
    1700,

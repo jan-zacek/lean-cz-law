@@ -4,11 +4,11 @@ Znění od 1. 7. 2025 a od 1. 1. 2027, stav k 1. 1. 2027.
 
 > Pracovní materiál. Neprošel právní kontrolou a není to úřední výklad.
 
-**Kontrola našla třináct nedostatků a všechny platí i od 1. 1. 2027. Sedm jsou chybné nebo zastaralé odkazy a rozpory v textu, šest se týká výpočtu, mezí a lhůt.**
+**Kontrola našla dvanáct nedostatků a všechny platí i od 1. 1. 2027. Šest jsou chybné nebo zastaralé odkazy a rozpory v textu, šest se týká výpočtu, mezí a lhůt.**
 
 **Největší dopad má nejspíš nález N3. Zákon neříká, do které sazby skládkovacího poplatku patří odpad, který odpovídá dvěma popisům zároveň.** Vyhláška řadí deset druhů odpadu, například strusku, mezi technologické i mezi recyklovatelné. Za tunu se pak v roce 2027 platí 45 Kč, nebo 1 700 Kč.
 
-Další nálezy s penězi: zákon neříká, které tuny technologického materiálu jsou osvobozené (N4), a neumožňuje potrestat provozovatele skládky, který neověřuje výhřevnost, na níž sazba závisí (N13). Tři skutkové podstaty přestupků míří na zrušená ustanovení (N1 a N2), jednu další její adresát nemůže naplnit (N6).
+Druhý nález s penězi: zákon neříká, které tuny technologického materiálu jsou osvobozené (N4). Tři skutkové podstaty přestupků míří na zrušená ustanovení (N1 a N2), jedna další je napsaná pro původce odpadu, kterým její adresát podle zákona není (N6).
 
 Dobrá zpráva: všech 216 skutkových podstat má právě jednu horní hranici pokuty a právě jedno pravidlo, který úřad je projedná. Rozdělení poplatku nic neztratí a sleva pro obce nemá při překročení limitu skok.
 
@@ -157,7 +157,7 @@ Povolení k obchodování nezanikne, pokud obchodník „požádá o prodloužen
 - **Úroveň:** P3
 - **Ustanovení a znění:** § 26 odst. 2, § 22 odst. 1 a § 73 odst. 3, znění od 1. 7. 2025 i od 1. 1. 2027
 - **Trvání:** od 1. 1. 2021, trvá
-- **Dopad:** Obchodník, který požádá čtyři měsíce před koncem, neví, zda mu povolení během řízení platí dál. Povolení se vydává nejdéle na 6 let, první tedy mohla začít končit od ledna 2027.
+- **Dopad:** Obchodník, který požádá čtyři měsíce před koncem, neví, zda mu povolení během řízení platí dál.
 - **Co s tím:** V § 26 odst. 2 doplnit slovo „nejpozději“ jako v § 22.
 - **Co mluví proti:** Podle sousedních ustanovení jde nejspíš o lhůtu „nejpozději“. Kdo požádá dřív než 6 měsíců předem, nic neriskuje.
 - **Jak se našel:** Tabulka řízení `P3/prechody.csv`, citáty v `P1/nalezy.csv`.
@@ -200,18 +200,6 @@ Kraj má také rozhodovat podle nařízení č. 850/2004 (§ 145 odst. 1 písm. 
 - **Co mluví proti:** Nález zrušil ustanovení jen v určitém rozsahu, ne konkrétní slova, takže v textu není co škrtnout. Kontrolovala se data, ne vzhled webové stránky. Případy se týkají jen doby před rokem 2021.
 - **Jak se našel:** Čtení nálezů uvedených v úvodní větě článku LXXV zákona č. 215/2026 Sb., citáty v `P1/nalezy.csv`.
 
-### N13: Neověřená výhřevnost není přestupek, i když na ní závisí sazba
-
-Provozovatel skládky „je povinen ověřovat splnění podmínek výhřevnosti a biologické stability“ (§ 40 odst. 2). Podle výsledku se odpad zařadí mezi využitelné, nebo zbytkové. Přestupky provozovatele skládky v § 120 ale tuto povinnost nejmenují. Postihují porušení § 39 odst. 1 a zákaz ukládání podle § 40 odst. 1, který začne platit až v roce 2030.
-
-- **Úroveň:** P2
-- **Ustanovení a znění:** § 40 odst. 2 a § 120 odst. 1, znění od 1. 7. 2025 i od 1. 1. 2027
-- **Trvání:** od 1. 1. 2021, trvá
-- **Dopad:** Rozdíl sazeb je v roce 2027 1 100 Kč za tunu. Kdo výhřevnost neověří a odpad zařadí mezi zbytkové, za samotné neověření pokutu podle § 120 nedostane.
-- **Co s tím:** Doplnit do § 120 odst. 1 přestupek za porušení § 40 odst. 2.
-- **Co mluví proti:** Nesprávný poplatek může úřad nejspíš doměřit, daňový řád se ale nečetl. Četnost ověřování výhřevnosti upravuje vyhláška u základního popisu odpadu a její porušení může být postižitelné jinak, například jako provoz v rozporu s technickými podmínkami. To se neověřovalo.
-- **Jak se našel:** Porovnání povinností provozovatele skládky s výčtem v § 120, citáty v `P1/nalezy.csv`.
-
 ## Vlastnosti, které plynou ze zákona
 
 - **Obec se skládkou dostává z tuny využitelného odpadu čím dál méně, i když sazba roste:** 480 Kč v roce 2021, 408 Kč v roce 2027 a 370 Kč od roku 2029. Dokazuje to věta `obci_z_tuny`. Není to chyba, ale záměr přílohy č. 9.
@@ -233,6 +221,8 @@ Provozovatel skládky „je povinen ověřovat splnění podmínek výhřevnosti
 
 **O6: Doklady od stavebníka.** Od 1. 1. 2027 se posílají stavebnímu úřadu (§ 93a), jejich nezaslání ale dál projednává obec s rozšířenou působností, u firem i inspekce (§ 123). Přestupek tak řeší jiný úřad než ten, který doklady dostává.
 
+**O7: Ověřování výhřevnosti nemá vlastní přestupek.** Provozovatel skládky má výhřevnost a stabilitu odpadu ověřovat (§ 40 odst. 2). Závisí na tom sazba, která se u využitelného a zbytkového odpadu v roce 2027 liší o 1 100 Kč za tunu. § 120 tuto povinnost nejmenuje. Postih ale nejspíš možný je: trestá se chybějící doklad o kvalitě odpadů (§ 39 odst. 1 písm. d) a § 120 odst. 1 písm. e)) i provoz v rozporu s povolením (§ 121 odst. 1 písm. o)).
+
 ## Výsledky podle úrovní
 
 <!-- Tabulku skládá P5/prehledy.py z výsledků kontrol. -->
@@ -241,7 +231,7 @@ Provozovatel skládky „je povinen ověřovat splnění podmínek výhřevnosti
 | --- | --- | --- |
 | [P0 Archiv](P0/) | 16 souborů, znění: vyhlášené, 1. 1. 2021, 1. 7. 2025, 1. 1. 2027, 30. 4. 2024, 25. 6. 2019 | otisky v manifestu |
 | [P1 Odkazy](P1/) | stavba textu a 901 vnitřních odkazů ve znění od 1. 1. 2027, čtené dvakrát | N1, N2, N8, N10, N11, N12 |
-| [P2 Význam](P2/) | 2 389 případů modelu proti výpočtu z textu, 22 z 169 ustanovení aspoň zčásti | N3, N4, N6, N7, N13 |
+| [P2 Význam](P2/) | 2 389 případů modelu proti výpočtu z textu, 22 z 169 ustanovení aspoň zčásti | N3, N4, N6, N7 |
 | [P3 Proces](P3/) | 38 přechodů v 5 řízeních, soupis 124 lhůt | N5, N9 |
 | [P4 Důkazy](P4/) | 25 vět o modelu | N3, N4, N5, N7 |
 | [Seznamy odpadů ve vyhlášce](P2/seznamy.csv) | 107 recyklovatelných a 27 technologických odpadů, v obou seznamech je jich 10 | N3 |
@@ -251,7 +241,7 @@ Provozovatel skládky „je povinen ověřovat splnění podmínek výhřevnosti
 - Zákon se nečetl celý se stejnou pozorností. Podrobně se četla ustanovení v modelu a v tabulkách řízení, přestupky a přechodná ustanovení. Ostatní prošla kontrolou odkazů a stavby textu.
 - Do kterého dílčího základu odpad patří, posuzuje člověk. Model dostane hotové zařazení.
 - Z vyhlášky č. 273/2021 Sb. se četla jen ustanovení o skládkách, technologických odpadech a seznamy k nálezu N3. Seznamy se porovnávaly podle katalogových čísel ve znění od 1. 1. 2027.
-- U přestupků se ověřila úplnost sazeb a příslušnosti. Zda každá skutková podstata přesně odpovídá povinnosti, na kterou odkazuje, se neprocházelo soustavně. Nálezy N6, N8 a N13 proto nemusejí být jediné svého druhu.
+- U přestupků se ověřila úplnost sazeb a příslušnosti. Zda každá skutková podstata přesně odpovídá povinnosti, na kterou odkazuje, se neprocházelo soustavně. Nálezy N6 a N8 proto nemusejí být jediné svého druhu.
 - Zákon o Celní správě, správní řád, daňový řád, zákon o výrobcích s ukončenou životností a směrnice EU o odpadech se nečetly. Judikatura kromě nálezu č. 104/2025 Sb. také ne.
 - Kódy odpadů a činností v přílohách č. 2 a 4 se s Katalogem odpadů ani s přílohami č. 5 a 6 neporovnávaly. Jazykové chyby a překlepy se soustavně nehledaly.
 - Metodiky ministerstva a fondu ani formulář vyúčtování se nečetly. Jak se sporná místa řeší v praxi, se nezjišťovalo.

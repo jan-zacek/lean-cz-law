@@ -1,7 +1,7 @@
 <!-- Tento soubor skládá P5/prehledy.py z výsledků kontrol. Ruční úpravy by se ztratily, měňte skript. -->
 # P2 Význam: co se v zákoně dá počítat a co je porovnané
 
-**Porovnané je aspoň zčásti 22 z 169 ustanovení.** K výpočtu a významu patří N3, N4, N6, N7, N13.
+**Porovnané je aspoň zčásti 22 z 169 ustanovení.** K výpočtu a významu patří N3, N4, N6, N7.
 
 ## Vlastní model
 

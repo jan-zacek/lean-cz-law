@@ -136,7 +136,8 @@ def cisla():
     """Čísla, která musí být v README zákona."""
     s=lambda k,y=2027: SAZBA[k][y]; obci=lambda y: jen(Z(SAZBA['a'][y]*PODIL['a'][y],100)); ob=10_000; lim=jen(NA_OBYVATELE[2027]*ob)
     vol=10_000*osvobozeno//100; mn=1000; mz=2000                        # nález N4: 10 000 t odpadu, z toho 1 000 t nebezpečného a 2 000 t zbytkového materiálu
-    return dict(technologicky=[s('c'),s('a'),s('a')+s('c')],nebezpecny=[s('a'),s('b'),s('a')+s('b')],material=[(mz-(vol-mn))*s('e'),(mn-(vol-mz))*s('b')],obci_z_tuny=[obci(2021),obci(2027),obci(2029)],
+    pokuta=lambda *x: next(c for c,m in POKUTY if any(y[:3]==x for y in m))
+    return dict(pokuty={'N1 fyzická osoba':pokuta(117,2,'h'),'N1 firma':pokuta(121,4,'f'),'N2':pokuta(119,2,'h'),'N6':pokuta(118,2,'e'),'N8':pokuta(121,3,'o')},technologicky=[s('c'),s('a'),s('a')+s('c')],nebezpecny=[s('a'),s('b'),s('a')+s('b')],material=[(mz-(vol-mn))*s('e'),(mn-(vol-mz))*s('b')],obci_z_tuny=[obci(2021),obci(2027),obci(2029)],
                 mnozstvi_obce=lim,rozdil_vyuzitelny_zbytkovy=s('a')-s('e'),radky_let=[f"| {y} | {SAZBA['a'][y]:,} | {SAZBA['e'][y]} | {PODIL['a'][y]} % | {jen(NA_OBYVATELE[y]*1000)} |".replace(',',' ') for y in (2026,2027)],uspora_obce=lim*(s('a')-s('k')),podstat=len(VSE),sazeb=sum(len([1 for _,m in POKUTY if x in m])==1 for x in VSE),uradu=sum(len([1 for _,m in URADY if x in m])==1 for x in VSE))
 if __name__=='__main__':
     for x in radky(): print(x)
