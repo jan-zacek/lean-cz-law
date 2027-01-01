@@ -16,7 +16,7 @@ Model přepisuje do Leanu úroveň zpětného odběru (§ 60, 74, 92 a příloha
 
 ## Chystaná novela
 
-Posuzoval se text, který Sněmovna postoupila Senátu (sněmovní tisk 58/4). Změny navržené Senátem (58/5) se těchto míst netýkají. Novela má platit od prvního dne měsíce po vyhlášení.
+Posuzoval se text, který Sněmovna postoupila Senátu (sněmovní tisk 58/4). Změny navržené Senátem (58/5) se porovnaly bod po bodu a nálezů se netýkají. Vypouštějí pravidla o nezávislosti kolektivních systémů na odpadových firmách a mění investování jejich rezervy, sazby pokut v § 122 a přechodné lhůty. Novela má platit od prvního dne měsíce po vyhlášení.
 
 | Nález | Co s ním novela udělá |
 | --- | --- |
@@ -223,7 +223,7 @@ Zákon ukládá zpětný odběr prodejcům přenosných baterií, jejichž činn
 
 | Úroveň | Co se kontrolovalo | Výsledek |
 | --- | --- | --- |
-| [P0 Archiv](P0/) | 8 souborů, znění: 1. 7. 2025, 1. 1. 2021, vyhlášené, 14. 10. 2026, 25. 11. 2026 | otisky v manifestu |
+| [P0 Archiv](P0/) | 8 souborů, znění: 1. 7. 2025, 1. 1. 2021, vyhlášené; z toho 2 texty návrhu, který neplatí | otisky v manifestu |
 | [P1 Odkazy](P1/) | stavba textu a 701 vnitřních odkazů ve znění od 1. 7. 2025, čtené dvakrát | N1, N2, N5, N6, N8, N10, N11 |
 | [P2 Význam](P2/) | 2 008 případů modelu proti výpočtu z textu, 24 z 152 ustanovení aspoň zčásti | N3, N4, N7, N9 |
 | [P3 Proces](P3/) | 34 přechodů v 5 řízeních, soupis 54 lhůt | žádná slepá ulička |

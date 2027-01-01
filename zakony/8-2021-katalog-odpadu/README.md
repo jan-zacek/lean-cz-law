@@ -22,7 +22,7 @@ Seznam odpadů EU je závazný pro to, co je nebezpečný odpad (směrnice 2008/
 
 Všechny rozdíly jsou v [`kody.csv`](../541-2020-odpady/P2/kody.csv) u zákona o odpadech.
 
-Ministerstvo předložilo 9. 11. 2026 návrh změny Katalogu s účinností od 1. 1. 2027. V e-Sbírce k tomu dni není. Návrh u čísla 16 06 04 mění jen název: „Odpadní alkalické baterie (neuvedené pod číslem 16 06 03)“. Hvězdičku, kterou má v rozhodnutí EU, nedoplňuje. U ostatních nových kódů hvězdičky souhlasí.
+Ministerstvo předložilo 9. 11. 2026 návrh změny Katalogu s účinností od 1. 1. 2027. V e-Sbírce k tomu dni není. Návrh u čísla 16 06 04 mění jen název: „Odpadní alkalické baterie (neuvedené pod číslem 16 06 03)“. Hvězdičku, kterou má v rozhodnutí EU, nedoplňuje. Bez ní je odpad i v úplném znění s vyznačenými změnami, které ministerstvo k návrhu přiložilo. U ostatních nových kódů hvězdičky souhlasí.
 
 - **Úroveň:** P1 a P2
 - **Ustanovení a znění:** příloha č. 1, znění od 1. 1. 2023, a rozhodnutí 2000/532/ES ve znění rozhodnutí (EU) 2025/934

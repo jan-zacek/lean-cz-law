@@ -22,7 +22,7 @@ Repozitář přepisuje české zákony do Leanu 4 a prověřuje je od úředníh
 | Postup pro další zákon nebo nové znění, krok za krokem | skill [`novy-zakon`](.agents/skills/novy-zakon/SKILL.md) |
 | Stažení znění z e-Sbírky do archivu | `nastroje/stahni.py` |
 | Hledání, citace a souvislosti v archivu | `nastroje/zakon.py`, jeho zkouška je `nastroje/zkouska.py` |
-| Společné kontroly zákona | `nastroje/`: `odkazy_zakona.py` (P1), `pokryti_zakona.py` (P2), `proces.py` (P3), `overit_zakon.py`, `prehledy_zakona.py` (P5) |
+| Společné kontroly zákona | `nastroje/`: `odkazy_zakona.py` (P1), `pokryti_zakona.py` (P2), `proces.py` (P3), `srovnani_eu.py` (P2, zákon proti předpisům EU), `overit_zakon.py`, `prehledy_zakona.py` (P5) |
 | Podobné projekty | [`docs/prehled-projektu.md`](docs/prehled-projektu.md) |
 
 Začněte README zákona, potom otevřete přehled úrovně, které se úkol týká. Soubory `*.fragmenty.json` mají až 3 MB. Nečtěte je celé, hledejte v nich skriptem `nastroje/zakon.py`.
@@ -167,6 +167,7 @@ Kontroly P1, P3, souhrn i přehledy jsou společné v `nastroje/`. Ve složce z�
 | `P1/odkazy.py`, `P1/zneni.txt`, `P1/posouzeni.csv` | volání společné kontroly, seznam znění a závěr ke každému označenému řádku |
 | `P2/kontrola.py` | nezávislý výpočet z textu zákona: `radky()`, `VSTUPU`, `POPIS`, případně `cisla()` |
 | `P2/porovnano.csv` | která ustanovení jsou porovnaná a kde |
+| `P2/predpisy_eu.csv`, `P2/predpisy_eu.py` | volitelně pravidla zákona vedle pravidel EU: místo, doslovná slova obou textů a závěr |
 | `P3/prechody.csv` | tabulka řízení, u každého přechodu ustanovení a doslovný citát |
 | `overit.py` | otisk jádra a názvy modulů, případně čísla, která musí být v README |
 | `P5/prehledy.py` | odkazy na situace a meze, které společný text neobsahuje |

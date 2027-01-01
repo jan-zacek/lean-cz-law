@@ -151,7 +151,8 @@ def prehledy(root,situace=(),meze=None):
     p0(z,m.get('P0',[])); p1(z,m.get('P1',[])); p2(z,situace,m.get('P2',[])); p3(z,situace,m.get('P3',[])); p4(z,situace,m.get('P4',[])); return z
 def tabulka(z,situace,bez_modelu=''):
     x=z.souhrn[z.zneni[-1]]; p,v=z.pok,z.over; vys=lambda u: z.nalezy(u) or 'bez nálezu'; S=', '.join(f'[{a}](../../situace/{b}/)' for a,b,_ in situace)
-    zn=', '.join(datum(q['zneni']) for q in {q['zneni']:q for q in z.mf}.values())
+    navrh=sum(q['status'].startswith('návrh') for q in z.mf)
+    zn=', '.join(datum(q['zneni']) for q in {q['zneni']:q for q in z.mf if not q['status'].startswith('návrh')}.values())+(f'; z toho {sklonuj(navrh,"text","texty","textů")} návrhu, který neplatí' if navrh else '')
     r=['| Úroveň | Co se kontrolovalo | Výsledek |','| --- | --- | --- |',f'| [P0 Archiv](P0/) | {sklonuj(len(z.mf),"soubor","soubory","souborů")}, znění: {zn} | otisky v manifestu |',
        f'| [P1 Odkazy](P1/) | stavba textu a {n(x["vlastni_cteni_vnitrnich"])} vnitřních odkazů ve znění od {datum(z.zneni[-1])}, čtené dvakrát | {vys("P1")} |']
     if z.popis: r.append(f'| [P2 Význam](P2/) | {n(v["porovnanych_radku"])} případů modelu proti výpočtu z textu, {n(p["porovnano"])} z {n(p["ustanoveni"])} ustanovení aspoň zčásti{", část v situaci "+S if situace else ""} | {vys("P2")} |')

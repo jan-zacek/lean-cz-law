@@ -16,8 +16,8 @@ Baterie musí nést značku přeškrtnuté popelnice. Podle § 29 odst. 3 být o
 - **Ustanovení a znění:** § 29 odst. 3, znění od 1. 2. 2025, a nařízení (EU) 2023/1542, čl. 13 odst. 4
 - **Trvání:** od 18. 8. 2025, trvá
 - **Dopad:** Malý. U baterie, na kterou se vejde značka o straně 0,47 až 0,5 cm, se výrobce podle vyhlášky spokojí s obalem a nařízení poruší.
-- **Co s tím:** § 29 až 31 zrušit, označování upravuje nařízení přímo. Chystaná novela zákona bere vyhlášce podklad pro značku sama, ponechává jen údaj o kapacitě.
-- **Co mluví proti:** Nařízení má přednost, takže se výjimka z vyhlášky použít nemá. Kolika výrobků se rozdíl týká, se nezjišťovalo.
+- **Co s tím:** § 29 až 31 zrušit, označování upravuje nařízení přímo.
+- **Co mluví proti:** Nařízení má přednost, takže se výjimka z vyhlášky použít nemá. Chystaná [novela zákona](../542-2020-vyrobky-s-ukoncenou-zivotnosti/) navíc § 76, o který se označování ve vyhlášce opírá, celý ruší. Zatím neplatí. Kolika výrobků se rozdíl týká, se nezjišťovalo.
 - **Jak se našel:** Porovnání vyhlášky s nařízením, citáty v `P1/nalezy.csv`.
 
 ## Pozorování
