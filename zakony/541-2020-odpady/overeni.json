@@ -1,0 +1,71 @@
+{
+ "vse_ok": true,
+ "chyby": [],
+ "lisi_se_od_ulozenych": [],
+ "nevysvetlene": [],
+ "preskoceno": [],
+ "vet": 25,
+ "porovnano": {
+  "C": 192,
+  "D": 32,
+  "F": 12,
+  "H": 32,
+  "I": 112,
+  "K": 600,
+  "N": 1,
+  "O": 150,
+  "P": 300,
+  "R": 8,
+  "S": 90,
+  "T": 200,
+  "V": 24,
+  "X": 216,
+  "Z": 420
+ },
+ "porovnanych_radku": 2389,
+ "rozdilu": 0,
+ "cisla": {
+  "technologicky": [
+   45,
+   1700,
+   1745
+  ],
+  "nebezpecny": [
+   1700,
+   2000,
+   3700
+  ],
+  "material": [
+   300000,
+   1000000
+  ],
+  "obci_z_tuny": [
+   480,
+   408,
+   370
+  ],
+  "mnozstvi_obce": 1400,
+  "rozdil_vyuzitelny_zbytkovy": 1100,
+  "radky_let": [
+   "| 2026 | 1 600 | 600 | 26 % | 150 |",
+   "| 2027 | 1 700 | 600 | 24 % | 140 |"
+  ],
+  "uspora_obce": 1680000,
+  "podstat": 216,
+  "sazeb": 216,
+  "uradu": 216
+ },
+ "proces": {
+  "procesu": 5,
+  "stavu": 34,
+  "prechodu": 38,
+  "citatu": 51,
+  "lhut": 15,
+  "pruchodu": 20
+ },
+ "posouzeno": {
+  "nález": 12,
+  "pozorování": 2,
+  "v pořádku": 4
+ }
+}

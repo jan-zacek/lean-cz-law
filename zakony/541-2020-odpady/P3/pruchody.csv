@@ -1,0 +1,21 @@
+﻿č.;proces;cesta;ustanovení
+1;nezákonně soustředěný odpad;zjištěný odpad → zjišťování vlastníka → [konec] odpad předaný;§ 14 odst. 2 + § 14 odst. 3 | § 14 odst. 1
+2;nezákonně soustředěný odpad;zjištěný odpad → zjišťování vlastníka → výzva vlastníkovi pozemku → [konec] odpad předaný;§ 14 odst. 2 + § 14 odst. 3 | § 14 odst. 4 | § 14 odst. 4
+3;nezákonně soustředěný odpad;zjištěný odpad → zjišťování vlastníka → výzva vlastníkovi pozemku → marná výzva → [konec] odpad předaný;§ 14 odst. 2 + § 14 odst. 3 | § 14 odst. 4 | § 14 odst. 5 | § 14 odst. 5
+4;nezákonně soustředěný odpad;zjištěný odpad → zjišťování vlastníka → výzva vlastníkovi pozemku → marná výzva → [konec] odpad zabezpečený na místě;§ 14 odst. 2 + § 14 odst. 3 | § 14 odst. 4 | § 14 odst. 5 | § 14 odst. 5
+5;nezákonně soustředěný odpad;zjištěný odpad → zjišťování vlastníka → výzva vlastníkovi pozemku → marná výzva → [konec] bez dalšího postupu;§ 14 odst. 2 + § 14 odst. 3 | § 14 odst. 4 | § 14 odst. 5 | § 14 odst. 5
+6;poplatek za ukládání odpadů;odpad uložený na skládku → vybraný poplatek → podané vyúčtování → platební výměr → [konec] zaplaceno;§ 104 odst. 1 + § 112 odst. 2 | § 109 + § 113 odst. 2 | § 111 odst. 3 | § 114
+7;poplatek za ukládání odpadů;odpad uložený na skládku → vybraný poplatek → podané vyúčtování → platební výměr → nedoplatek → [konec] zaplaceno;§ 104 odst. 1 + § 112 odst. 2 | § 109 + § 113 odst. 2 | § 111 odst. 3 | § 115 | § 115
+8;poplatek za ukládání odpadů;odpad uložený na skládku → [konec] bez poplatku;§ 105 odst. 1 + § 105 odst. 2
+9;povolení k obchodování;žádost o povolení → povolení vydané → žádost o prodloužení → [konec] povolení prodloužené;§ 26 odst. 1 + § 26 odst. 2 | § 26 odst. 2 | § 26 odst. 2
+10;povolení k obchodování;žádost o povolení → povolení vydané → [konec] povolení skončilo;§ 26 odst. 1 + § 26 odst. 2 | § 26 odst. 2 + § 26 odst. 3
+11;povolení provozu zařízení;žádost o povolení → povolení vydané → povolení vykonatelné → zpráva o revizi → výzva k doplnění → [konec] povolení zrušené;§ 21 odst. 2 + § 22 odst. 3 | § 22 odst. 5 | § 23 odst. 1 | § 23 odst. 2 | § 23 odst. 2
+12;povolení provozu zařízení;žádost o povolení → povolení vydané → povolení vykonatelné → zpráva o revizi → [konec] povolení zrušené;§ 21 odst. 2 + § 22 odst. 3 | § 22 odst. 5 | § 23 odst. 1 | § 23 odst. 2
+13;povolení provozu zařízení;žádost o povolení → povolení vydané → povolení vykonatelné → [konec] povolení zaniklo;§ 21 odst. 2 + § 22 odst. 3 | § 22 odst. 5 | § 23 odst. 1
+14;povolení provozu zařízení;žádost o povolení → povolení vydané → povolení vykonatelné → [konec] povolení zaniklo;§ 21 odst. 2 + § 22 odst. 3 | § 22 odst. 5 | § 22 odst. 1 + § 25 odst. 3
+15;povolení provozu zařízení;žádost o povolení → povolení vydané → povolení vykonatelné → žádost o prodloužení → [konec] povolení prodloužené;§ 21 odst. 2 + § 22 odst. 3 | § 22 odst. 5 | § 22 odst. 1 | § 22 odst. 1
+16;povolení provozu zařízení;žádost o povolení → povolení vydané → povolení vykonatelné → [konec] povolení zrušené;§ 21 odst. 2 + § 22 odst. 3 | § 22 odst. 5 | § 25 odst. 2
+17;povolení provozu zařízení;žádost o povolení → [konec] provoz bez povolení;§ 21 odst. 3
+18;stanovisko pro celní úřad;pochybnost, zda je zboží odpadem → žádost odeslaná inspekci → žádost doručená inspekci → [konec] stanovisko vydané;§ 142 odst. 2 | § 142 odst. 2 | § 142 odst. 2
+19;stanovisko pro celní úřad;pochybnost, zda je zboží odpadem → žádost odeslaná inspekci → žádost doručená inspekci → [konec] zboží není odpadem;§ 142 odst. 2 | § 142 odst. 2 | § 142 odst. 3
+20;stanovisko pro celní úřad;pochybnost, zda je zboží odpadem → žádost odeslaná inspekci → [konec] zboží není odpadem;§ 142 odst. 2 | § 142 odst. 3

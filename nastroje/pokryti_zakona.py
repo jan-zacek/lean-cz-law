@@ -34,7 +34,7 @@ def hlavni(tu,ven=None,zneni=None):
         p=P.setdefault(k,dict(oznaceni='§ '+m[2] if m[2] else 'příloha č. '+m[3],cast=cast[1] if cast else 'přílohy',nadpis='',znaku=0,lhut=0,mezi=0,zmocneni=0,prestupek=0))
         if f['kodTypuFragmentu'] in ('Nadpis_pod','Nadpis') and not p['nadpis']: p['nadpis']=t
         if f['kodTypuFragmentu'] in ('Paragraf','Hlavicka_priloha','Nadpis_pod','Nadpis'): continue
-        p['znaku']+=len(t); p['zmocneni']+=len(re.findall(r'[Pp]rováděcí právní předpis stanoví|stanoví prováděcí právní předpis|vydá (?:vyhlášk|nařízení)',t)); p['prestupek']+=len(re.findall(r'dopustí přestupku|se uloží pokuta|[Zz]a přestupek',t))
+        p['znaku']+=len(t); p['zmocneni']+=len(re.findall(r'[Pp]rováděcí právní předpis stanoví|stanoví prováděcí právní předpis|vydá (?:vyhlášk|nařízení)|stanov(?:í|it) (?:vyhláškou|nařízením)',t)); p['prestupek']+=len(re.findall(r'dopustí přestupku|se uloží pokuta|[Zz]a přestupek',t))
         misto=re.sub(r' zákona č\..*','',f['zkracenaCitace'])
         for x in LHUTA.finditer(t):
             p['lhut']+=1; lhuty.append((misto,x[2],x[3],x[1] or '',t[max(0,x.start()-60):x.end()+60]))
@@ -52,6 +52,6 @@ def hlavni(tu,ven=None,zneni=None):
     S=dict(zneni=ZNENI,ustanoveni=len(radky),porovnano=sum(r[2].startswith('porovnáno') for r in radky),da_se_pocitat=sum(r[2]=='neporovnáno, dá se počítat' for r in radky),posuzuje_clovek=sum(r[2].endswith('člověk') for r in radky),
      lhut=len(lhuty),ustanoveni_s_lhutou=sum(1 for r in radky if r[6]),ciselnych_mezi=sum(r[7] for r in radky),zmocneni=sum(r[8] for r in radky),ustanoveni_s_prestupkem=sum(1 for r in radky if r[9]),
      lhuty_podle_delky=dict(sorted(collections.Counter(f'{a} {b}' for _,a,b,_,_ in lhuty).most_common(8))))
-    ((VEN or TU)/'pokryti.json').write_text(json.dumps(S,ensure_ascii=False,indent=1,sort_keys=True)+'\n',encoding='utf8'); print(S)
+    ((VEN or TU)/'pokryti.json').write_text(json.dumps(S,ensure_ascii=False,indent=1,sort_keys=True)+'\n',encoding='utf8',newline='\n'); print(S)
     navic=set(MODELOVANO)-set(P)
     if navic: raise SystemExit('porovnano.csv: ustanovení ve znění není: '+', '.join(sorted(navic)))

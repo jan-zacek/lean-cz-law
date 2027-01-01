@@ -34,19 +34,19 @@
 § 23;Převod přídělu rádiových kmitočtů;neporovnáno, dá se počítat;lhůty;1;2759;3;0;0;0
 § 23a;;neporovnáno, posuzuje člověk;;1;268;0;0;0;0
 § 23b;;neporovnáno, posuzuje člověk;;1;1939;0;0;0;0
-§ 24;Poplatky za využívání rádiových kmitočtů;neporovnáno, dá se počítat;číselné meze;1;3470;0;13;0;0
+§ 24;Poplatky za využívání rádiových kmitočtů;neporovnáno, dá se počítat;číselné meze, zmocnění;1;3470;0;13;1;0
 § 25;Krátkodobé oprávnění k využívání rádiových kmitočtů;neporovnáno, dá se počítat;lhůty, číselné meze;1;2596;2;1;0;0
 § 26;Odborná způsobilost;neporovnáno, dá se počítat;lhůty, zmocnění;1;3798;2;0;1;0
 § 26a;;neporovnáno, posuzuje člověk;;1;2585;0;0;0;0
 § 26b;;neporovnáno, dá se počítat;lhůty;1;2401;2;0;0;0
 § 26c;;neporovnáno, dá se počítat;lhůty;1;1727;1;0;0;0
-§ 27;;neporovnáno, posuzuje člověk;;1;3864;0;0;0;0
+§ 27;;neporovnáno, posuzuje člověk;zmocnění;1;3864;0;0;1;0
 § 28;Povinnosti Úřadu;neporovnáno, posuzuje člověk;;1;761;0;0;0;0
 § 29;Číslovací plány;neporovnáno, posuzuje člověk;zmocnění;1;1287;0;0;1;0
 § 30;Oprávnění k využívání čísel;neporovnáno, dá se počítat;lhůty;1;4820;2;0;0;0
 § 31;Udělování oprávnění k využívání čísel zvláštní ekonomické hodnoty;neporovnáno, posuzuje člověk;;1;706;0;0;0;0
 § 32;Vydání oprávnění k využívání čísel;neporovnáno, posuzuje člověk;;1;2999;0;0;0;0
-§ 33;Tísňová komunikace;neporovnáno, dá se počítat;lhůty, zmocnění;1;9371;1;0;3;0
+§ 33;Tísňová komunikace;neporovnáno, dá se počítat;lhůty, zmocnění;1;9371;1;0;4;0
 § 33a;Přístup k evropským harmonizovaným číslům;neporovnáno, posuzuje člověk;;1;647;0;0;0;0
 § 33b;Systém veřejné výstrahy;neporovnáno, posuzuje člověk;zmocnění;1;1012;0;0;1;0
 § 34;Přenositelnost čísel;porovnáno v modelu zákona: náhrada za den → zda ji zákon dovoluje;lhůty, číselné meze, zmocnění;1;5818;2;2;2;0
@@ -54,7 +54,7 @@
 § 35;Přístup k telefonním číslům a službám elektronických komunikací;neporovnáno, posuzuje člověk;;1;2054;0;0;0;0
 § 36;Změna, prodloužení, odnětí a pozbytí platnosti oprávnění k využívání čísel;neporovnáno, dá se počítat;lhůty;1;4507;7;0;0;0
 § 37;Poplatky za práva plynoucí z oprávnění k využívání čísel;neporovnáno, dá se počítat;číselné meze;1;330;0;2;0;0
-§ 38;Oprávnění Úřadu a povinnosti podnikatelů;neporovnáno, dá se počítat;lhůty;1;5116;1;0;0;0
+§ 38;Oprávnění Úřadu a povinnosti podnikatelů;neporovnáno, dá se počítat;lhůty, zmocnění;1;5116;1;0;1;0
 § 39;Určení poskytovatele univerzální služby;neporovnáno, dá se počítat;lhůty;1;6368;1;0;0;0
 § 40;Přístup k internetu a přístup k hlasové komunikační službě;neporovnáno, dá se počítat;lhůty, zmocnění;1;2213;1;0;1;0
 § 43;Zvláštní opatření pro osoby se zdravotním postižením;neporovnáno, posuzuje člověk;zmocnění;1;1800;0;0;1;0
@@ -127,7 +127,7 @@
 § 94;Přesměrování volání;neporovnáno, posuzuje člověk;;1;1059;0;0;0;0
 § 95;;neporovnáno, posuzuje člověk;;1;2850;0;0;0;0
 § 96;;neporovnáno, posuzuje člověk;;1;1236;0;0;0;0
-§ 97;;neporovnáno, dá se počítat;lhůty, zmocnění;1;6731;1;0;4;0
+§ 97;;neporovnáno, dá se počítat;lhůty, zmocnění;1;6731;1;0;5;0
 § 97a;Podmínky pro zřízení a zabezpečení rozhraní pro odposlech a záznam zpráv a uchovávání provozních a lokalizačních údajů;neporovnáno, dá se počítat;lhůty;1;2052;1;0;0;0
 § 98;Bezpečnost a integrita veřejných komunikačních sítí a služeb elektronických komunikací;neporovnáno, dá se počítat;lhůty;1;5692;1;0;0;0
 § 98a;;neporovnáno, posuzuje člověk;zmocnění;1;2672;0;0;1;0
@@ -171,7 +171,7 @@
 § 130;Konzultace s dotčenými subjekty;neporovnáno, dá se počítat;lhůty;1;2594;3;0;0;0
 § 131;Konzultace s Komisí, Sdružením BEREC a ostatními členskými státy;neporovnáno, dá se počítat;lhůty;1;3530;7;0;0;0
 § 132;;neporovnáno, posuzuje člověk;;1;382;0;0;0;0
-§ 133;Poplatky;neporovnáno, posuzuje člověk;;1;391;0;0;0;0
+§ 133;Poplatky;neporovnáno, posuzuje člověk;zmocnění;1;391;0;0;1;0
 § 136;;neporovnáno, dá se počítat;lhůty;1;7352;11;0;0;0
 § 137;;neporovnáno, dá se počítat;lhůty;1;1305;3;0;0;0
 § 138;;neporovnáno, posuzuje člověk;;1;1028;0;0;0;0

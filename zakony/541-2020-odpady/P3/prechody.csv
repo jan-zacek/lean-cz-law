@@ -1,0 +1,39 @@
+﻿proces;z;do;podmínka;lhůta;ustanovení;citát
+poplatek za ukládání odpadů;odpad uložený na skládku;vybraný poplatek;odpad je v první fázi provozu skládky a není osvobozený;;§ 104 odst. 1 + § 112 odst. 2;uložení odpadu na jednotlivou skládku v rámci první fáze jejího provozu | od poplatníka vybrat
+poplatek za ukládání odpadů;odpad uložený na skládku;[konec] bez poplatku;následky krizové situace nebo technologický materiál do 25 %;;§ 105 odst. 1 + § 105 odst. 2;v rámci řešení následků krizové situace | až do 25 % celkové hmotnosti odpadů
+poplatek za ukládání odpadů;vybraný poplatek;podané vyúčtování;skončí kalendářní čtvrtletí;25 dnů po uplynutí období;§ 109 + § 113 odst. 2;kalendářní čtvrtletí | do 25 dnů po uplynutí poplatkového období
+poplatek za ukládání odpadů;podané vyúčtování;platební výměr;vydává fond;30 dnů od podání vyúčtování;§ 111 odst. 3;do 30 dnů ode dne podání vyúčtování platební výměr
+poplatek za ukládání odpadů;platební výměr;[konec] zaplaceno;výměr nabyl právní moci;třicátý den od právní moci;§ 114;splatný třicátý den ode dne právní moci platebního výměru
+poplatek za ukládání odpadů;platební výměr;nedoplatek;poplatek není zaplacený včas;;§ 115;U nedoplatku na poplatku
+poplatek za ukládání odpadů;nedoplatek;[konec] zaplaceno;platí se i úrok z prodlení;;§ 115;vzniká úrok z prodlení
+povolení provozu zařízení;žádost o povolení;povolení vydané;zařízení určené pro nakládání s odpady, stanovisko hygienické stanice je přiložené;;§ 21 odst. 2 + § 22 odst. 3;na základě povolení provozu zařízení vydaného krajským úřadem | závazné stanovisko krajské hygienické stanice
+povolení provozu zařízení;žádost o povolení;[konec] provoz bez povolení;zařízení v příloze č. 4 nebo malé zařízení;;§ 21 odst. 3;bez povolení provozu zařízení podle odstavce 2
+povolení provozu zařízení;povolení vydané;povolení vykonatelné;právní moc kolaudace, pokud ji stavební zákon vyžaduje;;§ 22 odst. 5;vykonatelné až dnem nabytí právní moci kolaudačního rozhodnutí
+povolení provozu zařízení;povolení vykonatelné;zpráva o revizi;zařízení není mobilní;6 let od právní moci;§ 23 odst. 1;ve lhůtě 6 let ode dne nabytí právní moci povolení
+povolení provozu zařízení;povolení vykonatelné;[konec] povolení zaniklo;zpráva o revizi není předložená;6 let od právní moci;§ 23 odst. 1;povolení provozu zařízení uplynutím této lhůty zaniká | ve lhůtě 6 let
+povolení provozu zařízení;povolení vykonatelné;[konec] povolení zaniklo;mobilní zařízení, doba uplynula a žádost o prodloužení není;6 let;§ 22 odst. 1 + § 25 odst. 3;nejdéle na dobu 6 let | uplynutím doby, na kterou bylo vydáno
+povolení provozu zařízení;povolení vykonatelné;žádost o prodloužení;mobilní zařízení;6 měsíců před koncem;§ 22 odst. 1;nejpozději 6 měsíců před uplynutím doby
+povolení provozu zařízení;žádost o prodloužení;[konec] povolení prodloužené;povolení do rozhodnutí nezaniká;;§ 22 odst. 1;povolení nezaniká, dokud nebude o žádosti pravomocně rozhodnuto
+povolení provozu zařízení;povolení vykonatelné;[konec] povolení zrušené;opakované porušení povinností;;§ 25 odst. 2;opakovaně poruší povinnosti stanovené tímto zákonem
+povolení provozu zařízení;zpráva o revizi;povolení vykonatelné;důvody ke změně nejsou, běží nová lhůta;;§ 23 odst. 3;zprávu o revizi schválí
+povolení provozu zařízení;zpráva o revizi;výzva k doplnění;jsou důvody ke změně a žádost o ni chybí;;§ 23 odst. 2;vyzve krajský úřad provozovatele zařízení k doplnění
+povolení provozu zařízení;zpráva o revizi;[konec] povolení zrušené;jsou důvody ke zrušení;;§ 23 odst. 2;Krajský úřad dále zruší povolení provozu zařízení
+povolení provozu zařízení;výzva k doplnění;povolení vykonatelné;doplněno, povolení se změní;;§ 25 odst. 1;Krajský úřad zruší nebo změní povolení provozu zařízení
+povolení provozu zařízení;výzva k doplnění;[konec] povolení zrušené;nedoplněno;;§ 23 odst. 2;krajský úřad povolení provozu zařízení zruší
+stanovisko pro celní úřad;pochybnost, zda je zboží odpadem;žádost odeslaná inspekci;;;§ 142 odst. 2;požádá celní úřad o vydání odborného stanoviska inspekci
+stanovisko pro celní úřad;žádost odeslaná inspekci;žádost doručená inspekci;;;§ 142 odst. 2;ode dne doručení žádosti inspekci
+stanovisko pro celní úřad;žádost doručená inspekci;[konec] stanovisko vydané;lhůtu může celní úřad prodloužit;3 pracovních dnů od doručení;§ 142 odst. 2;vydá odborné stanovisko ve lhůtě 3 pracovních dnů
+stanovisko pro celní úřad;žádost odeslaná inspekci;[konec] zboží není odpadem;stanovisko nedorazilo (nález N5);5 dnů od odeslání;§ 142 odst. 3;ve lhůtě 5 dnů od odeslání žádosti | má se za to, že zboží není odpadem
+stanovisko pro celní úřad;žádost doručená inspekci;[konec] zboží není odpadem;stanovisko nedorazilo (nález N5);5 dnů od odeslání;§ 142 odst. 3;ve lhůtě 5 dnů od odeslání žádosti | má se za to, že zboží není odpadem
+nezákonně soustředěný odpad;zjištěný odpad;zjišťování vlastníka;oznámí vlastník pozemku nebo se úřad dozví jinak;;§ 14 odst. 2 + § 14 odst. 3;oznámit tuto skutečnost bez zbytečného odkladu | neprodleně se pokusí zjistit jeho vlastníka
+nezákonně soustředěný odpad;zjišťování vlastníka;[konec] odpad předaný;vlastník odpadu je známý;;§ 14 odst. 1;Vlastník odpadu má povinnost předat nezákonně soustředěný odpad
+nezákonně soustředěný odpad;zjišťování vlastníka;výzva vlastníkovi pozemku;odpovědnou osobu nelze zjistit nebo zanikla;;§ 14 odst. 4;vyzve obecní úřad obce s rozšířenou působností vlastníka pozemku k odklizení odpadu
+nezákonně soustředěný odpad;výzva vlastníkovi pozemku;[konec] odpad předaný;vlastník pozemku vyhověl, lhůta může být delší;30 dnů od doručení výzvy;§ 14 odst. 4;ve lhůtě 30 dnů ode dne doručení výzvy
+nezákonně soustředěný odpad;výzva vlastníkovi pozemku;marná výzva;odpad není odklizený;30 dnů od doručení výzvy;§ 14 odst. 5;do 30 dnů ode dne doručení výzvy
+nezákonně soustředěný odpad;marná výzva;[konec] odpad předaný;odklidí úřad, není to jeho povinnost;;§ 14 odst. 5;může obecní úřad obce s rozšířenou působností | nezákonně soustředěný odpad odklidit
+nezákonně soustředěný odpad;marná výzva;[konec] odpad zabezpečený na místě;úřad uloží zabezpečení místa nebo zabezpečí odpad sám;;§ 14 odst. 5;zabezpečil místo, kde se nachází nezákonně soustředěný odpad | před únikem škodlivin
+nezákonně soustředěný odpad;marná výzva;[konec] bez dalšího postupu;úřad možnost nevyužije;;§ 14 odst. 5;může obecní úřad obce s rozšířenou působností
+povolení k obchodování;žádost o povolení;povolení vydané;sídlo nebo odštěpný závod v České republice;6 let;§ 26 odst. 1 + § 26 odst. 2;povolením k obchodování s odpady vydaným krajským úřadem | nejdéle na dobu 6 let
+povolení k obchodování;povolení vydané;žádost o prodloužení;kdy nejpozději, zákon říká nejasně (nález N9);6 měsíců před koncem;§ 26 odst. 2;požádá o prodloužení do 6 měsíců před uplynutím doby
+povolení k obchodování;žádost o prodloužení;[konec] povolení prodloužené;podmínky jsou splněné;6 let;§ 26 odst. 2;vždy nejdéle o dalších 6 let
+povolení k obchodování;povolení vydané;[konec] povolení skončilo;doba uplynula bez žádosti nebo ho úřad zrušil;;§ 26 odst. 2 + § 26 odst. 3;se vydává na dobu určitou | Krajský úřad zruší nebo změní povolení k obchodování s odpady

@@ -1,0 +1,42 @@
+{
+ "cisloCastky": "119",
+ "datumCasVyhlaseni": "2021-07-23T00:00:00.000+02:00",
+ "datumUcinnostiOd": "2021-08-07",
+ "datumUcinnostiZneniOd": "2027-01-01",
+ "dokumentBaseId": 57421,
+ "druhPravnihoAktuKod": "NOPRAKT",
+ "eli": "/eli/cz/sb/2021/273/2027-01-01",
+ "jeMezinarodniSmlouva": false,
+ "kodDokumentuSbirky": "273/2021 Sb.",
+ "maOduvodneni": false,
+ "nazev": "Vyhláška o podrobnostech nakládání s odpady",
+ "neucinnaCasovaVerze": false,
+ "nikdyNebylUcinny": false,
+ "novely": [
+  {
+   "kodDokumentuSbirky": "78/2022 Sb.",
+   "staleUrl": "/sb/2022/78"
+  }
+ ],
+ "odkazovaneFragmenty": [],
+ "poRedakcniOprave": false,
+ "rokCastky": 2021,
+ "sablonaHierarchieKod": "SABL_NOVY_PA_VYHLASKA",
+ "sadaDokumentuKod": "sb7",
+ "sbirkaKod": "sb",
+ "staleUrl": "/sb/2021/273/2027-01-01",
+ "typAktuKod": "PRAVPRED",
+ "typZneni": "AKTUALNI",
+ "uplnaCitace": "Vyhláška č. 273/2021 Sb., o podrobnostech nakládání s odpady",
+ "uplnaCitaceSNovelami": "Vyhláška č. 273/2021 Sb., o podrobnostech nakládání s odpady",
+ "ustanoveniNikdyNebylaUcinna": false,
+ "zkracenaCitace": "Vyhláška č. 273/2021 Sb.",
+ "zobrazitCitizenSummary": false,
+ "zobrazitDisclaimer": false,
+ "zobrazitDuvodovouZpravu": false,
+ "zobrazitRegistrPravAPovinnosti": true,
+ "zobrazitSouvislosti": true,
+ "zobrazitVerejnopravniPovinnosti": false,
+ "zobrazitVybranaUstanoveni": true,
+ "zobrazitVykladovaStanoviska": false
+}

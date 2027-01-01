@@ -213,14 +213,14 @@
 § 208;Oznámení o poddodávce;neporovnáno, posuzuje člověk;;9;1454;0;0;0;0
 § 210;Souběh činností;neporovnáno, posuzuje člověk;;10;1813;0;0;0;0
 § 211;Komunikace mezi zadavatelem a dodavatelem;neporovnáno, posuzuje člověk;;10;3856;0;0;0;0
-§ 212;Uveřejňování formulářů;neporovnáno, dá se počítat;lhůty;10;3447;2;0;0;0
-§ 213;Elektronické nástroje;neporovnáno, posuzuje člověk;;10;2829;0;0;0;0
-§ 214;Profil zadavatele;neporovnáno, posuzuje člověk;;10;1672;0;0;0;0
+§ 212;Uveřejňování formulářů;neporovnáno, dá se počítat;lhůty, zmocnění;10;3447;2;0;1;0
+§ 213;Elektronické nástroje;neporovnáno, posuzuje člověk;zmocnění;10;2829;0;0;1;0
+§ 214;Profil zadavatele;neporovnáno, posuzuje člověk;zmocnění;10;1672;0;0;1;0
 § 215;Elektronické katalogy;neporovnáno, posuzuje člověk;;10;2828;0;0;0;0
 § 216;Uchovávání dokumentace o zadávacím řízení;neporovnáno, dá se počítat;lhůty;10;1017;1;0;0;0
 § 217;Písemná zpráva zadavatele;neporovnáno, dá se počítat;lhůty;10;2073;1;0;0;0
 § 218;Ochrana informací;neporovnáno, posuzuje člověk;;10;908;0;0;0;0
-§ 219;Uveřejňování smlouvy a skutečně uhrazené ceny;neporovnáno, dá se počítat;lhůty, číselné meze;10;1974;2;1;0;0
+§ 219;Uveřejňování smlouvy a skutečně uhrazené ceny;neporovnáno, dá se počítat;lhůty, číselné meze, zmocnění;10;1974;2;1;1;0
 § 220;Citlivá činnost;neporovnáno, dá se počítat;číselné meze;10;501;0;1;0;0
 § 221;Fakturace za plnění veřejné zakázky;neporovnáno, posuzuje člověk;;10;185;0;0;0;0
 § 222;Změna závazku ze smlouvy na veřejnou zakázku;porovnáno v situaci zadání veřejné zakázky: změny závazku ze smlouvy;lhůty;10;4718;1;0;0;0

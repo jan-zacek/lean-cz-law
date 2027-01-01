@@ -128,7 +128,7 @@ def vlastni_cteni(z,par_rada):
         if f['kodTypuFragmentu'] in ('PPC','Paragraf') or not f['text'] or '/poznamkypodcarou' in f['eli'] or z.cizi(f): continue
         x=f.get('xhtml') or ''; t=''; useky=[]          # prostý text a úseky kotev v něm
         for kus in re.split(r'(<a [^>]*>.*?</a>)',x):
-            m=re.match(r'<a [^>]*class="(\w+)"',kus); h=html.unescape(re.sub(r'<[^>]+>','',kus))
+            m=re.match(r'<a [^>]*class="(\w+)"',kus); h=html.unescape(re.sub(r'<[^>]+>','',re.sub(r'</t[dh]>',' ',kus)))   # sousední buňky tabulky se nesmí slepit do jednoho čísla
             if m: useky.append((len(t),len(t)+len(h),m[1]))
             t+=h
         t=t.replace('\xa0',' ')
