@@ -121,7 +121,7 @@ Přestupku podle § 118 odst. 2 se dopustí firma „jako původce odpadu ze zdr
 - **Úroveň:** P2
 - **Ustanovení a znění:** § 118 odst. 2 písm. e) a § 89 odst. 4, znění od 1. 7. 2025 i od 1. 1. 2027
 - **Trvání:** od 1. 1. 2021, trvá
-- **Dopad:** Farma, která poučení poruší, není původcem, a podle doslovného textu ji proto nelze potrestat pokutou do 10 000 000 Kč. U chovatele, který nepodniká, problém není, § 117 odst. 2 písm. g) původce nezmiňuje.
+- **Dopad:** Farma, která poučení poruší, není původcem tohoto odpadu. Podle doslovného textu na ni proto písmeno e) s pokutou do 10 000 000 Kč nedopadá. U chovatele, který nepodniká, problém není, § 117 odst. 2 písm. g) původce nezmiňuje.
 - **Co s tím:** Přesunout písmeno e) do § 121, který platí pro každou firmu bez ohledu na to, zda je původcem.
 - **Co mluví proti:** Záměr je zřejmý a úřad může slova „jako původce“ u tohoto písmene pominout. Jestli to u trestání obstojí, se nezjišťovalo.
 - **Jak se našel:** Čtení skutkových podstat při sestavování modelu § 117 až 123, citáty v `P1/nalezy.csv`.
@@ -253,5 +253,6 @@ Provozovatel skládky „je povinen ověřovat splnění podmínek výhřevnosti
 - Z vyhlášky č. 273/2021 Sb. se četla jen ustanovení o skládkách, technologických odpadech a seznamy k nálezu N3. Seznamy se porovnávaly podle katalogových čísel ve znění od 1. 1. 2027.
 - U přestupků se ověřila úplnost sazeb a příslušnosti. Zda každá skutková podstata přesně odpovídá povinnosti, na kterou odkazuje, se neprocházelo soustavně. Nálezy N6, N8 a N13 proto nemusejí být jediné svého druhu.
 - Zákon o Celní správě, správní řád, daňový řád, zákon o výrobcích s ukončenou životností a směrnice EU o odpadech se nečetly. Judikatura kromě nálezu č. 104/2025 Sb. také ne.
+- Kódy odpadů a činností v přílohách č. 2 a 4 se s Katalogem odpadů ani s přílohami č. 5 a 6 neporovnávaly. Jazykové chyby a překlepy se soustavně nehledaly.
 - Metodiky ministerstva a fondu ani formulář vyúčtování se nečetly. Jak se sporná místa řeší v praxi, se nezjišťovalo.
 - Stav „od 1. 1. 2021“ vychází z toho, že text ve znění od 1. 1. 2021, 1. 7. 2025 a 1. 1. 2027 je stejný. Znění mezi nimi v archivu nejsou.
