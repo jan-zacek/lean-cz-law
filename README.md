@@ -2,7 +2,7 @@
 
 **English summary** · [Česká dokumentace níže](#lean-cz-law-1)
 
-> **19 acts assessed · 54 findings, 45 still in force · ~300 theorems checked by the Lean kernel** (as of 31 Dec 2026)
+> **23 acts and decrees assessed · 80 findings, 71 still in force · ~350 theorems checked by the Lean kernel** (as of 1 Jan 2027)
 
 Czech statutes rewritten in [Lean 4](https://lean-lang.org/) and checked end to end: from the
 official text, through the official tax form, to the impact on public budgets.
@@ -12,8 +12,8 @@ repository checks that they do. Each calculation the law prescribes is written a
 its properties are proved by the Lean kernel, and its results are compared with the official
 forms. Where they disagree, the mismatch is recorded as a finding with a citation.
 
-**What it has found so far.** 19 acts are covered, including the Building Act, VAT, real estate
-tax, public procurement, municipal budget rules and the Prague City Act. Examples:
+**What it has found so far.** 23 acts and decrees are covered, including the Building Act, VAT, real estate
+tax, waste, public procurement, municipal budget rules and the Prague City Act. Examples:
 
 - The Building Act: a new provision points to a section that the same amendment repealed.
 - The Electronic Communications Act: an offence punishes breach of a duty that no longer exists.
@@ -25,7 +25,7 @@ tax, public procurement, municipal budget rules and the Prague City Act. Example
 **How it works.** Each act goes through the same levels, from P0 (source archive) and P1 (do all
 cross-references lead somewhere?) through P2–P3 (does the model compute what the law and the
 form compute? does every procedure reach an outcome?) to P4 (kernel-checked proofs for all
-inputs) and P5 (findings report). About 300 theorems in 62 Lean files, with no `sorry` and no
+inputs) and P5 (findings report). About 350 theorems in 68 Lean files, with no `sorry` and no
 custom axioms. `situace/` combines several acts into one real-life procedure, such as building a
 broadband network or running a municipal budget.
 
@@ -46,7 +46,7 @@ copyright.
 
 **České zákony přepsané do Lean 4 a prověřené od úředního textu přes formulář až po dopad na rozpočty.**
 
-> **19 prověřených zákonů · 54 nálezů, z toho 45 stále platí · ~300 vět ověřených jádrem Leanu** (stav k 31. 12. 2026)
+> **23 prověřených předpisů · 80 nálezů, z toho 71 stále platí · ~350 vět ověřených jádrem Leanu** (stav k 1. 1. 2027)
 
 Zákon, vzor přiznání a elektronický formulář mají říkat totéž. Tento repozitář to kontroluje: výpočet ze zákona je zapsaný jako program, jeho vlastnosti dokazuje jádro Leanu a výsledky se porovnávají s úředními předlohami. Kde se rozcházejí, je to popsané jako nález s odkazem na zdroj.
 
