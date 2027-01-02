@@ -1,6 +1,52 @@
 # Lean CZ Law
 
+**English summary** · [Česká dokumentace níže](#lean-cz-law-1)
+
+> **19 acts assessed · 54 findings, 45 still in force · ~300 theorems checked by the Lean kernel** (as of 31 Dec 2026)
+
+Czech statutes rewritten in [Lean 4](https://lean-lang.org/) and checked end to end: from the
+official text, through the official tax form, to the impact on public budgets.
+
+A statute, the official form and its electronic version should all say the same thing. This
+repository checks that they do. Each calculation the law prescribes is written as a program,
+its properties are proved by the Lean kernel, and its results are compared with the official
+forms. Where they disagree, the mismatch is recorded as a finding with a citation.
+
+**What it has found so far.** 19 acts are covered, including the Building Act, VAT, real estate
+tax, public procurement, municipal budget rules and the Prague City Act. Examples:
+
+- The Building Act: a new provision points to a section that the same amendment repealed.
+- The Electronic Communications Act: an offence punishes breach of a duty that no longer exists.
+- The Real Estate Tax Act: the official 2027 tax form still counts bay windows in the built-up
+  area, even though the Building Act no longer does.
+- The Act on Very High Capacity Networks: the deadline for reviewing a permit can end before the
+  deadline for asking for the review.
+
+**How it works.** Each act goes through the same levels, from P0 (source archive) and P1 (do all
+cross-references lead somewhere?) through P2–P3 (does the model compute what the law and the
+form compute? does every procedure reach an outcome?) to P4 (kernel-checked proofs for all
+inputs) and P5 (findings report). About 300 theorems in 62 Lean files, with no `sorry` and no
+custom axioms. `situace/` combines several acts into one real-life procedure, such as building a
+broadband network or running a municipal budget.
+
+**Try it.** Run `lake build --wfail` to check the proofs. Open the repo in an AI coding agent
+(Claude Code, Codex, Gemini CLI, Copilot) and ask a question in plain Czech. The bundled skill
+makes the agent quote the provision from the archive and compute amounts with a script.
+
+**Limits.** The Lean kernel guarantees that theorems follow from the model, not that the model
+reads the law correctly. Models and proofs are written with the help of language models. This is
+working material: not legally reviewed, not an official interpretation, not legal or tax advice.
+
+License: [MIT](LICENSE) for code and docs. Czech statutes are official works and not subject to
+copyright.
+
+---
+
+# Lean CZ Law
+
 **České zákony přepsané do Lean 4 a prověřené od úředního textu přes formulář až po dopad na rozpočty.**
+
+> **19 prověřených zákonů · 54 nálezů, z toho 45 stále platí · ~300 vět ověřených jádrem Leanu** (stav k 31. 12. 2026)
 
 Zákon, vzor přiznání a elektronický formulář mají říkat totéž. Tento repozitář to kontroluje: výpočet ze zákona je zapsaný jako program, jeho vlastnosti dokazuje jádro Leanu a výsledky se porovnávají s úředními předlohami. Kde se rozcházejí, je to popsané jako nález s odkazem na zdroj.
 
@@ -154,7 +200,3 @@ Založte prosím issue. Nejvíc pomůže ustanovení, konkrétní vstup, očeká
 ## Licence
 
 Kód a dokumentace mají licenci [MIT](LICENSE). Texty předpisů ve složkách `P0/zdroje` pocházejí z [e-Sbírky](https://e-sbirka.gov.cz/) a pražské vyhlášky ze [Sbírky právních předpisů územních samosprávných celků](https://sbirkapp.gov.cz/). Předpisy EU pocházejí z [EUR-Lex](https://eur-lex.europa.eu/), © Evropská unie, podmínky opakovaného použití stanoví EUR-Lex. České právní předpisy jsou úředními díly a autorskoprávní ochraně nepodléhají (§ 3 písm. a) zákona č. 121/2000 Sb.), licence MIT se na ně proto nevztahuje.
-
-## In English
-
-Czech statutes in Lean 4, checked from the official text through the official form to the fiscal impact. Each act has its own folder under `zakony/` with an executable model, kernel-checked theorems, comparison with separately written calculations and a list of findings. The first one covers the Real Estate Tax Act: the official 2027 form still carries the old definition of built-up area. `situace/` combines several acts into one real-life procedure. The first one covers the construction of very high capacity networks: when a permit arises by expiry of a deadline, the time limit for reviewing it can end before the time limit for requesting the review. Not legally reviewed, not legal or tax advice.
